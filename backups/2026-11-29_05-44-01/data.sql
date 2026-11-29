@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict OOdDoU6izjeQ15jsKgx8v0h9PKxqedcGhgY43mDqzl7I11fMM7kaGkWSp2pkkn2
+-- \restrict EahzTH7h58nlQA4uMttlxVOZFMY4ufgxd7FgDMLRpL9lgJbIlJnCgBtZDrfTExo
 
 -- Dumped from database version 15.8
 -- Dumped by pg_dump version 17.12
@@ -15238,6 +15238,43 @@ COPY "auth"."audit_log_entries" ("instance_id", "id", "payload", "created_at", "
 00000000-0000-0000-0000-000000000000	842eb1bb-192a-4096-998e-343a9b446c24	{"action":"token_revoked","actor_id":"34ccbc11-31c4-40fa-9119-44c395b5a33b","actor_username":"jfouchard@soler-ide.fr","actor_via_sso":false,"log_type":"token"}	2026-11-20 15:49:20.966565+00	
 00000000-0000-0000-0000-000000000000	295b7541-b87e-4d4f-b904-fa06d34cc60d	{"action":"token_refreshed","actor_id":"34ccbc11-31c4-40fa-9119-44c395b5a33b","actor_username":"jfouchard@soler-ide.fr","actor_via_sso":false,"log_type":"token"}	2026-11-20 18:23:18.29106+00	
 00000000-0000-0000-0000-000000000000	27a3077e-47ab-4f0f-bb90-40f704e9c01b	{"action":"token_revoked","actor_id":"34ccbc11-31c4-40fa-9119-44c395b5a33b","actor_username":"jfouchard@soler-ide.fr","actor_via_sso":false,"log_type":"token"}	2026-11-20 18:23:18.321905+00	
+00000000-0000-0000-0000-000000000000	00616b63-0b06-4bf6-80ec-fdd4a8e1fabc	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-22 08:45:08.731012+00	
+00000000-0000-0000-0000-000000000000	44eff317-857a-481f-8d53-4fbc2603adb9	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-22 08:45:08.756456+00	
+00000000-0000-0000-0000-000000000000	b445ff4b-5ab0-4137-8949-7cbda9a66f65	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-23 06:53:40.606488+00	
+00000000-0000-0000-0000-000000000000	399d9ddd-1b6b-4cc3-845d-044846459aa7	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-23 06:53:40.635702+00	
+00000000-0000-0000-0000-000000000000	e0e39c8e-609b-4057-bf11-e30ce010196a	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 07:43:31.484323+00	
+00000000-0000-0000-0000-000000000000	8b1f7ad2-bafc-4956-a66f-c73cc4702fb6	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 07:43:31.512522+00	
+00000000-0000-0000-0000-000000000000	217b686c-fbbb-4c09-aba6-779a390ff118	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 08:43:16.809178+00	
+00000000-0000-0000-0000-000000000000	e63a1e46-3cf5-4815-8fa6-34b76dedb810	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 08:43:16.83011+00	
+00000000-0000-0000-0000-000000000000	527d31ee-293e-4372-b5f1-4eb5170979e7	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-24 09:57:52.044998+00	
+00000000-0000-0000-0000-000000000000	2d90f9e2-4569-4f88-8908-db40b66b4292	{"action":"token_revoked","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-24 09:57:52.071105+00	
+00000000-0000-0000-0000-000000000000	f81fbc58-8c5a-40ab-bf16-281207b7d888	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 15:45:21.609825+00	
+00000000-0000-0000-0000-000000000000	314ea476-161b-461a-8b8f-b4db9f6b5f08	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-24 15:45:21.638556+00	
+00000000-0000-0000-0000-000000000000	076f03ee-3901-4c26-bef1-4405d211a6c6	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 06:46:25.761371+00	
+00000000-0000-0000-0000-000000000000	bb55d723-b464-4395-a2df-a70227896ebf	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 06:46:25.792886+00	
+00000000-0000-0000-0000-000000000000	ec5b9da0-8403-40f6-bc57-dc8ea22762db	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 07:50:09.972425+00	
+00000000-0000-0000-0000-000000000000	d626b1dc-b6b2-48f5-b89b-56d14e21e244	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 07:50:09.989932+00	
+00000000-0000-0000-0000-000000000000	d9913efd-21e6-4d3b-82a9-98210dd71b47	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 09:08:03.854861+00	
+00000000-0000-0000-0000-000000000000	09eca4e6-6c92-4950-9072-2df59efc335e	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-25 09:08:03.888408+00	
+00000000-0000-0000-0000-000000000000	738d7862-2d63-43fe-8a09-a03655776950	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 14:54:50.82979+00	
+00000000-0000-0000-0000-000000000000	647d1cce-60e4-4d47-8433-4a3779b00ba6	{"action":"token_revoked","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 14:54:50.844976+00	
+00000000-0000-0000-0000-000000000000	7e4089a2-065e-4f8d-9a11-5cd95098fc44	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 14:54:50.950741+00	
+00000000-0000-0000-0000-000000000000	c4dd9f16-42c9-411b-a59f-b780b4c1cdcb	{"action":"login","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"account","traits":{"provider":"email"}}	2026-11-25 14:55:08.593964+00	
+00000000-0000-0000-0000-000000000000	7b2995b4-a4ed-470f-bd8d-96b68cc0f386	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 16:01:13.049862+00	
+00000000-0000-0000-0000-000000000000	b46b2fa9-fa15-4071-a034-bc338e8bef78	{"action":"token_revoked","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 16:01:13.077519+00	
+00000000-0000-0000-0000-000000000000	6a7dfacb-08e6-4852-82ee-eeb443514008	{"action":"token_refreshed","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 17:06:14.05272+00	
+00000000-0000-0000-0000-000000000000	f85898d9-91a0-460d-9d28-dc0d5aeaafb2	{"action":"token_revoked","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-25 17:06:14.071821+00	
+00000000-0000-0000-0000-000000000000	cbf41469-bb94-4489-bb21-aab531d426a9	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-26 08:56:16.907637+00	
+00000000-0000-0000-0000-000000000000	8917c66e-b2eb-431c-b1fc-1e70fd419233	{"action":"token_revoked","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-26 08:56:16.935435+00	
+00000000-0000-0000-0000-000000000000	911186a0-c1de-4976-9be2-b43d4ea65196	{"action":"login","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"account","traits":{"provider":"email"}}	2026-11-26 08:56:31.141641+00	
+00000000-0000-0000-0000-000000000000	c8a1119f-2114-4283-a500-ad3c5f77e182	{"action":"token_refreshed","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-26 10:05:57.88239+00	
+00000000-0000-0000-0000-000000000000	e2b36bd3-f34a-4912-8332-9c413707184d	{"action":"token_revoked","actor_id":"fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d","actor_username":"zoe.serandour@lamingaarchitecture.fr","actor_via_sso":false,"log_type":"token"}	2026-11-26 10:05:57.910589+00	
+00000000-0000-0000-0000-000000000000	c4ab3fc4-5d15-4686-ab6d-fa0ded2ffaf1	{"action":"token_refreshed","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-26 10:18:03.115416+00	
+00000000-0000-0000-0000-000000000000	0d646066-3de7-4013-a638-330c1ccfa547	{"action":"token_revoked","actor_id":"f69a32e7-3971-4fd3-ae12-d601e6cbda6f","actor_username":"aq@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-26 10:18:03.132052+00	
+00000000-0000-0000-0000-000000000000	64e16c83-be90-4177-ae4d-8a42a14825b0	{"action":"token_refreshed","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-27 10:45:43.884279+00	
+00000000-0000-0000-0000-000000000000	d66923a6-be50-4d00-8e8c-5637435310ed	{"action":"token_revoked","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-27 10:45:43.916027+00	
+00000000-0000-0000-0000-000000000000	bdecb338-8a33-4fb5-b513-9b1a197e8728	{"action":"token_refreshed","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-27 13:55:01.527566+00	
+00000000-0000-0000-0000-000000000000	1d3edb01-2eab-4bdf-81ef-daf1b8ba85c7	{"action":"token_revoked","actor_id":"288a0244-feb4-426e-880f-72575fe3f18a","actor_username":"fb@teila-ing.com","actor_via_sso":false,"log_type":"token"}	2026-11-27 13:55:01.549811+00	
 \.
 
 
@@ -15245,7 +15282,7 @@ COPY "auth"."audit_log_entries" ("instance_id", "id", "payload", "created_at", "
 -- Data for Name: custom_oauth_providers; Type: TABLE DATA; Schema: auth; Owner: supabase_auth_admin
 --
 
-COPY "auth"."custom_oauth_providers" ("id", "provider_type", "identifier", "name", "client_id", "client_secret", "acceptable_client_ids", "scopes", "pkce_enabled", "attribute_mapping", "authorization_params", "enabled", "email_optional", "issuer", "discovery_url", "skip_nonce_check", "cached_discovery", "discovery_cached_at", "authorization_url", "token_url", "userinfo_url", "jwks_uri", "created_at", "updated_at", "custom_claims_allowlist") FROM stdin;
+COPY "auth"."custom_oauth_providers" ("id", "provider_type", "identifier", "name", "client_id", "client_secret", "acceptable_client_ids", "scopes", "pkce_enabled", "attribute_mapping", "authorization_params", "enabled", "email_optional", "issuer", "discovery_url", "skip_nonce_check", "cached_discovery", "discovery_cached_at", "authorization_url", "token_url", "userinfo_url", "jwks_uri", "created_at", "updated_at", "custom_claims_allowlist", "client_auth_method", "client_assertion_audience") FROM stdin;
 \.
 
 
@@ -15281,13 +15318,13 @@ COPY "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_pas
 00000000-0000-0000-0000-000000000000	3e6d8e19-97e1-4a96-ab29-8ca3c0af398d	authenticated	authenticated	jeremy.bigon@gmail.com	$2a$10$rcnWuzBl4hIbO1R57VJ7j.4kUQbtQaDIsfpKCOItaLauyTxKrEmW.	2026-08-05 16:03:48.074107+00	\N		2026-08-05 16:03:29.3187+00		\N			\N	2026-10-05 13:35:35.15097+00	{"provider": "email", "providers": ["email"]}	{"job_role": "testeur", "last_name": "BIGON", "enterprise": "SOLER IDE", "first_name": "Jérémy", "email_verified": true}	\N	2026-08-05 16:03:29.402173+00	2026-10-05 13:35:35.164112+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	73b325f5-7f19-4d81-8e8d-5205ccb901b0	authenticated	authenticated	benedicte@bmartinetudes.com	$2a$10$TkGexR/Wu5kcO/A5dXeItem/XJqphKcR/H6nJ32SpyPzRbIJHedy.	2026-10-01 14:39:26.903931+00	2026-10-01 14:36:51.444111+00		\N		\N			\N	2026-10-28 15:52:38.755162+00	{"provider": "email", "providers": ["email"]}	{"job_role": "BET QEB", "last_name": "MARTIN", "enterprise": "EIRL Benedicte MARTIN", "first_name": "Bénédicte", "email_verified": true, "invited_to_project": "e200f342-ab97-44e2-a32c-e8966a4b643c"}	\N	2026-10-01 14:36:51.446597+00	2026-11-07 12:13:26.609991+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	34ccbc11-31c4-40fa-9119-44c395b5a33b	authenticated	authenticated	jfouchard@soler-ide.fr	$2a$10$nk4b8e8z50rBuWoDjCkcz.oG2KeVhQRc.AlAWw9I2tL8Da908b4IG	2026-10-05 12:46:22.444547+00	\N		\N		\N			\N	2026-10-05 15:22:44.334613+00	{"provider": "email", "providers": ["email"]}	{"job_role": "AMO BEE", "last_name": "FOUCHARD", "enterprise": "SOLER IDE", "first_name": "jerome", "email_verified": true}	\N	2026-10-05 12:45:47.715148+00	2026-11-20 18:23:18.362964+00	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	288a0244-feb4-426e-880f-72575fe3f18a	authenticated	authenticated	fb@teila-ing.com	$2a$10$LLznCqXOATxgKa4p7kbF1.U/Ee1JP5rljjGlVyUyeppDORPTrNF7W	2025-04-24 14:35:37.178377+00	\N		\N		2026-04-28 09:38:07.784003+00			\N	2026-10-06 16:21:09.560932+00	{"provider": "email", "roleUser": "kutx_super_admin", "providers": ["email"]}	{"nom": "Betbeder", "role": "BET Réhabilitation", "prenom": "Frédéric", "roleUser": "admin", "entreprise": "Teila", "preferences": {"goToCurrentProjectPhase": true}, "email_verified": true}	\N	2025-04-24 14:35:37.17477+00	2026-11-27 13:55:01.581644+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	805bcc2a-9da5-4306-be21-7636312d76b7	authenticated	authenticated	chipythibault@gmail.com	$2a$10$S45jZ6jY1SzDMSGcBOpN5uj0h1/uVYegCM.2GY5teIt1Fpb9RIoMm	2025-04-24 13:48:06.817812+00	\N		\N	928e46875999d9965bf3c073faae347b222846d27128bb2e1f298769	2026-03-04 08:13:58.576215+00			\N	2026-10-23 20:18:57.434153+00	{"provider": "email", "roleUser": "kutx_super_admin", "providers": ["email"]}	{"nom": "Chipy", "role": "Développeur", "prenom": "Thibault", "roleUser": "admin", "entreprise": "Teila", "preferences": {"goToCurrentProjectPhase": true}, "email_verified": true}	\N	2025-04-24 13:48:06.81102+00	2026-10-28 15:21:41.802662+00	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	authenticated	authenticated	aq@teila-ing.com	$2a$10$OVaIMYx5vivg7MTnNS7BEOsHTKs4NAbVkMarT5RQRk7RjcoemBq.S	2025-06-16 07:26:03.720421+00	\N		\N	f684e7216b0a135c2e85d66a4dbf831039414aced407668d5bd90441	2026-10-07 09:06:16.916667+00			\N	2026-11-09 13:42:22.483201+00	{"provider": "email", "roleUser": "kutx_super_admin", "providers": ["email"]}	{"nom": "Quinteau", "role": "BET Réhabilitation", "prenom": "Antoine", "roleUser": "admin", "entreprise": "Teila", "preferences": {"goToCurrentProjectPhase": true}, "email_verified": true}	\N	2025-06-16 07:26:03.696684+00	2026-11-17 15:44:37.720271+00	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	authenticated	authenticated	zoe.serandour@lamingaarchitecture.fr	$2a$10$72h8JVEHdvCEyl6vhYBA.ewxMjBQDqtsgdQ1ek1Y9C8DG1l.8o8u6	2026-08-26 13:42:34.400726+00	2026-08-26 13:01:52.346313+00		\N		\N			\N	2026-09-16 05:57:46.399628+00	{"provider": "email", "providers": ["email"]}	{"email_verified": true, "invited_to_project": "b0d634bd-1e38-433d-9a88-1c22f19b606b"}	\N	2026-08-26 13:01:52.358154+00	2026-11-26 10:05:57.954653+00	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	authenticated	authenticated	aq@teila-ing.com	$2a$10$OVaIMYx5vivg7MTnNS7BEOsHTKs4NAbVkMarT5RQRk7RjcoemBq.S	2025-06-16 07:26:03.720421+00	\N		\N	f684e7216b0a135c2e85d66a4dbf831039414aced407668d5bd90441	2026-10-07 09:06:16.916667+00			\N	2026-11-26 08:56:31.146641+00	{"provider": "email", "roleUser": "kutx_super_admin", "providers": ["email"]}	{"nom": "Quinteau", "role": "BET Réhabilitation", "prenom": "Antoine", "roleUser": "admin", "entreprise": "Teila", "preferences": {"goToCurrentProjectPhase": true}, "email_verified": true}	\N	2025-06-16 07:26:03.696684+00	2026-11-26 10:18:03.165805+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	dd41172c-4a4d-4538-a47f-10e25dc15dbf	authenticated	authenticated	pbrassier@nobatek.com	$2a$10$NWr.XcnMQ.Y9RJqwzUc1nOa6aZelw1P0JnpZGJkqNBrZ8oAKmmDYe	2025-11-26 10:58:58.221092+00	\N		2025-11-26 10:58:43.599172+00		\N			\N	2025-11-26 14:50:59.369109+00	{"provider": "email", "roleUser": "kutx_user", "providers": ["email"]}	{"nom": "BRASSIER", "sub": "dd41172c-4a4d-4538-a47f-10e25dc15dbf", "role": "Chef d'équipe", "email": "pbrassier@nobatek.com", "prenom": "Pascale", "roleUser": "utilisateur", "entreprise": "NOBATEK", "email_verified": true, "phone_verified": false}	\N	2025-11-26 10:58:43.562454+00	2025-11-26 16:27:44.14413+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	073f91ed-aae0-4905-a7d9-dd46b4ab19e3	authenticated	authenticated	charlottelavaquerie@agence-avec.com	$2a$10$ozerTnzFk/oYOmnDPIjtOe1EWNvnjG8RnLbftqoYB1bMxnz.ATESK	2026-01-15 09:10:03.78467+00	\N		2026-01-15 09:06:57.809095+00		\N			\N	2026-01-15 09:11:39.340958+00	{"provider": "email", "roleUser": "kutx_user", "providers": ["email"]}	{"nom": "Lavaquerie", "sub": "073f91ed-aae0-4905-a7d9-dd46b4ab19e3", "role": "Programmiste", "email": "charlottelavaquerie@agence-avec.com", "prenom": "Charlotte", "roleUser": "utilisateur", "entreprise": "AVEC Ingénierie Programmation", "email_verified": true, "phone_verified": false}	\N	2026-01-15 09:06:57.76726+00	2026-03-12 16:45:57.490975+00	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	288a0244-feb4-426e-880f-72575fe3f18a	authenticated	authenticated	fb@teila-ing.com	$2a$10$LLznCqXOATxgKa4p7kbF1.U/Ee1JP5rljjGlVyUyeppDORPTrNF7W	2025-04-24 14:35:37.178377+00	\N		\N		2026-04-28 09:38:07.784003+00			\N	2026-10-06 16:21:09.560932+00	{"provider": "email", "roleUser": "kutx_super_admin", "providers": ["email"]}	{"nom": "Betbeder", "role": "BET Réhabilitation", "prenom": "Frédéric", "roleUser": "admin", "entreprise": "Teila", "preferences": {"goToCurrentProjectPhase": true}, "email_verified": true}	\N	2025-04-24 14:35:37.17477+00	2026-11-19 13:42:49.862413+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	4e707f71-4ac8-4697-9582-7ad0e0db76b6	authenticated	authenticated	i.grossier@communaute-paysbasque.fr	$2a$10$dvY4h1InRbbsQOnWQue2GuNqPSvfoT62LAOPqYG6VK4mnIIV7xfIO	2026-08-05 12:52:22.288057+00	2026-08-05 12:50:52.868269+00		\N		\N			\N	2026-08-06 10:28:55.59907+00	{"provider": "email", "providers": ["email"]}	{"job_role": "Directeur ", "last_name": "GROSSIER", "enterprise": "CAPB", "first_name": "Iban", "email_verified": true, "invited_to_project": "61ff5b67-73a1-463d-b08b-c9dec91136ed"}	\N	2026-08-05 12:50:52.87154+00	2026-08-06 11:29:22.727743+00	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	authenticated	authenticated	zoe.serandour@lamingaarchitecture.fr	$2a$10$72h8JVEHdvCEyl6vhYBA.ewxMjBQDqtsgdQ1ek1Y9C8DG1l.8o8u6	2026-08-26 13:42:34.400726+00	2026-08-26 13:01:52.346313+00		\N		\N			\N	2026-09-16 05:57:46.399628+00	{"provider": "email", "providers": ["email"]}	{"email_verified": true, "invited_to_project": "b0d634bd-1e38-433d-9a88-1c22f19b606b"}	\N	2026-08-26 13:01:52.358154+00	2026-11-18 15:47:43.461326+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	112457e4-3697-47e0-abdd-4e49e07f05cd	authenticated	authenticated	kutx@teila-ing.com	$2a$10$3g/1L2eD/tyho2miwcxVgeBYZlKxnpP/A7kl1Mojszj3fvBq1YkN2	2025-12-10 16:41:05.443042+00	\N		2025-12-10 16:40:44.289328+00		\N			\N	2025-12-11 13:58:16.80812+00	{"provider": "email", "roleUser": "kutx_user", "providers": ["email"]}	{"nom": "Démo", "sub": "112457e4-3697-47e0-abdd-4e49e07f05cd", "role": "Testeur", "email": "kutx@teila-ing.com", "prenom": "Démo", "roleUser": "utilisateur", "entreprise": "TEILA", "email_verified": true, "phone_verified": false}	\N	2025-12-10 16:40:44.255581+00	2025-12-11 13:58:16.815595+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	authenticated	authenticated	j.vaillant@atec-info.fr	$2a$10$41PGPn9SxvOPzlEM30ZwPOuJU4556WekFaF000QEP3FBAhJ.sRlOy	2025-10-28 15:24:46.90905+00	\N		2025-10-28 15:00:34.65938+00		\N			\N	2026-01-13 16:46:56.215342+00	{"provider": "email", "roleUser": "kutx_user", "providers": ["email"]}	{"nom": "Vaillant", "sub": "53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55", "role": "Economiste", "email": "j.vaillant@atec-info.fr", "prenom": "Jérôme", "roleUser": "utilisateur", "entreprise": "Atec", "email_verified": true, "phone_verified": false}	\N	2025-10-28 15:00:34.617772+00	2026-01-15 20:26:17.0058+00	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	a281eac6-64c0-4eb6-ade5-28778c2a705e	authenticated	authenticated	e.bailles@communaute-paysbasque.fr	$2a$10$O41eZhTDtI7/5/87cjFIzuXW3TPFqwSCLc93JqLi/wjkXvn3JUiLe	2025-10-07 08:40:28.221703+00	\N		\N		\N			\N	2026-03-04 07:57:47.386266+00	{"provider": "email", "roleUser": "kutx_user", "providers": ["email"]}	{"nom": "Bailles", "prenom": "Emmanuelle", "roleUser": "utilisateur", "email_verified": true}	\N	2025-10-07 08:40:28.172566+00	2026-03-04 07:57:47.394081+00	\N	\N			\N		0	\N		\N	f	\N	f
@@ -15377,7 +15414,7 @@ COPY "auth"."sessions" ("id", "user_id", "created_at", "updated_at", "factor_id"
 9f7a68fe-84d4-4df2-965c-da844d78b65b	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-08 09:37:06.631874+00	2026-01-08 11:38:59.094967+00	\N	aal1	\N	2026-01-08 11:38:59.09487	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 8c44e410-e1f3-4b41-9a6a-d2ae6150f6bf	7141fc3c-1c61-4c3f-bf11-c36399e57999	2026-01-19 16:22:27.622286+00	2026-01-20 08:02:13.610584+00	\N	aal1	\N	2026-01-20 08:02:13.610467	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0	85.169.65.170	\N	\N	\N	\N	\N
 1504e85e-b754-4728-acb9-e78932f2fe32	dca28bfd-9890-4919-8258-db75454e63b7	2026-10-28 10:38:17.077368+00	2026-10-28 10:38:17.077368+00	\N	aal1	\N	\N	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36	37.66.88.79	\N	\N	\N	\N	\N
-74f0ceb5-5eb0-4a90-ae2b-20295908a42a	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-16 05:57:46.399735+00	2026-11-18 15:47:43.52586+00	\N	aal1	\N	2026-11-18 15:47:43.525748	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	88.183.202.180	\N	\N	\N	\N	\N
+74f0ceb5-5eb0-4a90-ae2b-20295908a42a	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-16 05:57:46.399735+00	2026-11-26 10:05:58.006896+00	\N	aal1	\N	2026-11-26 10:05:58.006781	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	78.242.85.250	\N	\N	\N	\N	\N
 3daf6e7c-481d-4cf1-9a81-28514fae7754	790c4ea5-dfaa-4758-b330-2b7274d3c1a6	2026-11-10 09:41:56.46889+00	2026-11-10 17:12:08.164124+00	\N	aal1	\N	2026-11-10 17:12:08.16401	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	92.154.31.52	\N	\N	\N	\N	\N
 9edd53ef-56c8-4279-beb2-9e315d7c4d85	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-11-24 10:52:04.209048+00	2025-11-27 09:49:44.541465+00	\N	aal1	\N	2025-11-27 09:49:44.54075	Mozilla/5.0 (iPhone; CPU iPhone OS 18_6_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1	77.133.250.19	\N	\N	\N	\N	\N
 146e6142-9bc1-4cd2-9911-9bfb9a7c9353	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	2025-11-07 06:50:29.748552+00	2025-11-07 09:59:07.695002+00	\N	aal1	\N	2025-11-07 09:59:07.694899	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36	81.250.146.161	\N	\N	\N	\N	\N
@@ -15385,11 +15422,11 @@ c633e748-eb15-4bc7-ba1d-ffa1121ba7a4	d6866f1d-5505-462c-ba53-3d4a74815a6d	2026-0
 c59ff444-f88b-4054-a207-99a0a40397dd	af2c2007-90b7-49ac-9f69-f7f9ce7a8195	2026-01-27 16:20:27.074511+00	2026-01-27 16:20:27.074511+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.142.131.6	\N	\N	\N	\N	\N
 dd6b8dec-8575-424e-b660-5f5c87273850	af2c2007-90b7-49ac-9f69-f7f9ce7a8195	2026-01-27 16:20:44.588605+00	2026-01-27 16:20:44.588605+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.142.131.6	\N	\N	\N	\N	\N
 d921e6a2-72ca-4bd4-a521-b772fa2349ea	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-04 16:10:28.705843+00	2025-12-05 11:49:22.994122+00	\N	aal1	\N	2025-12-05 11:49:22.994016	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
+c5138afa-a576-4d14-a095-3a41543cd6fc	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-08 05:46:02.98577+00	2026-11-24 08:43:16.888399+00	\N	aal1	\N	2026-11-24 08:43:16.888286	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36	78.242.146.154	\N	\N	\N	\N	\N
 636e6d7e-7b5c-4b2b-9073-b257eeac2dcb	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-11 17:16:25.587304+00	2025-12-12 08:51:16.367894+00	\N	aal1	\N	2025-12-12 08:51:16.367778	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 e2f8451d-6434-47be-9e18-0f3864653cef	596beb0e-e92f-4535-a7d7-623694f78c95	2025-12-08 18:24:57.615525+00	2025-12-10 22:22:37.784051+00	\N	aal1	\N	2025-12-10 22:22:37.783954	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6.1 Safari/605.1.15	193.248.228.108	\N	\N	\N	\N	\N
 0ed50541-5d4a-4367-8ee9-5ce239cc8767	596beb0e-e92f-4535-a7d7-623694f78c95	2025-12-09 10:29:27.307431+00	2025-12-21 16:38:58.918399+00	\N	aal1	\N	2025-12-21 16:38:58.918285	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15	78.244.76.56	\N	\N	\N	\N	\N
 519d946e-955c-4f41-b74a-1fc46570c67b	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-19 13:34:55.42812+00	2025-12-22 10:21:02.728777+00	\N	aal1	\N	2025-12-22 10:21:02.728665	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
-c5138afa-a576-4d14-a095-3a41543cd6fc	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-08 05:46:02.98577+00	2026-10-20 11:33:15.723636+00	\N	aal1	\N	2026-10-20 11:33:15.723527	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36	37.167.11.246	\N	\N	\N	\N	\N
 d0a28160-a6a6-49c0-b5c3-ef25c81c112f	805bcc2a-9da5-4306-be21-7636312d76b7	2026-08-31 08:41:22.562681+00	2026-08-31 15:36:25.278102+00	\N	aal1	\N	2026-08-31 15:36:25.277999	Mozilla/5.0 (X11; Linux x86_64; rv:154.0) Gecko/20100101 Firefox/154.0	193.142.130.177	\N	\N	\N	\N	\N
 4f14e749-2f2b-42fd-afe7-2740f595da69	288a0244-feb4-426e-880f-72575fe3f18a	2026-09-03 08:37:36.998799+00	2026-09-21 13:33:43.613949+00	\N	aal1	\N	2026-09-21 13:33:43.613851	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15	193.142.130.177	\N	\N	\N	\N	\N
 58690e42-ec12-48b3-b5d8-2a8f3b1d6e1d	288a0244-feb4-426e-880f-72575fe3f18a	2026-09-08 14:21:05.546021+00	2026-09-28 13:21:58.266825+00	\N	aal1	\N	2026-09-28 13:21:58.266719	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15	193.142.130.177	\N	\N	\N	\N	\N
@@ -15405,6 +15442,7 @@ a829bbad-5ee0-4b5c-a138-ca5b94bd5b5a	f8b97e65-f6c9-434a-8ffc-66cc9f1491cd	2026-0
 5fe9b23f-fe6c-4080-92a6-ce3560f310b7	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-11-27 09:49:46.70617+00	2025-12-19 11:02:37.260394+00	\N	aal1	\N	2025-12-19 11:02:37.26028	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.88	\N	\N	\N	\N	\N
 b54cf125-8fda-4c4f-8001-8f8720e5a9ad	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-12 09:10:04.54836+00	2025-12-12 15:18:59.472415+00	\N	aal1	\N	2025-12-12 15:18:59.471598	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 70550d8c-1899-44f3-aee6-bb5a876e6c88	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-14 11:54:06.399627+00	2025-12-14 11:54:06.399627+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	77.140.65.232	\N	\N	\N	\N	\N
+87f3a249-e0f0-4bbc-911f-60bdc73fcf62	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-25 14:55:08.59936+00	2026-11-26 08:56:17.056649+00	\N	aal1	\N	2026-11-26 08:56:17.056545	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	81.249.219.113	\N	\N	\N	\N	\N
 7df42ed2-2c99-446d-86b6-f5ee2604cbdb	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-19 14:24:14.957788+00	2026-01-07 14:57:20.130943+00	\N	aal1	\N	2026-01-07 14:57:20.130847	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.144	\N	\N	\N	\N	\N
 316f33a4-6b4d-46f8-9593-294b200edf1e	288a0244-feb4-426e-880f-72575fe3f18a	2026-10-06 16:21:09.558491+00	2026-10-06 16:21:09.558491+00	\N	aal1	\N	\N	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1	176.145.73.191	\N	\N	\N	\N	\N
 e561b0ba-639a-4f20-9423-057466830fd5	0ee15c0f-9f07-4810-9730-058cb1d8ad89	2026-10-16 11:28:34.799017+00	2026-11-05 15:42:35.19118+00	\N	aal1	\N	2026-11-05 15:42:35.191081	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	193.142.130.174	\N	\N	\N	\N	\N
@@ -15441,6 +15479,7 @@ eab52323-bec3-4fbb-88bb-abea9595ef19	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-0
 7c5da5cb-18c1-46c0-930a-1f363d162c75	288a0244-feb4-426e-880f-72575fe3f18a	2026-10-06 16:21:09.561039+00	2026-10-06 17:35:07.005832+00	\N	aal1	\N	2026-10-06 17:35:07.005725	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1	176.145.64.95	\N	\N	\N	\N	\N
 c8f8071c-9be9-4953-8def-9848f50239db	d6866f1d-5505-462c-ba53-3d4a74815a6d	2026-01-26 09:18:14.035719+00	2026-02-03 15:08:10.475047+00	\N	aal1	\N	2026-02-03 15:08:10.474377	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36	82.96.146.67	\N	\N	\N	\N	\N
 64c757af-775a-43da-9a0f-e1040bd9b599	fd72078b-f9c1-45fc-84f4-1def4d446d9a	2026-10-12 15:14:34.026802+00	2026-10-13 11:21:47.178292+00	\N	aal1	\N	2026-10-13 11:21:47.178183	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0	89.88.73.171	\N	\N	\N	\N	\N
+b5cdb2b6-b5d4-4253-bdd5-01c6a0696e67	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-26 08:56:31.146756+00	2026-11-26 08:56:31.146756+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	81.249.219.113	\N	\N	\N	\N	\N
 15c433a6-c55e-4908-ba3c-4e86ce8ef653	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-15 14:36:57.548643+00	2026-01-15 14:36:57.548643+00	\N	aal1	\N	\N	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.250.227	\N	\N	\N	\N	\N
 ee7406dc-ec8a-4edf-a05a-775d6b00f031	073f91ed-aae0-4905-a7d9-dd46b4ab19e3	2026-01-15 09:11:39.341629+00	2026-03-12 16:45:57.50664+00	\N	aal1	\N	2026-03-12 16:45:57.506525	Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:148.0) Gecko/20100101 Firefox/148.0	90.47.55.211	\N	\N	\N	\N	\N
 8fb768f7-e822-4e9f-bc0d-5a5f3f44b27a	d6866f1d-5505-462c-ba53-3d4a74815a6d	2026-01-12 09:36:34.800877+00	2026-09-02 14:40:31.394154+00	\N	aal1	\N	2026-09-02 14:40:31.39405	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36	82.96.146.67	\N	\N	\N	\N	\N
@@ -15458,8 +15497,8 @@ e51a5e15-5b5e-4414-9f80-95f8e95ef1aa	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-1
 5221a0aa-3a46-4a6a-bafa-33d5b1b92de2	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-09 06:56:46.491245+00	2026-01-09 06:56:46.491245+00	\N	aal1	\N	\N	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.122	\N	\N	\N	\N	\N
 44fd6d0a-77e5-4d97-951d-ae24250e5b0f	dd41172c-4a4d-4538-a47f-10e25dc15dbf	2025-11-26 10:59:01.855742+00	2025-11-26 14:50:34.487574+00	\N	aal1	\N	2025-11-26 14:50:34.487441	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	212.133.41.99	\N	\N	\N	\N	\N
 ab849e2b-6562-4467-bd13-399a1995021b	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-10-26 14:32:22.295875+00	2026-11-05 12:53:21.804671+00	\N	aal1	\N	2026-11-05 12:53:21.80457	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	193.142.130.176	\N	\N	\N	\N	\N
-8e398221-7e5f-4819-92c2-d127569ad451	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-05 08:48:36.181489+00	2026-11-10 09:19:24.77031+00	\N	aal1	\N	2026-11-10 09:19:24.770208	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36	193.142.130.177	\N	\N	\N	\N	\N
 9d0dcc49-0f5b-471d-9720-695d856679ed	b3c623b3-1e2c-4058-b7c9-990fb76c5498	2026-08-27 06:35:54.485648+00	2026-08-27 06:35:54.485648+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36	82.96.151.85	\N	\N	\N	\N	\N
+8e398221-7e5f-4819-92c2-d127569ad451	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-05 08:48:36.181489+00	2026-11-24 09:57:52.169147+00	\N	aal1	\N	2026-11-24 09:57:52.169039	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36	92.92.129.49	\N	\N	\N	\N	\N
 2dd86c06-fba4-4917-a591-acc9c521ed4d	891259ea-9b28-4f06-a1f9-16a00b294b18	2026-08-05 13:48:21.01383+00	2026-09-21 08:41:45.350557+00	\N	aal1	\N	2026-09-21 08:41:45.350441	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36	88.176.217.163	\N	\N	\N	\N	\N
 5f648b06-764b-4726-b154-222503974a75	f8b97e65-f6c9-434a-8ffc-66cc9f1491cd	2026-05-05 07:37:58.115998+00	2026-05-05 07:37:58.115998+00	\N	aal1	\N	\N	Mozilla/5.0 (X11; Linux x86_64; rv:150.0) Gecko/20100101 Firefox/150.0	92.184.110.129	\N	\N	\N	\N	\N
 cdacc8cc-405c-433f-8446-67bae6c821d4	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-22 10:21:07.431044+00	2026-01-02 09:15:27.81707+00	\N	aal1	\N	2026-01-02 09:15:27.815175	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	88.176.9.234	\N	\N	\N	\N	\N
@@ -15491,7 +15530,7 @@ f5120d09-f9e9-44c6-a708-4ff700a348cc	4e707f71-4ac8-4697-9582-7ad0e0db76b6	2026-0
 2c94ae03-7c16-472a-8b71-9e8a4a57fa45	0ca18369-126a-4fa4-9982-9615d7a2ebc0	2026-10-05 13:33:51.058156+00	2026-10-05 13:33:51.058156+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36	88.176.217.163	\N	\N	\N	\N	\N
 0228108b-b241-49f7-bf26-9868620cfe56	2d01c92d-5401-430a-8033-64a58de3b849	2026-04-09 11:42:23.980622+00	2026-05-18 13:28:34.104863+00	\N	aal1	\N	2026-05-18 13:28:34.104773	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36	185.219.241.5	\N	\N	\N	\N	\N
 46adae4a-92f1-41c8-a910-ad81365a4440	b3c623b3-1e2c-4058-b7c9-990fb76c5498	2026-08-27 06:59:05.462713+00	2026-08-29 11:48:15.954846+00	\N	aal1	\N	2026-08-29 11:48:15.954739	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36	81.220.176.162	\N	\N	\N	\N	\N
-99d6fc82-008d-4e0e-a8aa-7554bfb3aaa3	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-05 13:43:40.007028+00	2026-11-17 15:44:37.787756+00	\N	aal1	\N	2026-11-17 15:44:37.787642	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	193.142.130.176	\N	\N	\N	\N	\N
+99d6fc82-008d-4e0e-a8aa-7554bfb3aaa3	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-05 13:43:40.007028+00	2026-11-26 10:18:03.20708+00	\N	aal1	\N	2026-11-26 10:18:03.206979	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	81.249.219.113	\N	\N	\N	\N	\N
 f2e8c350-bd85-4682-a43b-a9a45b273fc9	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-11-25 11:49:10.955777+00	2025-11-26 09:55:06.813439+00	\N	aal1	\N	2025-11-26 09:55:06.813314	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 35b45bd5-1626-4da1-8514-dbc941e4252e	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-09 07:15:27.608605+00	2026-01-09 07:15:27.608605+00	\N	aal1	\N	\N	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.122	\N	\N	\N	\N	\N
 e591f307-27be-4382-b59a-7d2cf90e9a1d	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	2025-12-06 10:27:59.772841+00	2026-01-09 08:38:46.801453+00	\N	aal1	\N	2026-01-09 08:38:46.801354	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.248.130.209	\N	\N	\N	\N	\N
@@ -15542,20 +15581,19 @@ e9273a68-5616-411d-bf4e-0529ad4e760a	596beb0e-e92f-4535-a7d7-623694f78c95	2025-1
 6891008d-a86c-43ce-b505-11b6b7af5620	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-11-28 13:49:24.597152+00	2025-12-04 16:10:23.107589+00	\N	aal1	\N	2025-12-04 16:10:23.10623	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 1e847db9-be89-40a3-823c-28828937f06d	a281eac6-64c0-4eb6-ade5-28778c2a705e	2025-10-07 14:51:55.851709+00	2026-03-04 07:57:38.30512+00	\N	aal1	\N	2026-03-04 07:57:38.305033	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	193.142.130.180	\N	\N	\N	\N	\N
 3da04baf-455b-4705-864e-d96d6f3c9b51	1dcb8a9a-ccb4-4aed-b4a8-59df4b1ddd1a	2026-03-04 08:14:31.020813+00	2026-03-04 08:14:31.020813+00	\N	aal1	\N	\N	@supabase-infra/mgmt-api/4cca81a	3.250.196.107	\N	\N	\N	\N	\N
-58d87e89-82de-4822-9a4c-ddde0b838aac	288a0244-feb4-426e-880f-72575fe3f18a	2026-10-01 10:12:25.564471+00	2026-11-19 07:30:57.786753+00	\N	aal1	\N	2026-11-19 07:30:57.786646	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15	212.133.41.37	\N	\N	\N	\N	\N
 53c1e66a-fd90-491c-894b-37c70487c32b	596beb0e-e92f-4535-a7d7-623694f78c95	2025-12-09 08:54:19.186695+00	2025-12-09 13:01:39.703599+00	\N	aal1	\N	2025-12-09 13:01:39.703495	Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1	78.242.221.199	\N	\N	\N	\N	\N
 f80d0668-3fb1-4faf-913c-4cde674bcf5f	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	2025-11-07 13:04:39.369502+00	2025-11-10 07:57:01.994218+00	\N	aal1	\N	2025-11-10 07:57:01.994096	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36	109.223.45.205	\N	\N	\N	\N	\N
 8ef29e0f-3792-448b-af7f-642134a35bc1	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-12 15:19:04.451988+00	2025-12-14 11:54:00.838082+00	\N	aal1	\N	2025-12-14 11:54:00.837978	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	77.140.65.232	\N	\N	\N	\N	\N
 c6596814-4c0f-4c19-b0fd-417305296c5b	f2463e61-cf88-4591-931f-b3ffdaca79d4	2026-08-31 08:34:25.318847+00	2026-10-29 08:31:28.511218+00	\N	aal1	\N	2026-10-29 08:31:28.51111	Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:157.0) Gecko/20100101 Firefox/157.0	82.96.151.85	\N	\N	\N	\N	\N
 4156a700-afd1-48a5-a20d-a389b915c869	7b394714-6680-487f-9fc5-88f76e79f3ee	2025-12-19 09:24:59.595928+00	2025-12-19 13:34:49.353667+00	\N	aal1	\N	2025-12-19 13:34:49.353556	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
 55b34ef3-597d-4885-8fc3-08b7f2137746	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-02 10:46:44.554099+00	2026-01-07 13:42:44.750048+00	\N	aal1	\N	2026-01-07 13:42:44.749941	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.248.55.63	\N	\N	\N	\N	\N
+58d87e89-82de-4822-9a4c-ddde0b838aac	288a0244-feb4-426e-880f-72575fe3f18a	2026-10-01 10:12:25.564471+00	2026-11-27 13:55:01.638554+00	\N	aal1	\N	2026-11-27 13:55:01.637721	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Safari/605.1.15	193.142.130.177	\N	\N	\N	\N	\N
 029f9279-c0f1-4130-853d-c991aac28d52	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	2026-01-13 01:55:02.45213+00	2026-01-13 16:46:18.379913+00	\N	aal1	\N	2026-01-13 16:46:18.379799	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36	193.248.130.209	\N	\N	\N	\N	\N
 74cc2ee9-a696-413c-8b6d-23ea67ef7b78	5ad166fc-64ba-4a19-8c9d-1e39356d69d7	2026-10-05 07:44:43.577325+00	2026-10-05 07:44:43.577325+00	\N	aal1	\N	\N	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15	193.142.130.177	\N	\N	\N	\N	\N
 692d12f6-5141-4942-ac08-1ffdaba451b5	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-09 11:06:17.132472+00	2026-11-09 13:18:16.936744+00	\N	aal1	\N	2026-11-09 13:18:16.936641	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	193.142.130.176	\N	\N	\N	\N	\N
 fa3318e1-7316-4e1f-b7b2-c458ad4396ea	635b79d1-29d3-4074-a620-f9c772f7dfc8	2026-10-07 12:34:10.428009+00	2026-11-10 07:11:57.882981+00	\N	aal1	\N	2026-11-10 07:11:57.882876	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1	92.184.147.3	\N	\N	\N	\N	\N
 f7dc72e2-120b-48a7-bae0-4e637ebdbb38	1dcb8a9a-ccb4-4aed-b4a8-59df4b1ddd1a	2026-03-04 08:16:57.445892+00	2026-03-04 08:16:57.445892+00	\N	aal1	\N	\N	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36	193.142.130.180	\N	\N	\N	\N	\N
 07a8ed98-17d6-4a3d-9327-c9001c6c77ac	1dcb8a9a-ccb4-4aed-b4a8-59df4b1ddd1a	2026-03-04 08:17:52.722846+00	2026-03-04 09:47:35.078743+00	\N	aal1	\N	2026-03-04 09:47:35.078622	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Mobile Safari/537.36	77.205.18.97	\N	\N	\N	\N	\N
-70451e3b-5834-483a-894d-21d8e7418d4a	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-09 13:42:22.483958+00	2026-11-09 14:40:34.487144+00	\N	aal1	\N	2026-11-09 14:40:34.487038	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	193.142.130.176	\N	\N	\N	\N	\N
 1f3496ce-0004-423d-8acd-79f667ef90fb	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-07 14:57:23.434037+00	2026-01-09 06:56:44.327736+00	\N	aal1	\N	2026-01-09 06:56:44.327632	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.122	\N	\N	\N	\N	\N
 f934c3fd-2902-418e-bc9e-336c70a945fe	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-09 08:07:37.500751+00	2026-01-09 09:30:04.980299+00	\N	aal1	\N	2026-01-09 09:30:04.980211	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.101	\N	\N	\N	\N	\N
 b851190c-689c-45b0-b3b1-7e560f060cbe	596beb0e-e92f-4535-a7d7-623694f78c95	2025-11-17 10:23:14.179804+00	2025-12-01 17:53:58.379376+00	\N	aal1	\N	2025-12-01 17:53:58.379269	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15	37.65.163.169	\N	\N	\N	\N	\N
@@ -15564,6 +15602,7 @@ b851190c-689c-45b0-b3b1-7e560f060cbe	596beb0e-e92f-4535-a7d7-623694f78c95	2025-1
 dbed9cf2-81ec-4e68-84b2-b3969149c9f0	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-07 14:33:07.151983+00	2026-09-10 14:13:42.023596+00	\N	aal1	\N	2026-09-10 14:13:42.023507	Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1	193.142.130.174	\N	\N	\N	\N	\N
 fec80280-ea64-4cd1-b26a-7f24416ea0b6	7b394714-6680-487f-9fc5-88f76e79f3ee	2026-01-09 14:59:47.446929+00	2026-01-09 16:04:52.820171+00	\N	aal1	\N	2026-01-09 16:04:52.820078	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1	77.133.249.122	\N	\N	\N	\N	\N
 496646f6-5785-49b9-90c0-795a7c5847a5	0ee15c0f-9f07-4810-9730-058cb1d8ad89	2026-10-07 15:37:30.751168+00	2026-10-16 11:28:31.146685+00	\N	aal1	\N	2026-10-16 11:28:31.145959	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36	188.78.197.249	\N	\N	\N	\N	\N
+70451e3b-5834-483a-894d-21d8e7418d4a	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-11-09 13:42:22.483958+00	2026-11-25 14:54:50.96008+00	\N	aal1	\N	2026-11-25 14:54:50.956888	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	81.249.219.113	\N	\N	\N	\N	\N
 3883a520-12a2-4a29-ad5e-065a2ef671bd	d6866f1d-5505-462c-ba53-3d4a74815a6d	2026-06-08 13:10:38.243699+00	2026-06-09 11:47:28.251929+00	\N	aal1	\N	2026-06-09 11:47:28.251817	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0	82.96.146.67	\N	\N	\N	\N	\N
 7686b864-c1a5-47dd-b987-f8d043171567	d6866f1d-5505-462c-ba53-3d4a74815a6d	2026-06-09 11:43:18.883421+00	2026-07-02 14:50:21.28332+00	\N	aal1	\N	2026-07-02 14:50:21.283213	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36	82.96.146.67	\N	\N	\N	\N	\N
 bacf61c9-092f-4aa8-b7f8-d41891901fff	2d01c92d-5401-430a-8033-64a58de3b849	2026-04-09 07:23:23.621758+00	2026-04-09 07:23:23.621758+00	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	83.193.211.141	\N	\N	\N	\N	\N
@@ -15660,6 +15699,7 @@ f80d0668-3fb1-4faf-913c-4cde674bcf5f	2025-11-07 13:04:39.413579+00	2025-11-07 13
 085a06c2-c413-4efe-8b41-fbc5294396d3	2026-09-18 08:08:35.900783+00	2026-09-18 08:08:35.900783+00	password	9b3c5219-a168-43a1-82a3-e4730bb6b0aa
 c5138afa-a576-4d14-a095-3a41543cd6fc	2026-09-08 05:46:03.125657+00	2026-09-08 05:46:03.125657+00	password	4b81272c-5aad-4ae4-aba1-4b256835a525
 4560de28-1bcc-421a-a729-7739d3879425	2026-11-05 17:08:32.315653+00	2026-11-05 17:08:32.315653+00	password	5fb7a814-c1e6-40c0-9bbd-6f4f40e31a84
+87f3a249-e0f0-4bbc-911f-60bdc73fcf62	2026-11-25 14:55:08.62371+00	2026-11-25 14:55:08.62371+00	password	a4261062-5fb6-48eb-866c-10020e7a6c56
 e907cfd3-e73d-4463-8a46-ffa82dcaf27b	2026-01-14 16:11:42.545514+00	2026-01-14 16:11:42.545514+00	password	77c6f367-4920-4867-81a3-c0f2fd8c2be9
 5f648b06-764b-4726-b154-222503974a75	2026-05-05 07:37:58.206657+00	2026-05-05 07:37:58.206657+00	password	7b8547c0-4e4e-4e3e-86a1-7aeff188c157
 15c433a6-c55e-4908-ba3c-4e86ce8ef653	2026-01-15 14:36:57.551682+00	2026-01-15 14:36:57.551682+00	password	254d720b-f9bf-4688-8222-42f5b90d038a
@@ -15713,6 +15753,7 @@ e51a5e15-5b5e-4414-9f80-95f8e95ef1aa	2026-11-05 08:48:30.979424+00	2026-11-05 08
 8e398221-7e5f-4819-92c2-d127569ad451	2026-11-05 08:48:36.188608+00	2026-11-05 08:48:36.188608+00	password	38be49b0-07f2-47b8-80f1-af4031d391f7
 692d12f6-5141-4942-ac08-1ffdaba451b5	2026-11-09 11:06:17.211617+00	2026-11-09 11:06:17.211617+00	password	3ad705bf-1d69-44a6-8ec5-20f4a6d7f019
 4ac265b8-cf34-4073-8766-9818bcdd847b	2026-01-15 15:10:54.957105+00	2026-01-15 15:10:54.957105+00	password	c590763d-bc21-45e4-aa0b-f93d84171638
+b5cdb2b6-b5d4-4253-bdd5-01c6a0696e67	2026-11-26 08:56:31.170588+00	2026-11-26 08:56:31.170588+00	password	ec4c4cdd-8443-4b1a-b59d-72cab5ef96c6
 a6aafe58-83be-470e-ad5e-80b73e48c4f7	2026-01-22 16:39:07.386569+00	2026-01-22 16:39:07.386569+00	password	9c384ca9-fac5-4a56-8841-5335117c9146
 b096a946-9ef0-43ba-97f7-6a417f9934c4	2026-09-24 15:47:30.424777+00	2026-09-24 15:47:30.424777+00	password	391c46fe-472e-4bc9-bf0f-ba9e29aef484
 58d87e89-82de-4822-9a4c-ddde0b838aac	2026-10-01 10:12:25.662145+00	2026-10-01 10:12:25.662145+00	password	29571913-8793-4804-9b1c-e4ef278ee055
@@ -15871,6 +15912,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	5555	2ytbru45ohbv	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-03-06 15:23:51.886409+00	2026-03-09 13:44:53.878559+00	3n3wjnek6vic	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	5990	oxv66xueqkx4	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-21 15:05:55.471049+00	2026-04-21 16:04:29.460393+00	m7luafmya4na	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	6774	7sjxqiunlhvr	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-19 14:21:49.009628+00	2026-06-22 07:11:51.693072+00	h5yp4r7iitqh	8fb768f7-e822-4e9f-bc0d-5a5f3f44b27a
+00000000-0000-0000-0000-000000000000	8638	32thkui5yrn2	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-11-25 17:06:14.088378+00	2026-11-27 10:45:43.917997+00	x7z22cpi3fj5	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	7839	vkyaoajmkv7y	f2463e61-cf88-4591-931f-b3ffdaca79d4	t	2026-09-10 08:02:33.117214+00	2026-09-10 11:10:59.809264+00	etludadh6y5t	c6596814-4c0f-4c19-b0fd-417305296c5b
 00000000-0000-0000-0000-000000000000	8484	ofk6ptae4tur	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-10-28 14:49:14.930602+00	2026-10-28 16:15:49.029473+00	aawh2tbbfx3c	ab849e2b-6562-4467-bd13-399a1995021b
 00000000-0000-0000-0000-000000000000	6807	hiwrchkyz5xs	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-23 10:01:38.64094+00	2026-06-23 11:19:52.112502+00	ffx4swrehifx	7686b864-c1a5-47dd-b987-f8d043171567
@@ -15915,7 +15957,9 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	6026	xykfmgoyv4bz	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-23 14:16:30.896903+00	2026-04-23 15:24:45.776054+00	3jqap3hplzw2	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	8409	6d2mwl4mrtaz	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-10-21 14:57:43.692922+00	2026-10-22 09:47:55.012062+00	k2d74jxiw6lv	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	6607	7ctpecbxzpkx	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-08 14:08:48.458887+00	2026-06-08 15:07:30.70485+00	dqca2megunv5	3883a520-12a2-4a29-ad5e-065a2ef671bd
+00000000-0000-0000-0000-000000000000	8639	n7hh7uo6bvde	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-26 08:56:16.967438+00	2026-11-26 08:56:16.967438+00	3hmtzd3nbzkb	87f3a249-e0f0-4bbc-911f-60bdc73fcf62
 00000000-0000-0000-0000-000000000000	7978	n3ld7o5jkzey	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-16 08:23:34.812392+00	2026-09-21 08:03:06.473089+00	2jcgjhmk35og	cb7ad6c5-db83-4b21-b06a-e209d9e47035
+00000000-0000-0000-0000-000000000000	8640	42jq2tlib5my	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-26 08:56:31.167726+00	2026-11-26 08:56:31.167726+00	\N	b5cdb2b6-b5d4-4253-bdd5-01c6a0696e67
 00000000-0000-0000-0000-000000000000	7581	73n3kd5f7q7d	b3c623b3-1e2c-4058-b7c9-990fb76c5498	f	2026-08-27 06:35:54.516991+00	2026-08-27 06:35:54.516991+00	\N	9d0dcc49-0f5b-471d-9720-695d856679ed
 00000000-0000-0000-0000-000000000000	6808	6dzujxs2z6lf	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-23 11:19:52.136056+00	2026-06-23 12:19:16.855772+00	hiwrchkyz5xs	7686b864-c1a5-47dd-b987-f8d043171567
 00000000-0000-0000-0000-000000000000	7037	7cqdhp76253h	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-07-09 11:56:44.593154+00	2026-07-09 13:04:59.142574+00	5mfbhwhk4iol	4a2acebb-11a6-49e5-89fb-614ac8292617
@@ -15959,10 +16003,11 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8486	b3n2vd6lunl7	73b325f5-7f19-4d81-8e8d-5205ccb901b0	f	2026-10-28 15:33:27.449234+00	2026-10-28 15:33:27.449234+00	vb62wpk6vklp	b54fd9e8-694f-439b-b71c-5a1186f7e636
 00000000-0000-0000-0000-000000000000	5926	pd2esn4xh6ad	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-04-16 20:34:46.801243+00	2026-04-18 13:24:12.464491+00	fylazohxdryl	6cfcae20-5443-430e-a8a4-08a7a60c5477
 00000000-0000-0000-0000-000000000000	6237	keqxo25caae3	f8b97e65-f6c9-434a-8ffc-66cc9f1491cd	t	2026-05-12 12:10:36.378676+00	2026-05-18 13:28:18.623402+00	hcb3hkcgh5rt	517355c2-492f-4234-a909-857fcb93690b
-00000000-0000-0000-0000-000000000000	8609	cmipssnutnb3	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	f	2026-11-18 15:47:43.444016+00	2026-11-18 15:47:43.444016+00	6toz2xk7vazt	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	7636	nqnxlpbx5vbh	b3c623b3-1e2c-4058-b7c9-990fb76c5498	t	2026-08-27 19:53:02.136779+00	2026-08-29 11:48:15.853015+00	wx7tvsad5h4l	46adae4a-92f1-41c8-a910-ad81365a4440
 00000000-0000-0000-0000-000000000000	6272	bsmzklv67qhb	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-05-13 14:12:18.805057+00	2026-05-20 09:58:32.691535+00	kurfcpcc72nw	7399bf76-0152-4fce-9f9d-e9355785e9e5
+00000000-0000-0000-0000-000000000000	8609	cmipssnutnb3	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-18 15:47:43.444016+00	2026-11-22 08:45:08.75947+00	6toz2xk7vazt	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	6809	vmeocgiyhkrn	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-23 12:19:16.871622+00	2026-06-23 13:19:16.981196+00	6dzujxs2z6lf	7686b864-c1a5-47dd-b987-f8d043171567
+00000000-0000-0000-0000-000000000000	8641	kow7onqa24oh	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	f	2026-11-26 10:05:57.934312+00	2026-11-26 10:05:57.934312+00	mfi7h65h3hj3	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8277	xtl3qa453oc7	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-10-06 14:39:48.847917+00	2026-10-07 06:38:53.546764+00	dw2hls6lx4do	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8140	otp4dvydzhl7	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-25 15:38:39.834979+00	2026-09-28 12:36:35.060692+00	jy7oc22btw3y	13e28531-807d-4524-b4a4-829a1b5e06a8
 00000000-0000-0000-0000-000000000000	8169	rkdrskqwbymq	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-30 09:22:49.321589+00	2026-09-30 10:21:03.325395+00	72zfcxvohcf4	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
@@ -15992,6 +16037,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	5418	ekuhtsemx6dd	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-02-19 14:14:50.824887+00	2026-02-19 15:24:05.73142+00	2v7rpbifnz5w	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
 00000000-0000-0000-0000-000000000000	5772	vhdlt27t3okn	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-02 10:28:35.305196+00	2026-04-03 12:57:40.63983+00	gt44vk5ugepz	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
 00000000-0000-0000-0000-000000000000	8238	hkmsnfre5gkl	5ad166fc-64ba-4a19-8c9d-1e39356d69d7	t	2026-10-05 10:28:12.677571+00	2026-10-05 11:58:02.301004+00	z7i7ywnv6ge4	938efeda-33e3-442e-9d2a-992dfb2c4211
+00000000-0000-0000-0000-000000000000	8642	npozdr7i4bqt	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-26 10:18:03.154548+00	2026-11-26 10:18:03.154548+00	7m7du4t72kv6	99d6fc82-008d-4e0e-a8aa-7554bfb3aaa3
 00000000-0000-0000-0000-000000000000	6609	y2codds425sf	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-08 15:07:30.719581+00	2026-06-08 16:06:04.572825+00	7ctpecbxzpkx	3883a520-12a2-4a29-ad5e-065a2ef671bd
 00000000-0000-0000-0000-000000000000	8082	xso3nshaysgg	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-21 08:48:09.684904+00	2026-09-21 09:46:19.286256+00	u34evnnjhieg	4f14e749-2f2b-42fd-afe7-2740f595da69
 00000000-0000-0000-0000-000000000000	8487	a2mpyxefs2ij	73b325f5-7f19-4d81-8e8d-5205ccb901b0	t	2026-10-28 15:52:38.779577+00	2026-10-28 16:51:01.74429+00	\N	3343d74a-f55e-488c-9dae-f85baf005a71
@@ -16028,6 +16074,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	7460	axsds5uiv6fv	0f368ba0-0dac-409b-9272-f9608bc3ba66	t	2026-08-11 14:34:33.952354+00	2026-08-13 07:47:29.831642+00	cp7hwug5rz2y	1d732ebe-c940-497f-b233-16ebcbdcda17
 00000000-0000-0000-0000-000000000000	7040	m5tpddzwt556	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-07-09 13:04:59.163618+00	2026-07-09 14:06:09.054867+00	7cqdhp76253h	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	8023	3akufbsyv4zw	84042a3f-1b83-486a-b4cb-c25573948ae3	t	2026-09-17 12:33:08.810933+00	2026-09-18 08:08:31.265518+00	\N	6db50f33-1eaf-45ce-ae78-3a426ef1c351
+00000000-0000-0000-0000-000000000000	8643	dtk53f7qbjvy	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-11-27 10:45:43.940469+00	2026-11-27 13:55:01.55308+00	32thkui5yrn2	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	6880	7cmtyzju57tw	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-07-01 10:16:37.082565+00	2026-07-01 11:54:58.074045+00	e4fcsc6mnqvx	7686b864-c1a5-47dd-b987-f8d043171567
 00000000-0000-0000-0000-000000000000	8453	z5nszgsliuwv	73b325f5-7f19-4d81-8e8d-5205ccb901b0	t	2026-10-26 13:23:10.729545+00	2026-10-26 14:21:27.527475+00	zynxid3q26zo	96379290-2589-4def-a640-b6bdaae029a2
 00000000-0000-0000-0000-000000000000	6919	5gedf6wujt4x	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-07-02 13:05:56.010782+00	2026-07-02 14:50:21.233777+00	qtxdgj6tdxsc	7686b864-c1a5-47dd-b987-f8d043171567
@@ -16059,6 +16106,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8084	65vgdhjzc3eu	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	f	2026-09-21 09:39:39.73129+00	2026-09-21 09:39:39.73129+00	7lh43mnvg3dq	cb7ad6c5-db83-4b21-b06a-e209d9e47035
 00000000-0000-0000-0000-000000000000	8612	keiak7pw46hm	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-19 01:04:05.868971+00	2026-11-19 11:16:04.21971+00	eztngoo7gcvr	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	6611	gkvpltloacjx	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-08 16:06:04.59607+00	2026-06-09 07:32:46.552042+00	y2codds425sf	3883a520-12a2-4a29-ad5e-065a2ef671bd
+00000000-0000-0000-0000-000000000000	8644	cerxbxyt7nus	288a0244-feb4-426e-880f-72575fe3f18a	f	2026-11-27 13:55:01.568919+00	2026-11-27 13:55:01.568919+00	dtk53f7qbjvy	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	8489	djxvzbyxeb5v	f2463e61-cf88-4591-931f-b3ffdaca79d4	t	2026-10-28 16:41:17.28292+00	2026-10-29 07:16:17.462863+00	v27ce26woklq	c6596814-4c0f-4c19-b0fd-417305296c5b
 00000000-0000-0000-0000-000000000000	8114	66bsqcgmmjj2	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-22 15:49:10.030901+00	2026-09-23 05:53:36.793138+00	cq3f6ldtwewm	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8240	tomwfytnjxco	5ad166fc-64ba-4a19-8c9d-1e39356d69d7	t	2026-10-05 11:58:02.322371+00	2026-10-05 13:16:50.502201+00	hkmsnfre5gkl	938efeda-33e3-442e-9d2a-992dfb2c4211
@@ -16090,7 +16138,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	6717	fymsugoyosb2	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-15 09:46:55.027403+00	2026-06-15 11:16:58.283998+00	udcm6cnmuceq	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	7811	avuic4jwucag	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-08 15:49:13.916643+00	2026-09-09 06:36:15.191401+00	hnx3psdhu2ar	6e30df2e-108a-4a14-8da2-cb39711caf2e
 00000000-0000-0000-0000-000000000000	5421	egjctibkea6y	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-02-19 15:24:05.743821+00	2026-02-19 16:22:28.477077+00	ekuhtsemx6dd	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
-00000000-0000-0000-0000-000000000000	8613	x7z22cpi3fj5	288a0244-feb4-426e-880f-72575fe3f18a	f	2026-11-19 07:30:57.702369+00	2026-11-19 07:30:57.702369+00	jgttbb5qmynh	58d87e89-82de-4822-9a4c-ddde0b838aac
+00000000-0000-0000-0000-000000000000	8613	x7z22cpi3fj5	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-11-19 07:30:57.702369+00	2026-11-25 17:06:14.073219+00	jgttbb5qmynh	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	5811	hu3qg74lp6vi	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-09 08:43:24.229194+00	2026-04-09 10:16:21.845775+00	7qlix434reky	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	6079	2oeiadjikafq	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-04-27 11:21:07.243404+00	2026-04-27 13:22:12.653558+00	c72duuthvg7z	6cfcae20-5443-430e-a8a4-08a7a60c5477
 00000000-0000-0000-0000-000000000000	8458	xipgbafc6yph	dca28bfd-9890-4919-8258-db75454e63b7	t	2026-10-26 14:22:03.199301+00	2026-10-26 15:20:09.956835+00	tknc7fd2hwgl	1f47bf27-764a-49ae-a2c9-5709813828ba
@@ -16159,13 +16207,13 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	4800	flk4ldu3e3bv	596beb0e-e92f-4535-a7d7-623694f78c95	t	2025-12-09 19:22:34.520089+00	2025-12-10 20:25:40.4596+00	34vohdrnibqt	e2f8451d-6434-47be-9e18-0f3864653cef
 00000000-0000-0000-0000-000000000000	5256	gd3y5ngkp5ju	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-01-20 11:20:20.50131+00	2026-01-20 12:20:32.52655+00	\N	1df2e6c2-6eae-4ddb-8c13-a3ba48e7ed22
 00000000-0000-0000-0000-000000000000	8312	o6ntbwv4qlcr	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-10-07 16:05:41.385443+00	2026-10-07 18:44:03.27128+00	nu5wmt72ui7x	58d87e89-82de-4822-9a4c-ddde0b838aac
-00000000-0000-0000-0000-000000000000	8551	wbnhtik6cavq	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-09 14:40:34.45113+00	2026-11-09 14:40:34.45113+00	kytjrbn36xtr	70451e3b-5834-483a-894d-21d8e7418d4a
 00000000-0000-0000-0000-000000000000	8583	b3lgjofvjfim	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-13 13:34:48.963905+00	2026-11-13 14:43:18.988053+00	swtssnjufrdc	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	4259	3fkzjvyau36a	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2025-11-07 08:47:02.23386+00	2025-11-07 09:59:07.658962+00	wjijul4vgzqs	146e6142-9bc1-4cd2-9911-9bfb9a7c9353
 00000000-0000-0000-0000-000000000000	4502	ktjgbn6fenea	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2025-11-24 12:41:11.989557+00	2025-11-24 16:34:29.383141+00	g3zn6oxrads5	f8629789-25c4-4a6b-a7b2-3783c01ac79c
 00000000-0000-0000-0000-000000000000	4290	fvzhx5gr4lca	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2025-11-10 06:56:03.976682+00	2025-11-10 07:57:01.935843+00	hpbigfcatrd2	f80d0668-3fb1-4faf-913c-4cde674bcf5f
 00000000-0000-0000-0000-000000000000	5089	p4u4tymhz4za	7b394714-6680-487f-9fc5-88f76e79f3ee	f	2026-01-09 10:42:15.729846+00	2026-01-09 10:42:15.729846+00	wsqd57auwpxi	eab52323-bec3-4fbb-88bb-abea9595ef19
 00000000-0000-0000-0000-000000000000	8615	7fyvc4ewabrn	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-19 12:56:46.972832+00	2026-11-19 14:33:35.384957+00	prarp2szuvaz	145123e3-2e65-4f17-9986-dc0c29f5abe2
+00000000-0000-0000-0000-000000000000	8551	wbnhtik6cavq	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-11-09 14:40:34.45113+00	2026-11-25 14:54:50.848138+00	kytjrbn36xtr	70451e3b-5834-483a-894d-21d8e7418d4a
 00000000-0000-0000-0000-000000000000	7610	6j5n5btnyegt	b3c623b3-1e2c-4058-b7c9-990fb76c5498	f	2026-08-27 09:12:09.755931+00	2026-08-27 09:12:09.755931+00	sy7fk33p2lsd	9fa6a4ab-f3a9-4117-b8fe-1cd18ff18aa6
 00000000-0000-0000-0000-000000000000	6751	e3ifrbyl7ekw	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-17 12:00:36.404588+00	2026-06-17 13:00:12.598217+00	6wkrgwza4du5	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	4994	u3zg4wmmlilg	596beb0e-e92f-4535-a7d7-623694f78c95	t	2025-12-21 16:39:02.884433+00	2026-01-15 17:38:09.111408+00	\N	6cfcae20-5443-430e-a8a4-08a7a60c5477
@@ -16342,7 +16390,6 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	5427	mthqy5zxef42	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-02-20 14:45:28.083945+00	2026-02-20 16:27:45.406357+00	o5s2nj6ygmlf	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
 00000000-0000-0000-0000-000000000000	8386	bnlzlbsycgcw	0ee15c0f-9f07-4810-9730-058cb1d8ad89	f	2026-10-16 11:28:31.085483+00	2026-10-16 11:28:31.085483+00	wpsxfcmbh3ov	496646f6-5785-49b9-90c0-795a7c5847a5
 00000000-0000-0000-0000-000000000000	5746	gw6eyweovv7r	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-03-31 12:13:16.510086+00	2026-03-31 13:13:16.637392+00	weafswvmykje	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
-00000000-0000-0000-0000-000000000000	8555	nfqpnb6z7p5w	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-10 09:19:24.684431+00	2026-11-10 09:19:24.684431+00	lxo5vu23gc5f	8e398221-7e5f-4819-92c2-d127569ad451
 00000000-0000-0000-0000-000000000000	5936	axyuor7wjkqj	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-17 14:17:10.704613+00	2026-04-17 15:47:46.888432+00	iesrdl2ijrpi	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	5817	ssybprslppmg	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-09 13:14:16.421504+00	2026-04-09 14:19:03.892974+00	7lwf4x6s3545	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	8587	k4dnytdor5fy	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-16 06:49:36.777004+00	2026-11-17 06:58:31.296681+00	oyjdz5h2x5jg	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
@@ -16363,6 +16410,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	6376	dwufxmd7js7w	f8b97e65-f6c9-434a-8ffc-66cc9f1491cd	t	2026-05-22 13:31:32.779825+00	2026-08-24 09:42:11.210734+00	vm6jpbgmqqmt	06405cef-2bdd-4fe3-91dd-71ac9d785a86
 00000000-0000-0000-0000-000000000000	8619	dwoadxaofxma	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-19 17:09:28.563371+00	2026-11-20 08:16:48.6599+00	qfr6uwih457w	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	8289	t5nbjzotcpc6	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-10-07 09:49:18.175868+00	2026-10-07 11:51:17.998393+00	ez4zibpumpcc	58d87e89-82de-4822-9a4c-ddde0b838aac
+00000000-0000-0000-0000-000000000000	8555	nfqpnb6z7p5w	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-11-10 09:19:24.684431+00	2026-11-24 09:57:52.073815+00	lxo5vu23gc5f	8e398221-7e5f-4819-92c2-d127569ad451
 00000000-0000-0000-0000-000000000000	8176	lfqqp7xdqwqx	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-30 11:49:20.17005+00	2026-09-30 12:47:27.898867+00	neccuj3k7f7k	13e28531-807d-4524-b4a4-829a1b5e06a8
 00000000-0000-0000-0000-000000000000	7924	nmdr6pdhirrd	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-15 14:16:13.278777+00	2026-09-15 18:27:36.455701+00	j5xtgpawh4r2	cb7ad6c5-db83-4b21-b06a-e209d9e47035
 00000000-0000-0000-0000-000000000000	7923	qk6mh7cawbvv	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-15 14:15:24.265854+00	2026-09-16 07:32:42.452287+00	kwrukaefctag	6e30df2e-108a-4a14-8da2-cb39711caf2e
@@ -16666,6 +16714,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8156	7bk4vmvb4hbf	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-28 14:33:04.877591+00	2026-09-28 15:31:35.1457+00	e3tr4duv6fqf	13e28531-807d-4524-b4a4-829a1b5e06a8
 00000000-0000-0000-0000-000000000000	8395	ydv2d6otqy6f	635b79d1-29d3-4074-a620-f9c772f7dfc8	t	2026-10-20 09:23:44.752415+00	2026-10-20 11:52:16.587226+00	yvu7eivsz3yu	f67b7ce1-916a-4b74-ac64-df2a9ff6269d
 00000000-0000-0000-0000-000000000000	8594	uw654e5w3ecr	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-17 10:20:03.973607+00	2026-11-17 11:27:24.014937+00	6zr2rhat6o3s	145123e3-2e65-4f17-9986-dc0c29f5abe2
+00000000-0000-0000-0000-000000000000	8626	ayy4pxezwqzb	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-22 08:45:08.787153+00	2026-11-23 06:53:40.640165+00	cmipssnutnb3	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	7965	4se65h5tvbn7	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-16 05:57:46.435569+00	2026-09-16 07:41:50.145431+00	\N	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8471	nbn3674wdipy	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-10-27 13:12:02.482282+00	2026-10-27 14:26:12.530105+00	g2avuitwpomo	ab849e2b-6562-4467-bd13-399a1995021b
 00000000-0000-0000-0000-000000000000	8504	2x4iw4pbkvbp	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-03 15:59:24.718176+00	2026-11-04 09:35:41.005882+00	subskc5wftbv	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
@@ -16710,6 +16759,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	7896	jw57dmzmgiwj	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-15 08:17:58.21983+00	2026-09-15 13:06:50.960677+00	\N	cb7ad6c5-db83-4b21-b06a-e209d9e47035
 00000000-0000-0000-0000-000000000000	8128	426xklm2m3pc	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-24 16:46:51.312295+00	2026-09-27 10:33:03.125885+00	iz5dyfsvbxq3	b096a946-9ef0-43ba-97f7-6a417f9934c4
 00000000-0000-0000-0000-000000000000	8472	fpny44hxzfxo	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-10-27 14:26:12.55317+00	2026-10-27 16:17:13.204926+00	nbn3674wdipy	ab849e2b-6562-4467-bd13-399a1995021b
+00000000-0000-0000-0000-000000000000	8627	j6ivdnksh4kv	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-23 06:53:40.663197+00	2026-11-24 15:45:21.642359+00	ayy4pxezwqzb	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8531	hsyhoivjhoos	0ee15c0f-9f07-4810-9730-058cb1d8ad89	f	2026-11-05 15:42:35.14961+00	2026-11-05 15:42:35.14961+00	ifuvj4cqsygs	e561b0ba-639a-4f20-9423-057466830fd5
 00000000-0000-0000-0000-000000000000	5242	yvjae4r6645x	073f91ed-aae0-4905-a7d9-dd46b4ab19e3	t	2026-01-16 15:31:29.03581+00	2026-01-20 15:55:05.279014+00	dhvegeizqpc2	ee7406dc-ec8a-4edf-a05a-775d6b00f031
 00000000-0000-0000-0000-000000000000	8532	neeurd3qbzm6	0ee15c0f-9f07-4810-9730-058cb1d8ad89	f	2026-11-05 15:42:39.419878+00	2026-11-05 15:42:39.419878+00	\N	1150e39e-8bcf-46d1-86f2-24e74704fb3b
@@ -16724,7 +16774,6 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	5205	4yqsdjbdbkym	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-01-15 09:11:45.569326+00	2026-01-15 10:10:54.008635+00	\N	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
 00000000-0000-0000-0000-000000000000	5203	auigifxhjfnt	073f91ed-aae0-4905-a7d9-dd46b4ab19e3	t	2026-01-15 09:11:39.357731+00	2026-01-15 17:17:57.467126+00	\N	ee7406dc-ec8a-4edf-a05a-775d6b00f031
 00000000-0000-0000-0000-000000000000	4372	mvhcrqvhotie	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2025-11-14 16:24:49.596794+00	2025-11-17 07:42:18.578041+00	p6mp4dodnpve	4c98d2cf-67bb-4e3b-ba4d-683a8a243671
-00000000-0000-0000-0000-000000000000	8398	xc5on7usneu7	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	f	2026-10-20 11:33:15.655884+00	2026-10-20 11:33:15.655884+00	qbrjdqlsabic	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	8565	qyjqig4bbqze	790c4ea5-dfaa-4758-b330-2b7274d3c1a6	t	2026-11-10 15:33:42.78235+00	2026-11-10 17:12:08.039433+00	7u7twfvhpvlg	3daf6e7c-481d-4cf1-9a81-28514fae7754
 00000000-0000-0000-0000-000000000000	6061	sjjpwj6upprg	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-26 09:22:55.090457+00	2026-04-26 15:11:45.572231+00	hpumueduehzp	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	5436	wcbjfegrw6yl	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-02-23 16:03:28.414884+00	2026-02-23 17:03:27.527383+00	bwjr5f4qrbqp	6cfcae20-5443-430e-a8a4-08a7a60c5477
@@ -16737,11 +16786,13 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	6166	hpjwlrdgbecs	2d01c92d-5401-430a-8033-64a58de3b849	t	2026-05-05 07:42:15.454285+00	2026-05-18 13:28:34.078639+00	hktesnn26ps3	0228108b-b241-49f7-bf26-9868620cfe56
 00000000-0000-0000-0000-000000000000	8596	libromo5j2q6	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-17 13:20:01.089716+00	2026-11-17 15:52:24.78394+00	fyqr6udwg5ku	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	8473	vb62wpk6vklp	73b325f5-7f19-4d81-8e8d-5205ccb901b0	t	2026-10-27 15:49:02.35532+00	2026-10-28 15:33:27.432433+00	wprpa52eoqdz	b54fd9e8-694f-439b-b71c-5a1186f7e636
+00000000-0000-0000-0000-000000000000	8398	xc5on7usneu7	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-10-20 11:33:15.655884+00	2026-11-24 07:43:31.517391+00	qbrjdqlsabic	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	8505	scp5puwqarj3	73b325f5-7f19-4d81-8e8d-5205ccb901b0	t	2026-11-04 07:36:39.847925+00	2026-11-04 08:46:30.268543+00	5ps3bcfv5ysk	3343d74a-f55e-488c-9dae-f85baf005a71
 00000000-0000-0000-0000-000000000000	8265	ez4zibpumpcc	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-10-06 09:21:47.539984+00	2026-10-07 09:49:18.158403+00	x7mgonum4uib	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	6828	j3fj7y52de2u	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-25 14:14:58.801831+00	2026-06-25 16:17:51.372795+00	psxbv67fi6sl	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	8100	k36gcskzgzoh	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-22 08:53:18.726688+00	2026-09-22 14:36:18.263497+00	wwbvi7gjomaq	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	7862	yzjqtybroyvt	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-10 16:14:04.594564+00	2026-09-11 09:17:45.935857+00	vyalrtfeewy2	4f14e749-2f2b-42fd-afe7-2740f595da69
+00000000-0000-0000-0000-000000000000	8628	g2jjw4e6xd7r	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-24 07:43:31.542274+00	2026-11-24 08:43:16.834582+00	xc5on7usneu7	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	7623	k2wuo2sahwoe	b3c623b3-1e2c-4058-b7c9-990fb76c5498	t	2026-08-27 14:08:09.899002+00	2026-09-28 12:17:41.966435+00	gerwcvtpervl	3fcd84dc-29c8-47a9-80fe-5c84a0bc4586
 00000000-0000-0000-0000-000000000000	8158	amcupxybekpx	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-28 15:31:35.168762+00	2026-09-30 09:52:30.652844+00	7bk4vmvb4hbf	13e28531-807d-4524-b4a4-829a1b5e06a8
 00000000-0000-0000-0000-000000000000	4411	ao6pxhitahvy	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2025-11-18 07:50:08.151288+00	2025-11-20 07:17:36.198771+00	rvep42u4h4bu	4c98d2cf-67bb-4e3b-ba4d-683a8a243671
@@ -16780,6 +16831,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	7406	jnwtqjdulriq	891259ea-9b28-4f06-a1f9-16a00b294b18	t	2026-08-05 13:48:21.049273+00	2026-09-21 08:41:45.268692+00	\N	2dd86c06-fba4-4917-a591-acc9c521ed4d
 00000000-0000-0000-0000-000000000000	8597	jgttbb5qmynh	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-11-17 14:31:20.454666+00	2026-11-19 07:30:57.68311+00	eeqppbm6g5jz	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	8101	m272a7ptazet	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-22 09:04:03.245033+00	2026-09-23 09:54:05.01817+00	zu6tbooq66xc	13e28531-807d-4524-b4a4-829a1b5e06a8
+00000000-0000-0000-0000-000000000000	8629	yi4j3pq67reg	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	f	2026-11-24 08:43:16.847952+00	2026-11-24 08:43:16.847952+00	g2jjw4e6xd7r	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	7830	2kjoo454qcey	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-09 12:48:15.949733+00	2026-09-15 08:35:20.264841+00	vlgpwv2i6f4t	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	3612	ux7egntpijxh	596beb0e-e92f-4535-a7d7-623694f78c95	t	2025-10-23 13:47:44.212888+00	2025-10-23 14:58:24.111973+00	\N	4b9dea3a-bc65-4068-a4fe-1c11da6c32ea
 00000000-0000-0000-0000-000000000000	4572	cw5uaoaf35b3	596beb0e-e92f-4535-a7d7-623694f78c95	t	2025-11-27 11:00:11.381925+00	2025-11-27 12:42:18.162017+00	lfbuwr3xei7b	b851190c-689c-45b0-b3b1-7e560f060cbe
@@ -16794,6 +16846,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	5155	wcds6sevwd34	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2026-01-14 07:00:08.763605+00	2026-01-14 09:37:43.867416+00	obkovjteanrh	d7bd1303-0f5d-4fbe-b894-bded9f352d77
 00000000-0000-0000-0000-000000000000	4375	omnh5bodycwh	53c9eae4-03d4-42ed-bf0e-32ef1b8a1e55	t	2025-11-17 07:42:18.615593+00	2025-11-17 13:29:54.637841+00	mvhcrqvhotie	4c98d2cf-67bb-4e3b-ba4d-683a8a243671
 00000000-0000-0000-0000-000000000000	8599	qfqseyptk5og	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-17 15:05:47.057113+00	2026-11-18 06:45:10.361274+00	tqabujp62iiz	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
+00000000-0000-0000-0000-000000000000	8630	o3ir62b6d5sh	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-24 09:57:52.099158+00	2026-11-24 09:57:52.099158+00	nfqpnb6z7p5w	8e398221-7e5f-4819-92c2-d127569ad451
 00000000-0000-0000-0000-000000000000	8436	2vogkixgx3nj	805bcc2a-9da5-4306-be21-7636312d76b7	t	2026-10-23 20:18:57.484373+00	2026-10-25 14:16:05.393757+00	\N	bdb37f34-ad16-4ee1-b299-9ff623079344
 00000000-0000-0000-0000-000000000000	5372	v37nmmxfzq62	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-02-12 15:46:51.952815+00	2026-02-12 16:47:11.448641+00	ln4y6qy2vczp	5abf9091-0c8f-4534-a959-dcb6ad9dd43d
 00000000-0000-0000-0000-000000000000	5471	o4kyrqr7sjyi	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-03-02 12:00:28.555151+00	2026-03-06 13:57:47.850213+00	lxi7ahuvga4t	6cfcae20-5443-430e-a8a4-08a7a60c5477
@@ -16832,12 +16885,13 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	7449	cp7hwug5rz2y	0f368ba0-0dac-409b-9272-f9608bc3ba66	t	2026-08-07 09:39:32.854152+00	2026-08-11 14:34:33.927426+00	c6bajiwgpoxr	1d732ebe-c940-497f-b233-16ebcbdcda17
 00000000-0000-0000-0000-000000000000	5981	5gahltcvkg3b	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-21 09:24:50.903762+00	2026-04-21 10:23:21.497367+00	uefyuo247ewc	4a2acebb-11a6-49e5-89fb-614ac8292617
 00000000-0000-0000-0000-000000000000	8401	4fuumn5dzvoe	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-10-21 06:05:47.216727+00	2026-10-21 07:03:54.351473+00	2ovebt6qwv3z	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
-00000000-0000-0000-0000-000000000000	8600	7m7du4t72kv6	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-17 15:44:37.707429+00	2026-11-17 15:44:37.707429+00	slyks7pqxpus	99d6fc82-008d-4e0e-a8aa-7554bfb3aaa3
 00000000-0000-0000-0000-000000000000	6169	sai5idb2v2rg	f8b97e65-f6c9-434a-8ffc-66cc9f1491cd	t	2026-05-05 11:07:29.456542+00	2026-05-05 12:34:37.41868+00	mwieuaspr4k2	517355c2-492f-4234-a909-857fcb93690b
 00000000-0000-0000-0000-000000000000	6800	6fubxtgir2f2	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-22 17:36:56.89259+00	2026-06-23 08:16:24.712395+00	2vokkt52iv4y	8fb768f7-e822-4e9f-bc0d-5a5f3f44b27a
 00000000-0000-0000-0000-000000000000	8476	gfnc2l7qvcym	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-10-28 09:28:36.472809+00	2026-10-28 10:37:43.350777+00	ktwvzffczm6f	ab849e2b-6562-4467-bd13-399a1995021b
 00000000-0000-0000-0000-000000000000	8043	kgoodvivzexz	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-18 10:57:18.879849+00	2026-09-18 11:55:38.823357+00	abe4iuwh4fsu	4f14e749-2f2b-42fd-afe7-2740f595da69
 00000000-0000-0000-0000-000000000000	8437	jjjft643xmyo	805bcc2a-9da5-4306-be21-7636312d76b7	t	2026-10-25 14:16:05.416283+00	2026-10-28 15:21:41.753323+00	2vogkixgx3nj	bdb37f34-ad16-4ee1-b299-9ff623079344
+00000000-0000-0000-0000-000000000000	8631	pvzod4l2fbqd	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-24 15:45:21.668191+00	2026-11-25 06:46:25.796186+00	j6ivdnksh4kv	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
+00000000-0000-0000-0000-000000000000	8600	7m7du4t72kv6	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-11-17 15:44:37.707429+00	2026-11-26 10:18:03.135345+00	slyks7pqxpus	99d6fc82-008d-4e0e-a8aa-7554bfb3aaa3
 00000000-0000-0000-0000-000000000000	8193	5vyl7e56zsll	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-10-01 10:43:18.888917+00	2026-10-01 14:29:23.723117+00	jfwxabwfloh5	6e30df2e-108a-4a14-8da2-cb39711caf2e
 00000000-0000-0000-0000-000000000000	6992	2k2rl2fqtwix	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-07-07 15:43:17.222633+00	2026-07-15 13:13:41.178595+00	xi5uhccvda47	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	4574	pkithn2pna2z	596beb0e-e92f-4535-a7d7-623694f78c95	t	2025-11-27 12:42:18.184446+00	2025-12-01 17:53:58.306719+00	cw5uaoaf35b3	b851190c-689c-45b0-b3b1-7e560f060cbe
@@ -16874,6 +16928,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	7901	6kzmk2smcsss	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-15 09:49:13.655908+00	2026-09-15 10:47:26.856624+00	pmkbtngqtytv	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	8104	3x5ev4ekjnym	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-22 10:05:58.825228+00	2026-09-22 11:04:12.068547+00	cn3qfrm6sn3b	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	7940	pkawkh4mf3ul	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-15 18:27:36.468789+00	2026-09-16 06:54:45.271609+00	nmdr6pdhirrd	cb7ad6c5-db83-4b21-b06a-e209d9e47035
+00000000-0000-0000-0000-000000000000	8632	a67d6jyw4cxg	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-25 06:46:25.822094+00	2026-11-25 07:50:09.993713+00	pvzod4l2fbqd	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8194	cfqdue2bo7nv	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-10-01 12:50:26.085096+00	2026-10-01 14:08:58.128242+00	qcnvh4wfngyn	58d87e89-82de-4822-9a4c-ddde0b838aac
 00000000-0000-0000-0000-000000000000	7411	gh3kvplzny6j	0ca18369-126a-4fa4-9982-9615d7a2ebc0	f	2026-08-05 14:13:35.011257+00	2026-08-05 14:13:35.011257+00	\N	d9ef37d0-d1fc-43b0-8185-280661df0399
 00000000-0000-0000-0000-000000000000	4215	adgqhktaqnin	596beb0e-e92f-4535-a7d7-623694f78c95	f	2025-11-04 15:09:01.799786+00	2025-11-04 15:09:01.799786+00	ccikymos5dcb	3917c3f8-ba7d-4f78-8fbe-8416ce572b0f
@@ -16908,6 +16963,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8105	qprptbg6gj3t	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-22 11:04:12.094004+00	2026-09-22 15:12:07.69021+00	3x5ev4ekjnym	c5138afa-a576-4d14-a095-3a41543cd6fc
 00000000-0000-0000-0000-000000000000	8403	lmfhgqmth2b4	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-10-21 08:12:24.999138+00	2026-10-27 06:32:57.331328+00	ryn26usoanfi	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8479	bq4rxvz6jg3j	f2463e61-cf88-4591-931f-b3ffdaca79d4	t	2026-10-28 12:45:15.737369+00	2026-10-28 13:43:24.18319+00	aansorp2dbyi	c6596814-4c0f-4c19-b0fd-417305296c5b
+00000000-0000-0000-0000-000000000000	8633	4k4vvwdk3dhy	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-25 07:50:10.014682+00	2026-11-25 09:08:03.891806+00	a67d6jyw4cxg	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8010	czw4deoebriv	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-16 15:53:25.809801+00	2026-09-25 15:00:14.90738+00	cfqjlmqbzqnq	58690e42-ec12-48b3-b5d8-2a8f3b1d6e1d
 00000000-0000-0000-0000-000000000000	8163	n6bosu2q7wm7	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-29 12:43:34.039389+00	2026-09-30 09:56:19.089703+00	tzekyq5zupvf	6e30df2e-108a-4a14-8da2-cb39711caf2e
 00000000-0000-0000-0000-000000000000	4907	uqxkftsovxbn	7b394714-6680-487f-9fc5-88f76e79f3ee	f	2025-12-14 11:54:00.810212+00	2025-12-14 11:54:00.810212+00	g2f4wxsqdub5	8ef29e0f-3792-448b-af7f-642134a35bc1
@@ -16938,6 +16994,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8442	htglmbt4rvdg	73b325f5-7f19-4d81-8e8d-5205ccb901b0	t	2026-10-26 10:14:29.747555+00	2026-10-26 17:36:23.712512+00	\N	b54fd9e8-694f-439b-b71c-5a1186f7e636
 00000000-0000-0000-0000-000000000000	8603	mkiupldmqgpp	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-17 23:55:02.028862+00	2026-11-18 10:03:42.636975+00	jom2fkuyt4dz	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	8480	v27ce26woklq	f2463e61-cf88-4591-931f-b3ffdaca79d4	t	2026-10-28 13:43:24.198127+00	2026-10-28 16:41:17.262105+00	bq4rxvz6jg3j	c6596814-4c0f-4c19-b0fd-417305296c5b
+00000000-0000-0000-0000-000000000000	8634	mfi7h65h3hj3	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-25 09:08:03.917994+00	2026-11-26 10:05:57.914553+00	4k4vvwdk3dhy	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	7576	pd5p4dg4hgac	b3c623b3-1e2c-4058-b7c9-990fb76c5498	t	2026-08-26 15:59:56.079471+00	2026-08-26 17:01:09.761593+00	\N	20357627-04e8-4e70-9b65-4d9054d3ddbb
 00000000-0000-0000-0000-000000000000	8164	25s4sra67ecn	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-09-29 14:32:12.339977+00	2026-09-30 05:53:37.80267+00	yoxl4bj2dtnf	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	7870	wlcg7cqtkptf	288a0244-feb4-426e-880f-72575fe3f18a	t	2026-09-11 09:17:45.962247+00	2026-09-15 07:20:10.147961+00	yzjqtybroyvt	4f14e749-2f2b-42fd-afe7-2740f595da69
@@ -16964,6 +17021,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8604	r5nrj3q2kkon	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-11-18 06:45:10.387379+00	2026-11-18 10:43:31.727627+00	qfqseyptk5og	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	5952	mu4jec2qmais	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-04-19 16:47:26.913823+00	2026-04-19 17:45:40.064935+00	vfdighhe2epr	6cfcae20-5443-430e-a8a4-08a7a60c5477
 00000000-0000-0000-0000-000000000000	8405	mpn32t7k7f5f	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-10-21 12:59:58.318772+00	2026-10-21 13:58:17.384212+00	smxuq2veprw4	145123e3-2e65-4f17-9986-dc0c29f5abe2
+00000000-0000-0000-0000-000000000000	8635	xzlsppcpm5ft	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f	2026-11-25 14:54:50.871796+00	2026-11-25 14:54:50.871796+00	wbnhtik6cavq	70451e3b-5834-483a-894d-21d8e7418d4a
 00000000-0000-0000-0000-000000000000	5552	yopiaixflbnp	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-03-06 13:57:47.861342+00	2026-03-06 14:57:33.875609+00	o4kyrqr7sjyi	6cfcae20-5443-430e-a8a4-08a7a60c5477
 00000000-0000-0000-0000-000000000000	6739	s4sawpkq7qs5	d6866f1d-5505-462c-ba53-3d4a74815a6d	t	2026-06-16 10:14:45.624888+00	2026-06-16 11:59:12.877704+00	i3aacehk3tiq	7399bf76-0152-4fce-9f9d-e9355785e9e5
 00000000-0000-0000-0000-000000000000	6022	q4mqh3r6j6id	7b394714-6680-487f-9fc5-88f76e79f3ee	t	2026-04-23 11:58:38.14084+00	2026-04-23 12:58:44.299138+00	q4g53bgzu5fa	4a2acebb-11a6-49e5-89fb-614ac8292617
@@ -17006,6 +17064,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8573	a2posqwzxku4	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-12 14:18:30.792217+00	2026-11-12 15:31:30.674143+00	rtckyrt4ep3b	145123e3-2e65-4f17-9986-dc0c29f5abe2
 00000000-0000-0000-0000-000000000000	7578	22yfpvzhoz7v	b3c623b3-1e2c-4058-b7c9-990fb76c5498	t	2026-08-26 17:01:09.785428+00	2026-08-27 05:44:40.189865+00	pd5p4dg4hgac	20357627-04e8-4e70-9b65-4d9054d3ddbb
 00000000-0000-0000-0000-000000000000	8605	z6ed6irvb6n6	34ccbc11-31c4-40fa-9119-44c395b5a33b	t	2026-11-18 10:03:42.661914+00	2026-11-18 12:51:41.991681+00	mkiupldmqgpp	145123e3-2e65-4f17-9986-dc0c29f5abe2
+00000000-0000-0000-0000-000000000000	8636	xh7o4tcbnzr2	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-11-25 14:55:08.615423+00	2026-11-25 16:01:13.080611+00	\N	87f3a249-e0f0-4bbc-911f-60bdc73fcf62
 00000000-0000-0000-0000-000000000000	8335	apxon56v3glh	fd72078b-f9c1-45fc-84f4-1def4d446d9a	f	2026-10-12 05:44:59.522782+00	2026-10-12 05:44:59.522782+00	aj5mmyurzypa	098023c9-7508-46ef-86df-72264ba68341
 00000000-0000-0000-0000-000000000000	5954	hxpaipsxkxg7	596beb0e-e92f-4535-a7d7-623694f78c95	t	2026-04-19 18:45:21.107782+00	2026-04-27 07:59:35.37275+00	rsiqry47frrx	6cfcae20-5443-430e-a8a4-08a7a60c5477
 00000000-0000-0000-0000-000000000000	4460	4wqyedepreia	891259ea-9b28-4f06-a1f9-16a00b294b18	f	2025-11-20 13:16:49.804365+00	2025-11-20 13:16:49.804365+00	uo774v4vahes	318d5fb8-d95f-4f90-884a-171ac09051b8
@@ -17046,6 +17105,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	8274	dw2hls6lx4do	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	t	2026-10-06 13:41:24.407051+00	2026-10-06 14:39:48.831063+00	kwk3m7vtbhbt	74f0ceb5-5eb0-4a90-ae2b-20295908a42a
 00000000-0000-0000-0000-000000000000	8483	wyz5pgzuqzb3	596beb0e-e92f-4535-a7d7-623694f78c95	f	2026-10-28 14:18:34.625058+00	2026-10-28 14:18:34.625058+00	7qwxdsl5l3l5	6e74a387-caca-4387-9292-9dc4384aa6b3
 00000000-0000-0000-0000-000000000000	7579	vnxsw237mb7h	b3c623b3-1e2c-4058-b7c9-990fb76c5498	f	2026-08-27 05:44:40.213911+00	2026-08-27 05:44:40.213911+00	22yfpvzhoz7v	20357627-04e8-4e70-9b65-4d9054d3ddbb
+00000000-0000-0000-0000-000000000000	8637	3hmtzd3nbzkb	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	t	2026-11-25 16:01:13.100454+00	2026-11-26 08:56:16.939151+00	xh7o4tcbnzr2	87f3a249-e0f0-4bbc-911f-60bdc73fcf62
 00000000-0000-0000-0000-000000000000	3347	uicaellhkrmu	a281eac6-64c0-4eb6-ade5-28778c2a705e	t	2025-10-07 09:02:29.455796+00	2025-10-09 19:03:55.064777+00	\N	a757ca60-099e-4443-b7bb-9ee2ad490b15
 00000000-0000-0000-0000-000000000000	3388	ec2sj3z6iqch	a281eac6-64c0-4eb6-ade5-28778c2a705e	f	2025-10-09 19:03:55.09727+00	2025-10-09 19:03:55.09727+00	uicaellhkrmu	a757ca60-099e-4443-b7bb-9ee2ad490b15
 \.
@@ -34056,6 +34116,7 @@ cf319df0-e3ea-4c77-a2ce-d61e09ece487	Test333	Rue de Bayonne 67100 Strasbourg	\N	
 0652cb1e-6cf4-4925-b121-b9f127939a56	PROJET_KUTX_TEST	73 Rue de Mirambeau 64600 Anglet	\N	\N	2026-07-06 10:08:32.998+00	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	\N	t	43.473497446066	-1.50992518344753	p5359691	AORT
 b0d634bd-1e38-433d-9a88-1c22f19b606b	ÜHAITZA	Onizeko bidea 64470 Tardets-Sorholus	\N	\N	2026-08-26 13:00:56.471+00	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	\N	t	43.11367405725158	-0.8613736245567784	p0508969	AORT
 c9217b77-f551-4ad4-8a0a-def2026e2040	31 Texel	31 Rue du Texel 75014 Paris	\N	\N	2026-09-08 16:28:38.221129+00	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	288a0244-feb4-426e-880f-72575fe3f18a	t	48.835712	2.321151	p3892504	AORT
+941e6bda-4b0b-46de-842e-6a12821a3a15	Collège Arthez-de-Bearn	5 Route du Foirail 64370 Arthez-de-Béarn	\N	\N	2026-11-25 17:07:43.27+00	288a0244-feb4-426e-880f-72575fe3f18a	288a0244-feb4-426e-880f-72575fe3f18a	t	43.46366799961309	-0.6148641875709494	p6956257	DIAG
 \.
 
 
@@ -34147,6 +34208,7 @@ ba19b345-28e3-4fec-8cef-5163dc0e5249	\N	Château LOTA	Bureaux	Bâtiment tertiair
 e66149a4-34e0-4b7e-8d04-3f53fba334c9	\N	Recyclerie			7cda4191-513a-463f-8362-1c4fed09e2d7	2026-10-06 16:12:17.484919+00	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	f69a32e7-3971-4fd3-ae12-d601e6cbda6f
 72a50b64-7c51-4781-ac36-31db24b3f6f6	\N	Maison LAPEBIE	Logement	Maison de faubourg de type fin XVIIIè, agrandie et transformée au XIXè, située à Bidache, 7 chemin de cheverse, dans le centre bourg.	e200f342-ab97-44e2-a32c-e8966a4b643c	2026-10-12 15:29:31.692738+00	73b325f5-7f19-4d81-8e8d-5205ccb901b0	73b325f5-7f19-4d81-8e8d-5205ccb901b0
 f1f02d9b-7769-427d-9d9e-eb7744f55479	\N	Maison Lapébie	Logement	Maison de faubourg datant pour sa partie la plus ancienne de fin XVIII° et transformée au XiX°.\nGros oeuvre en pierre de Bidache, moellons et enduit.	a4fd5dab-e86a-464c-96cd-feed40333f7c	2026-10-13 06:09:40.346728+00	73b325f5-7f19-4d81-8e8d-5205ccb901b0	73b325f5-7f19-4d81-8e8d-5205ccb901b0
+440ac1a5-f55a-4f0c-af7b-b2c98727d06d	\N	Collège			941e6bda-4b0b-46de-842e-6a12821a3a15	2026-11-25 17:08:02.35954+00	288a0244-feb4-426e-880f-72575fe3f18a	288a0244-feb4-426e-880f-72575fe3f18a
 \.
 
 
@@ -34507,6 +34569,7 @@ c8025dd3-3eaf-485e-8ede-58fd2f07d7f9	77e51486-12e5-4f59-8918-c3819a15d273	F NORD
 fcb4ff5e-a848-47f3-a7b6-cc5f29877727	20e1aed3-5f07-42b5-b9a6-5e2ebcbf22b3	Sous-Sol.pdf	Documents_PDF/95b2531a-7a55-4328-8b9e-da63990350fe/NO_PHASE/plans/Citadelle_SS.pdf	288a0244-feb4-426e-880f-72575fe3f18a	\N	floor	0	diag
 4e71b778-94f7-40ea-81d9-0db67628a5c4	d03c93d0-97b0-4bbb-b4cb-e2e78b8a973c	R+3	Documents_PDF/6216074e-6838-436b-bd28-2a2d8ff747a7/DIAG/plans/ORANGE_BORDEAUX_2024-12_N_3_PURGE.pdf	288a0244-feb4-426e-880f-72575fe3f18a	288a0244-feb4-426e-880f-72575fe3f18a	floor	5	diag
 41d7228b-e5d9-4e35-850e-8871fd71b0a8	ba19b345-28e3-4fec-8cef-5163dc0e5249	R+1.pdf	Documents_PDF/e200f342-ab97-44e2-a32c-e8966a4b643c/DIAG/plans/PLAN_R_1_53.pdf	288a0244-feb4-426e-880f-72575fe3f18a	288a0244-feb4-426e-880f-72575fe3f18a	floor	2	diag
+6f79e669-a0df-4eca-bfd8-2202b856dfd8	440ac1a5-f55a-4f0c-af7b-b2c98727d06d	RdC.pdf	Documents_PDF/941e6bda-4b0b-46de-842e-6a12821a3a15/DIAG/plans/ARTHEZ_plan_N_B.pdf	288a0244-feb4-426e-880f-72575fe3f18a	288a0244-feb4-426e-880f-72575fe3f18a	floor	0	diag
 \.
 
 
@@ -34515,6 +34578,7 @@ fcb4ff5e-a848-47f3-a7b6-cc5f29877727	20e1aed3-5f07-42b5-b9a6-5e2ebcbf22b3	Sous-S
 --
 
 COPY "public"."project_phases" ("id", "project_id", "sort_order", "phase_id", "phase_code") FROM stdin;
+e0f24025-3b74-441f-9175-3a51d7262af4	941e6bda-4b0b-46de-842e-6a12821a3a15	1	f6157f37-38ac-4760-8ff5-4f639892f837	DIAG
 f7ec5439-2651-483d-8f4f-b3807d7937bf	6216074e-6838-436b-bd28-2a2d8ff747a7	1	f6157f37-38ac-4760-8ff5-4f639892f837	DIAG
 202de404-5fb3-4134-ac8c-ba494c71ac9d	d9550a58-11c2-4ace-8cdd-a2197324632f	1	f6157f37-38ac-4760-8ff5-4f639892f837	DIAG
 80a8c557-1b43-4fe5-b377-06a4d95689ac	d6177cff-82cc-4ad6-ba72-f9d1af68c66c	1	abbed029-2e01-4ef8-ad65-5e404da05ba9	PROG
@@ -34813,18 +34877,18 @@ ac402219-7a91-4f54-b7e4-5630d8225229	909c7226-82b0-4ff4-996b-e9db9e3d0415	3edff3
 COPY "public"."profiles" ("id", "email", "updated_at", "enterprise", "first_name", "job_role", "last_name", "kutx_role", "preferences", "deactivated_at") FROM stdin;
 d6866f1d-5505-462c-ba53-3d4a74815a6d	contact@espace-temps.fr	\N	ESPACE TEMPS	Temps	BET Fluides	Espace	kutx_user	{}	\N
 891259ea-9b28-4f06-a1f9-16a00b294b18	fbrulon@soler-ide.fr	\N	SOLER IDE	Florence	BET Environnement	Brulon	kutx_user	{}	\N
+f69a32e7-3971-4fd3-ae12-d601e6cbda6f	aq@teila-ing.com	\N	Teila	Antoine	BET Réhabilitation	Quinteau	kutx_super_admin	{"goToSiteTool": true, "goToAidesTool": true, "goToBatimentTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 0ee15c0f-9f07-4810-9730-058cb1d8ad89	ac.delattre@lamingaarchitecture.fr	\N	LaMinga	Anne-Claire	Architecte	Delattre	kutx_user	{"goToBuildingTool": false}	\N
 635b79d1-29d3-4074-a620-f9c772f7dfc8	cecile.conduche@lamingaarchitecture.fr	\N	La Minga	Cécile	Architecte	Conduché	kutx_user	{"goToSiteTool": false, "goToBuildingTool": true}	\N
 0f368ba0-0dac-409b-9272-f9608bc3ba66	y.guiroy@communaute-paysbasque.fr	\N	CAPB	Yoan	Maitrise d'ouvrage	Guiroy	kutx_user	{"goToBatimentTool": true, "goToCurrentProjectPhase": true}	\N
 dca28bfd-9890-4919-8258-db75454e63b7	antoine.quinteau@gmail.com	\N	TestABC	TestABC	TestABC	TestABC	kutx_user	{"goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 7b394714-6680-487f-9fc5-88f76e79f3ee	fanny@studio-elli.com	\N	Elli	Fanny	Architecte	DORELLI	kutx_user	{}	\N
-f69a32e7-3971-4fd3-ae12-d601e6cbda6f	aq@teila-ing.com	\N	Teila	Antoine	BET Réhabilitation	Quinteau	kutx_super_admin	{"goToSiteTool": true, "goToAidesTool": true, "goToBatimentTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
+288a0244-feb4-426e-880f-72575fe3f18a	fb@teila-ing.com	\N	Teila	Frédéric	BET Réhabilitation	Betbeder	kutx_super_admin	{"goToSiteTool": true, "goToAidesTool": true, "goToBatimentTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 5ad166fc-64ba-4a19-8c9d-1e39356d69d7	raphael.audouard@icloud.com	\N	TEILA Ingénierie	Raphaël	Stagiaire	Audouard	kutx_user	{"goToSiteTool": false, "goToAidesTool": false, "goToCurrentProjectPhase": true}	\N
 596beb0e-e92f-4535-a7d7-623694f78c95	anna.leregent@lamingaarchitecture.fr	\N	La Minga	Anna	Architecte	LEREGENT	kutx_user	{}	\N
 0ca18369-126a-4fa4-9982-9615d7a2ebc0	jbigon@soler-ide.fr	\N	\N	\N	\N	\N	kutx_user	{}	\N
 805bcc2a-9da5-4306-be21-7636312d76b7	chipythibault@gmail.com	\N	Teila	Thibault	Développeur	Chipy	kutx_super_admin	{"goToSiteTool": true, "goToAidesTool": true, "goToBatimentTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 3e6d8e19-97e1-4a96-ab29-8ca3c0af398d	jeremy.bigon@gmail.com	\N	SOLER IDE	Jérémy	testeur	BIGON	kutx_user	{}	\N
-288a0244-feb4-426e-880f-72575fe3f18a	fb@teila-ing.com	\N	Teila	Frédéric	BET Réhabilitation	Betbeder	kutx_super_admin	{"goToSiteTool": true, "goToAidesTool": true, "goToBatimentTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 73b325f5-7f19-4d81-8e8d-5205ccb901b0	benedicte@bmartinetudes.com	\N	EIRL Benedicte MARTIN	Bénédicte	BET QEB	MARTIN	kutx_user	{"goToSiteTool": true, "goToBuildingTool": true, "goToCurrentProjectPhase": true}	\N
 7141fc3c-1c61-4c3f-bf11-c36399e57999	pbourreau@nobatek.com	\N	Nobatek	Pierre	Développeur	Bourreau	kutx_user	{}	\N
 d6d65a50-e478-45d7-9cdf-233db7ef86e6	a.nyssen@ambiente-bet.fr	\N	Ambiente	Alix	BET Risques Sanitaires	NYSSEN	kutx_user	{}	\N
@@ -35165,6 +35229,7 @@ ee9c5a25-723c-4747-95c1-7ec4c904607e	cdd58276-eba5-4a91-87ea-6d8b80896459	891259
 5cf6dd2b-b640-4e8c-9ef7-a9e15b1bf89c	df6b37d4-6b03-4329-84f2-0652267d1357	635b79d1-29d3-4074-a620-f9c772f7dfc8	cecile.conduche@lamingaarchitecture.fr	accepted	project_admin	\N	\N	Architecte
 2a044898-06b8-4913-8573-fb6473f6c5a0	42c2643c-af0a-4b32-9986-98578b42b14d	635b79d1-29d3-4074-a620-f9c772f7dfc8	cecile.conduche@lamingaarchitecture.fr	accepted	project_admin	\N	\N	Architecte
 84d6638f-d6e1-4c3a-b9f8-e32739c459ff	7a39bbf6-030d-4a1e-ab1b-084a653bf189	635b79d1-29d3-4074-a620-f9c772f7dfc8	cecile.conduche@lamingaarchitecture.fr	accepted	project_admin	\N	\N	Architecte
+e093c4c7-74c0-4af9-a009-a1afbb9e3121	941e6bda-4b0b-46de-842e-6a12821a3a15	288a0244-feb4-426e-880f-72575fe3f18a	fb@teila-ing.com	accepted	project_admin	\N	\N	\N
 \.
 
 
@@ -35193,6 +35258,10 @@ bc1415ec-c051-484c-bd26-7d9d4c3b159d	95b2531a-7a55-4328-8b9e-da63990350fe	unite	
 c05451a4-88d9-4bd6-9aee-265e43a1f25d	95b2531a-7a55-4328-8b9e-da63990350fe	preconisations_reemploi	Préconisations Réemploi	text	\N	f	5	2026-08-26 14:46:35.553197+00	2026-08-26 14:46:35.553197+00	\N	f	\N
 4ae49e3b-648b-496a-834e-2f2b3589d95d	95b2531a-7a55-4328-8b9e-da63990350fe	remarques	Remarques	text	\N	f	6	2026-08-27 06:53:15.981457+00	2026-08-27 06:53:15.981457+00	\N	f	\N
 a0b6730e-8460-4f9e-bbed-b07902df71c5	c9217b77-f551-4ad4-8a0a-def2026e2040	date_due	Date de fin	date	\N	f	1	2026-09-08 16:28:38.221129+00	2026-09-08 16:28:38.221129+00	\N	t	\N
+891409c9-d492-4eca-9b30-96c687285410	941e6bda-4b0b-46de-842e-6a12821a3a15	preconisations_de_depose	Préconisations de dépose	text	\N	f	3	2026-11-25 17:13:23.406578+00	2026-11-25 17:13:23.406578+00	diag	f	\N
+72ba8072-70c4-4ac2-be1d-a9aea97f8282	941e6bda-4b0b-46de-842e-6a12821a3a15	exemple_de_reemploi_similaire	Exemple de réemploi similaire	text	\N	f	4	2026-11-25 17:13:30.224973+00	2026-11-25 17:13:30.224973+00	diag	f	\N
+ed813cfb-83f0-4267-993e-b4e1016a4e45	941e6bda-4b0b-46de-842e-6a12821a3a15	unite	Unité	select	["ml", "m3", "m2", "kg", "U"]	f	0	2026-11-25 17:12:42.907255+00	2026-11-25 17:12:42.907255+00	diag	f	"U"
+2ecb3df5-18fc-4842-87ed-4792058f98c9	941e6bda-4b0b-46de-842e-6a12821a3a15	quantite	Quantité	number	\N	f	1	2026-11-25 17:12:47.367082+00	2026-11-25 17:12:47.367082+00	diag	f	\N
 24a1826e-d4c1-4e19-9731-13ce4da17468	a4fd5dab-e86a-464c-96cd-feed40333f7c	dimensions	Dimensions	text	\N	f	0	2026-10-13 06:18:22.248031+00	2026-10-13 06:18:22.248031+00	\N	f	\N
 0d9246d3-fbcd-45d6-9a13-67fe0c33d210	a4fd5dab-e86a-464c-96cd-feed40333f7c	etat_general	Etat général visuel	select	["TB (Très Bon)", "B (Bon)", "M (Moyen)", "V (Variable)"]	f	1	2026-10-13 06:24:28.485473+00	2026-10-13 06:24:28.485473+00	\N	f	\N
 515198b6-9ce1-4f50-8005-690de31b3ffb	a4fd5dab-e86a-464c-96cd-feed40333f7c	quantite	Quantité	number	\N	f	2	2026-10-13 06:25:15.695056+00	2026-10-13 06:25:15.695056+00	\N	f	\N
@@ -35205,6 +35274,7 @@ ce5f223b-6904-44d5-a384-9908beeb8f98	b0d634bd-1e38-433d-9a88-1c22f19b606b	statut
 bfaa708f-cfb7-42a1-8a4a-8e299fb874bd	b0d634bd-1e38-433d-9a88-1c22f19b606b	date_due	Date de fin	date	\N	f	1	2026-08-26 13:57:05.023128+00	2026-08-26 13:57:05.023128+00	\N	t	\N
 c0147b2d-f8bf-44d5-833c-a1ab13accb7c	b0d634bd-1e38-433d-9a88-1c22f19b606b	date_de_constat	Date de modification	date	\N	f	2	2026-08-26 13:57:05.312157+00	2026-08-26 13:57:05.312157+00	\N	t	\N
 3426369b-87dd-496b-a7a5-5015bf05dc21	c9217b77-f551-4ad4-8a0a-def2026e2040	date_de_constat	Date de modification	date	\N	f	2	2026-09-08 16:28:38.221129+00	2026-09-08 16:28:38.221129+00	\N	t	\N
+cb428621-aeda-4a4e-8b71-d982181640f1	941e6bda-4b0b-46de-842e-6a12821a3a15	type_de_valorisation_possible	Type de valorisation possible	select	["In-situ", "Ex-situ"]	f	2	2026-11-25 17:13:07.303705+00	2026-11-25 17:13:07.303705+00	diag	f	\N
 3aed1009-a18b-409c-b61e-da3dd509a30c	a4fd5dab-e86a-464c-96cd-feed40333f7c	potentiel	Potentiel de réemploi	select	["Elevé", "Moyen", "Très Elevé", "Sans Objet"]	f	3	2026-10-13 06:34:21.143604+00	2026-10-13 06:34:21.143604+00	\N	f	\N
 bcf18544-a687-451f-9434-e3fe2075a004	a4fd5dab-e86a-464c-96cd-feed40333f7c	demontabilite	Démontabilité	select	["Difficile", "Facile", "Moyenne"]	f	4	2026-10-13 06:34:21.315457+00	2026-10-13 06:34:21.315457+00	\N	f	\N
 \.
@@ -35223,10 +35293,12 @@ COPY "public"."storage_purge_queue" ("path", "queued_at") FROM stdin;
 --
 
 COPY "public"."v2_records" ("id", "target_type", "project_id", "site_id", "building_id", "plan_id", "author_id", "pos_x", "pos_y", "impact", "description", "theme_name", "created_at", "updated_at", "document_id", "metadata", "details", "short_id", "scope_number", "observed_at", "phase_code") FROM stdin;
+d0b17e2f-1f60-46be-a706-3ebf4ded4e0d	building	941e6bda-4b0b-46de-842e-6a12821a3a15	\N	440ac1a5-f55a-4f0c-af7b-b2c98727d06d	6f79e669-a0df-4eca-bfd8-2202b856dfd8	288a0244-feb4-426e-880f-72575fe3f18a	424.41	609.11	\N	Caniveau	Réemploi	2026-11-25 17:20:17.118+00	2026-11-25 17:20:17.710569+00	\N	{}	{"unite": "ml", "quantite": 10.5, "preconisations_de_depose": "Descellement du canniveau. Dépose soignée de la cunette béton. Nettoyage des grilles métalliques", "type_de_valorisation_possible": "In-situ"}	r1426251	1	2026-11-25 17:18:17.773+00	DIAG
 a4435298-03c4-466a-a967-37f992be3378	site	79db09b3-5735-473f-824f-ae5e52b891eb	\N	\N	\N	288a0244-feb4-426e-880f-72575fe3f18a	43.6680113034769	-1.0894837975502016	2	Prévoir une culture de fleurs ici	Usage	2026-09-10 16:23:23.979+00	2026-09-16 16:26:06.119+00	\N	\N	{"commentaire": "Moniteurs : ce serait bien d'avoir une culture de fleurs ici", "retour_usagers": true}	r4515418	8	2026-09-10 16:23:23.979+00	DIAG
 cddda685-df72-447e-ab9e-1c7e73d2a3d2	building	0652cb1e-6cf4-4925-b121-b9f127939a56	\N	edf644cc-7eec-4f87-b060-03b78ac48e06	12ecc96a-5df7-4d83-855e-798dfe2bd121	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	667.65	478.21	2	Test fqsdfqsdfq	Accessibilité	2026-08-20 00:20:44.982+00	2026-09-14 16:04:47.729+00	\N	\N	\N	r7205988	32	2026-08-20 00:20:44.982+00	DIAG
 562ee90c-4b7b-443e-abcf-6fc2dbb07c6d	building	42c2643c-af0a-4b32-9986-98578b42b14d	\N	9b3a77ee-569c-4062-84a0-d4fd1fca0feb	27edfc03-30bf-4dbc-9b6c-7f1792bcc7bb	596beb0e-e92f-4535-a7d7-623694f78c95	395.39	115.46	3	Présence d'une crédence seulement autour de l'évier	Etat revêtements intérieurs	2025-12-08 20:03:33.88+00	2025-12-08 20:03:33.88+00	\N	{}	{"legacy_source": "informations_batiment", "legacy_ref_num": 68}	r0327834	68	2025-12-08 20:03:33.88+00	DIAG
 ae0b371d-0189-428c-8664-1c58fc513780	building_snag	0652cb1e-6cf4-4925-b121-b9f127939a56	\N	edf644cc-7eec-4f87-b060-03b78ac48e06	adfd3665-f03c-4415-9862-aa11a13eecd4	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	300.53	356.51	\N	Test		2026-10-07 09:05:00.289+00	2026-10-07 09:05:00.344007+00	\N	\N	{}	r5681141	5	2026-10-07 09:04:50.853+00	AORT
+a5076a53-4eaa-48aa-b019-c664929649d2	building	941e6bda-4b0b-46de-842e-6a12821a3a15	\N	440ac1a5-f55a-4f0c-af7b-b2c98727d06d	6f79e669-a0df-4eca-bfd8-2202b856dfd8	288a0244-feb4-426e-880f-72575fe3f18a	451.96	440.51	\N	Caniveau	Réemploi	2026-11-25 17:20:56.492+00	2026-11-25 17:21:02.759295+00	\N	{}	{"unite": "ml", "quantite": 3.5, "type_de_valorisation_possible": "Ex-situ"}	r4171345	2	2026-11-25 17:20:24.893+00	DIAG
 87d768e7-3021-48d6-b94c-22e3471f60f2	building	79db09b3-5735-473f-824f-ae5e52b891eb	\N	77e51486-12e5-4f59-8918-c3819a15d273	f51ffab3-7025-4c1b-9586-24b838e6d514	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	205.85	306.85	2	Menuiserie bois SV	Enveloppe	2026-09-16 16:27:50.018+00	2026-09-16 16:27:50.276016+00	\N	\N	\N	r2248080	184	2026-09-16 16:27:50.018+00	DIAG
 6f43b547-fd67-4679-b894-a6ac786cd902	building_snag	b0d634bd-1e38-433d-9a88-1c22f19b606b	\N	395f8d5a-d366-4abf-99a0-a78f52524891	e1135c9c-d122-4d8a-b794-02c2fe8cb78f	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	460.93	546.96	2	Encoffrer les réseaux eaux qui passent dans la gaine SG.		2026-09-30 09:24:42.719+00	2026-10-20 10:12:55.382+00	\N	\N	{"type": "Réserves", "statut": "Reserve non levée", "date_due": "2026-10-06", "lot_entreprise": "08 - Etxe Berri"}	r0603018	301	2026-09-30 09:24:42.719+00	AORT
 27daaf70-1a96-4359-a03b-90db2cbfc37c	building	0652cb1e-6cf4-4925-b121-b9f127939a56	\N	edf644cc-7eec-4f87-b060-03b78ac48e06	12ecc96a-5df7-4d83-855e-798dfe2bd121	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	248.02	95.54	2	Blablabla 		2026-09-14 16:07:26.111+00	2026-09-14 16:07:24.428044+00	\N	\N	\N	r2324013	35	2026-09-14 16:07:26.111+00	AORT
@@ -42328,6 +42400,7 @@ fcc13b70-e6b7-4bc9-8c9c-624b32358568	c7ed2a71-7872-423b-90cf-7708ef8ddcc4	Test	f
 b53dd705-4270-431b-becd-c8e515732863	c400789a-7d22-424c-a684-8832bc2238c5	je ne suis pas d’accord	288a0244-feb4-426e-880f-72575fe3f18a	2026-07-27 09:27:01.568299+00	2026-07-27 09:27:01.568299+00
 e9309051-3b71-44f7-b624-c35a59940d51	3ed9eefc-2abb-4014-a811-199c742eee1d	Numéro bave sur toute la périphérie à reprendre	635b79d1-29d3-4074-a620-f9c772f7dfc8	2026-10-20 08:49:13.918802+00	2026-10-20 08:49:13.918802+00
 6a903976-e2c2-4b8c-8316-08f3b721bfe9	a9845972-94f7-401a-a593-90dd8ca138c0	test	f69a32e7-3971-4fd3-ae12-d601e6cbda6f	2026-10-26 11:05:15.409344+00	2026-10-26 11:05:15.409344+00
+475f4081-4cb4-4f57-8a5d-70b2aed54ae3	c2b78f0e-fb9b-496c-a609-2d9bfe461e49	Pose pas sur toute la largeur demandée	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-11-24 08:43:39.943277+00	2026-11-24 08:43:39.943277+00
 \.
 
 
@@ -51686,6 +51759,7 @@ d64c3e53-86fe-4155-b54d-ed466e80b024	Menuiseries Extérieures	building	a4fd5dab-
 fc7fd8b8-7aec-46f9-8165-7c6c0ac06daa	eau	building	a4fd5dab-e86a-464c-96cd-feed40333f7c
 6e39dd43-32bf-4f5a-968e-7040f804aa06	stockage	building	7cda4191-513a-463f-8362-1c4fed09e2d7
 52098a69-750d-43e0-9f68-6d2c04264e42	ep	building	7cda4191-513a-463f-8362-1c4fed09e2d7
+7effa718-dec5-473a-9716-49a571dafebc	Réemploi	building	941e6bda-4b0b-46de-842e-6a12821a3a15
 a31fe7fc-2c9a-4cd3-8068-36eee0403d10	Technique	site	802211ee-d986-43ff-9b88-a474515722d2
 f7277588-94f1-44ea-af8a-50b6cfd3f973	Usage et Destination	site	802211ee-d986-43ff-9b88-a474515722d2
 becbf420-1fb6-49ee-9a1c-ba7ff845e434	Contexte urbain et environnemental	site	802211ee-d986-43ff-9b88-a474515722d2
@@ -52348,6 +52422,7 @@ b898f5ed-e8c6-476a-b7b4-f8fb72acc5c4	e203ff2b-56b1-4a7f-bd02-2d13bb8a96db	buildi
 192ee598-2855-4e3e-92d4-c4694993a89c	0ff76185-c318-472d-ab92-8c8650521ebc	building
 eb4eb84b-0645-499f-8fdd-8b90f41bf62a	41f03142-caf8-4bcc-a071-442157ae5169	site
 eb4eb84b-0645-499f-8fdd-8b90f41bf62a	0ff76185-c318-472d-ab92-8c8650521ebc	building
+941e6bda-4b0b-46de-842e-6a12821a3a15	7effa718-dec5-473a-9716-49a571dafebc	building
 0837343e-f6ae-469f-96d8-96ddd5243bce	0ff76185-c318-472d-ab92-8c8650521ebc	building
 0837343e-f6ae-469f-96d8-96ddd5243bce	f6099eef-de16-41bb-bcf3-59c2085d5a53	site
 fec94a30-509b-4c28-a44b-001e6611d471	6546e482-9493-42b0-a7fa-1c2ed464ba9c	site
@@ -52948,6 +53023,7 @@ cdd58276-eba5-4a91-87ea-6d8b80896459	building	204
 4460c66d-49a3-4b92-93cc-d85227d39acf	building	169
 32d79a13-28bf-4d1f-aa38-65eb57e623b4	building	76
 a4fd5dab-e86a-464c-96cd-feed40333f7c	building	79
+941e6bda-4b0b-46de-842e-6a12821a3a15	building	2
 0652cb1e-6cf4-4925-b121-b9f127939a56	doc:9fb7e305-f71c-422b-9e48-2037ec423d7c	3
 fec94a30-509b-4c28-a44b-001e6611d471	doc:b7d216f6-1983-49a5-b0b2-72aad5a3297c	1
 0652cb1e-6cf4-4925-b121-b9f127939a56	doc:a25a724c-f8de-43a8-89c2-c8735b7d97e5	3
@@ -53117,55 +53193,57 @@ d749f433-8ba3-4be9-a388-a292352b1941	raised	\N	\N	\N	\N	2026-10-07 12:59:15.7323
 0bb56432-594b-4f63-af46-5c5b7eb177f1	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:50:59.875+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 6a355098-2be9-4119-b333-14857319ede8	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:51:34.31+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 f2ebdd69-660c-4259-b816-05c1938f40c3	lifted	09 - Erbinartegaray	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:17:59.637+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
-41d5f721-6b4a-4d4f-85e3-1426f5e0f996	raised	\N	\N	\N	\N	2026-10-21 06:37:34.153251+00	2026-10-21 06:37:34.153251+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 3f2ca63e-5c04-4ff8-ac43-f2471224534c	raised	\N	\N	\N	\N	2026-10-21 06:45:33.885568+00	2026-10-21 06:45:33.885568+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-b3706c09-3b62-4e0c-913d-3a593fe5b80d	raised	\N	\N	\N	\N	2026-10-21 06:54:58.867771+00	2026-10-21 06:54:58.867771+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-438cb03b-9436-4282-b4e7-5ca4debe2f65	raised	\N	\N	\N	\N	2026-10-21 06:58:14.661239+00	2026-10-21 06:58:14.661239+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 fe05f839-80b5-4d3f-b5cd-3c5866e1f389	raised	\N	\N	\N	\N	2026-10-21 07:02:43.619143+00	2026-10-21 07:02:43.619143+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 5fc59d68-7539-4977-939b-f0fd0abe7f93	raised	\N	\N	\N	\N	2026-10-21 07:02:55.042009+00	2026-10-21 07:02:55.042009+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-dcbf735f-e9ff-43b8-a169-189b37189bc0	raised	\N	\N	\N	\N	2026-10-21 07:08:17.600113+00	2026-10-21 07:08:17.600113+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 d4633a92-677e-4491-98d1-8d49e39b440b	raised	\N	\N	\N	\N	2026-10-21 07:11:50.584924+00	2026-10-21 07:11:50.584924+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-53f467a7-331f-48c4-9d23-0ef43c80298a	declared_lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:59:17.151+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+41d5f721-6b4a-4d4f-85e3-1426f5e0f996	lifted	\N	\N	\N	\N	2026-10-21 06:37:34.153251+00	2026-11-24 08:03:03.891+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+b3706c09-3b62-4e0c-913d-3a593fe5b80d	lifted	\N	\N	\N	\N	2026-10-21 06:54:58.867771+00	2026-11-24 08:20:54.029+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+438cb03b-9436-4282-b4e7-5ca4debe2f65	lifted	\N	\N	\N	\N	2026-10-21 06:58:14.661239+00	2026-11-24 08:25:29.671+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+dcbf735f-e9ff-43b8-a169-189b37189bc0	lifted	\N	\N	\N	\N	2026-10-21 07:08:17.600113+00	2026-11-24 08:46:20.828+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
+53f467a7-331f-48c4-9d23-0ef43c80298a	lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:47:14.266+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 132ef37f-e043-42c3-b3ad-435a24a319cb	lifted	06 - Cazanave	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:00:50.471+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
-e16f9b1b-11bc-42fb-be8f-aade2c248110	raised	\N	\N	\N	\N	2026-10-21 06:07:48.844458+00	2026-10-21 06:07:48.798+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-6617d2c6-b008-466b-8117-6a51c940c942	raised	\N	\N	\N	\N	2026-10-21 06:07:57.662528+00	2026-10-21 06:07:57.621+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-c487b1d8-6f54-4d53-9832-cfc4101b65a3	raised	\N	\N	\N	\N	2026-10-21 06:08:06.46814+00	2026-10-21 06:08:06.427+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-5878097d-64c3-4b76-a54a-e4e835a7bb7d	raised	\N	\N	\N	\N	2026-10-21 06:08:13.113109+00	2026-10-21 06:08:13.074+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-deda339f-24f5-472c-a06b-4fa662719226	raised	\N	\N	\N	\N	2026-10-21 06:08:27.288531+00	2026-10-21 06:08:27.23+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-507418f4-cdbd-4074-8a04-32454acd4763	raised	\N	\N	\N	\N	2026-10-21 06:08:36.187846+00	2026-10-21 06:08:36.141+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-36a61e86-0171-4fa3-ad03-7d9341366849	raised	\N	\N	\N	\N	2026-10-21 06:08:43.890743+00	2026-10-21 06:08:43.842+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-c33302d6-bf8a-46c1-97d7-ec4a93b3624f	raised	\N	\N	\N	\N	2026-10-21 06:08:50.415199+00	2026-10-21 06:08:50.352+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
-cad1f095-b575-4ca3-8f43-f0fc4b90f710	raised	\N	\N	\N	\N	2026-10-21 06:08:57.679036+00	2026-10-21 06:08:57.631+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 1b687c86-ac0d-48f9-9c94-031e6eeb5dd5	raised	\N	\N	\N	\N	2026-10-21 06:09:06.171905+00	2026-10-21 06:09:06.126+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-75aa4efb-e0b8-4f3a-84a8-136376cc2b6b	raised	\N	\N	\N	\N	2026-10-21 06:09:12.661197+00	2026-10-21 06:09:12.616+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-0f7197d0-acc8-4e18-a532-557af8b404cc	raised	\N	\N	\N	\N	2026-10-21 06:09:19.707511+00	2026-10-21 06:09:19.66+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
-85c8277c-2a3d-4d88-ac56-a88fc54f3842	raised	\N	\N	\N	\N	2026-10-21 06:09:26.829022+00	2026-10-21 06:09:26.784+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
-ffb9411c-9ba8-4345-8084-bb3c3bad2546	raised	\N	\N	\N	\N	2026-10-21 06:09:34.162564+00	2026-10-21 06:09:34.119+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-0d3cec2a-a200-4cdc-886a-18b10c239585	raised	\N	\N	\N	\N	2026-10-21 06:09:40.691174+00	2026-10-21 06:09:40.648+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-26a58890-557b-472a-8118-697c7c356022	raised	\N	\N	\N	\N	2026-10-21 06:09:46.986761+00	2026-10-21 06:09:46.946+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 838893b9-f353-4d66-b617-2bf079a50a94	raised	\N	\N	\N	\N	2026-10-21 06:09:54.195148+00	2026-10-21 06:09:54.153+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
-2cb75db4-923f-4d6f-87ca-af456e622dc0	raised	\N	\N	\N	\N	2026-10-21 06:10:00.572906+00	2026-10-21 06:10:00.532+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-7a63ef22-d3eb-4a5e-934e-fc6c4be8b7ad	raised	\N	\N	\N	\N	2026-10-21 06:10:09.317474+00	2026-10-21 06:10:09.273+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-db21d943-156f-4635-8274-94e40ce678da	raised	\N	\N	\N	\N	2026-10-21 06:10:15.651975+00	2026-10-21 06:10:15.604+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
-94a67496-4ba3-4af4-bf7f-56629ab699bc	raised	\N	\N	\N	\N	2026-10-21 06:10:26.008357+00	2026-10-21 06:10:25.964+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
 78054ec1-1a01-404f-9de9-f5aee6f8844a	raised	\N	\N	\N	\N	2026-10-21 06:41:19.4939+00	2026-10-21 06:41:19.4939+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 71159915-2136-430d-8888-2d3cdb85fc90	raised	\N	\N	\N	\N	2026-10-21 06:55:40.03293+00	2026-10-21 06:55:40.03293+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
 532bafdc-1ebe-43da-ab1b-4333e9f81c95	raised	\N	\N	\N	\N	2026-10-21 06:58:52.753417+00	2026-10-21 06:58:52.753417+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
-b47fc072-6ff4-42dd-a4cd-e47845e1a9d6	raised	\N	\N	\N	\N	2026-10-21 07:04:27.086105+00	2026-10-21 07:04:27.086105+00	building_snag	7c8a41ad-6508-411c-a98f-d4e0d69ef470
 2f827c18-7be7-4cbb-b1ce-7a4975da7736	raised	\N	\N	\N	\N	2026-10-21 07:12:14.442883+00	2026-10-21 07:12:14.442883+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-edabddad-b8a4-4ecc-8408-869773320790	declared_lifted	\N	\N	\N	\N	2026-10-21 06:47:42.876752+00	2026-11-06 15:57:00.616+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-af220727-c26c-4efd-8480-3c91e8d7ff41	declared_lifted	\N	\N	\N	\N	2026-10-21 07:08:46.180144+00	2026-11-06 16:00:17.091+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+edabddad-b8a4-4ecc-8408-869773320790	lifted	\N	\N	\N	\N	2026-10-21 06:47:42.876752+00	2026-11-24 08:01:26.244+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+511c56a2-952f-4905-ab91-1bec5428c098	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:14:38.619+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+b47fc072-6ff4-42dd-a4cd-e47845e1a9d6	lifted	\N	\N	\N	\N	2026-10-21 07:04:27.086105+00	2026-11-24 08:37:24.085+00	building_snag	7c8a41ad-6508-411c-a98f-d4e0d69ef470
+af220727-c26c-4efd-8480-3c91e8d7ff41	lifted	\N	\N	\N	\N	2026-10-21 07:08:46.180144+00	2026-11-24 08:46:52.81+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+db21d943-156f-4635-8274-94e40ce678da	lifted	\N	\N	\N	\N	2026-10-21 06:10:15.651975+00	2026-11-24 09:02:02.455+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
+94a67496-4ba3-4af4-bf7f-56629ab699bc	lifted	\N	\N	\N	\N	2026-10-21 06:10:26.008357+00	2026-11-24 09:02:36.549+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
+2cb75db4-923f-4d6f-87ca-af456e622dc0	lifted	\N	\N	\N	\N	2026-10-21 06:10:00.572906+00	2026-11-24 09:02:54.287+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+7a63ef22-d3eb-4a5e-934e-fc6c4be8b7ad	lifted	\N	\N	\N	\N	2026-10-21 06:10:09.317474+00	2026-11-24 09:03:04.375+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+0f7197d0-acc8-4e18-a532-557af8b404cc	lifted	\N	\N	\N	\N	2026-10-21 06:09:19.707511+00	2026-11-24 09:03:29.891+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
+26a58890-557b-472a-8118-697c7c356022	lifted	\N	\N	\N	\N	2026-10-21 06:09:46.986761+00	2026-11-24 09:04:22.929+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+0d3cec2a-a200-4cdc-886a-18b10c239585	lifted	\N	\N	\N	\N	2026-10-21 06:09:40.691174+00	2026-11-24 09:04:43.825+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+75aa4efb-e0b8-4f3a-84a8-136376cc2b6b	lifted	\N	\N	\N	\N	2026-10-21 06:09:12.661197+00	2026-11-24 09:04:58.966+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+ffb9411c-9ba8-4345-8084-bb3c3bad2546	lifted	\N	\N	\N	\N	2026-10-21 06:09:34.162564+00	2026-11-24 09:06:19.213+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+85c8277c-2a3d-4d88-ac56-a88fc54f3842	lifted	\N	\N	\N	\N	2026-10-21 06:09:26.829022+00	2026-11-24 09:06:27.279+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
+c33302d6-bf8a-46c1-97d7-ec4a93b3624f	lifted	\N	\N	\N	\N	2026-10-21 06:08:50.415199+00	2026-11-24 09:06:44.393+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
+507418f4-cdbd-4074-8a04-32454acd4763	lifted	\N	\N	\N	\N	2026-10-21 06:08:36.187846+00	2026-11-24 09:06:54.401+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+cad1f095-b575-4ca3-8f43-f0fc4b90f710	lifted	\N	\N	\N	\N	2026-10-21 06:08:57.679036+00	2026-11-24 09:07:06.329+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+36a61e86-0171-4fa3-ad03-7d9341366849	lifted	\N	\N	\N	\N	2026-10-21 06:08:43.890743+00	2026-11-24 09:07:16.565+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+deda339f-24f5-472c-a06b-4fa662719226	lifted	\N	\N	\N	\N	2026-10-21 06:08:27.288531+00	2026-11-24 09:07:25.81+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+5878097d-64c3-4b76-a54a-e4e835a7bb7d	lifted	\N	\N	\N	\N	2026-10-21 06:08:13.113109+00	2026-11-24 09:07:56.251+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+c487b1d8-6f54-4d53-9832-cfc4101b65a3	lifted	\N	\N	\N	\N	2026-10-21 06:08:06.46814+00	2026-11-24 09:08:24.666+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+6617d2c6-b008-466b-8117-6a51c940c942	lifted	\N	\N	\N	\N	2026-10-21 06:07:57.662528+00	2026-11-24 09:08:35.879+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+e16f9b1b-11bc-42fb-be8f-aade2c248110	lifted	\N	\N	\N	\N	2026-10-21 06:07:48.844458+00	2026-11-24 09:08:56.676+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 8f826d15-b3e2-48d2-a885-f07398c4ea08	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:39:12.886+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 8288ddc8-b636-42f0-b959-b057a5ed1061	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:09:14.073+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-1a128116-eac5-4b1c-9ac6-e69c38c253da	raised	\N	\N	\N	\N	2026-10-21 06:32:06.251655+00	2026-10-21 06:32:06.251655+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 c74a7243-0948-422d-9469-f0acaa7726b5	raised	\N	\N	\N	\N	2026-10-21 06:41:54.774441+00	2026-10-21 06:41:54.774441+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 ccc80887-3c70-4c87-ac32-ede07609e7a5	raised	\N	\N	\N	\N	2026-10-21 06:51:47.204581+00	2026-10-21 06:51:47.204581+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 657d3a72-f9f8-4cee-8625-74a01c7241ae	raised	\N	\N	\N	\N	2026-10-21 06:51:58.539818+00	2026-10-21 06:51:58.539818+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 8fc1f161-2c7b-4d77-9c3d-589335c6e84e	raised	\N	\N	\N	\N	2026-10-21 06:56:15.199388+00	2026-10-21 06:56:15.199388+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 df50b492-448d-4d9d-a955-4a7f1343b3b9	raised	\N	\N	\N	\N	2026-10-21 07:05:38.617142+00	2026-10-21 07:05:38.617142+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
-85d50325-e70a-4211-9af6-f6c54eac7d66	raised	\N	\N	\N	\N	2026-10-21 07:09:11.896823+00	2026-10-21 07:09:11.896823+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-33ad3b9c-c2a1-4157-a42e-aae0a82e072e	declared_lifted	\N	\N	\N	\N	2026-10-21 06:59:34.68576+00	2026-11-06 15:58:26.333+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-a03e1bf9-eba6-4d18-be36-762d70397fe7	declared_lifted	\N	\N	\N	\N	2026-10-21 07:12:36.657889+00	2026-11-06 16:01:09.687+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+1a128116-eac5-4b1c-9ac6-e69c38c253da	lifted	\N	\N	\N	\N	2026-10-21 06:32:06.251655+00	2026-11-24 07:52:05.052+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
+647dad2a-f641-4cf8-9776-920deffe0758	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:16:55.875+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+33ad3b9c-c2a1-4157-a42e-aae0a82e072e	lifted	\N	\N	\N	\N	2026-10-21 06:59:34.68576+00	2026-11-24 08:25:50.964+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+85d50325-e70a-4211-9af6-f6c54eac7d66	lifted	\N	\N	\N	\N	2026-10-21 07:09:11.896823+00	2026-11-24 08:45:34.365+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+a03e1bf9-eba6-4d18-be36-762d70397fe7	lifted	\N	\N	\N	\N	2026-10-21 07:12:36.657889+00	2026-11-24 08:54:11.513+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 81d8b581-3b03-407a-9753-1d75910b34e0	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:39:36.229+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 c5bfb23f-8808-41cc-92b0-e5ba1af724f1	lifted	03 - Hourcade	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:20:39.987+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
 3524423c-25a5-4cb6-929e-ed0ee85bd85c	lifted	03 - Hourcade	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:20:46.516+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
@@ -53179,10 +53257,10 @@ a691bf80-3373-4b30-a589-167e6fd4a6e3	raised	\N	\N	\N	\N	2026-10-21 06:43:01.6087
 d2878e33-9848-45da-a2fb-0d3055a2e16b	raised	\N	\N	\N	\N	2026-10-21 07:06:17.695038+00	2026-10-21 07:06:17.695038+00	building_snag	e7eab779-4875-4cee-a067-586100b55a75
 718c2c7a-fcfb-4465-854f-b7ab94f36a3a	lifted	\N	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-26 10:18:39.59+00	building_snag	\N
 ae0b371d-0189-428c-8664-1c58fc513780	declared_lifted	\N	\N	\N	\N	2026-10-07 09:05:00.344007+00	2026-10-26 11:01:44.443+00	building_snag	\N
-522d2e34-f830-4c83-9f8a-4eab63bc3650	declared_lifted	\N	\N	\N	\N	2026-10-21 06:54:07.272158+00	2026-11-06 15:57:55.694+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-2f2fe7c1-9144-4f52-a5d2-698766aef8d2	declared_lifted	\N	\N	\N	\N	2026-10-21 06:57:25.520817+00	2026-11-06 15:58:09.352+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-661cf8c1-0864-4286-8349-6433c155d38c	declared_lifted	\N	\N	\N	\N	2026-10-21 07:10:30.041879+00	2026-11-06 16:00:49.406+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-e444454f-35f6-4e77-ad23-16cb37b03c9b	raised	03 - Hourcade	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
+e444454f-35f6-4e77-ad23-16cb37b03c9b	lifted	03 - Hourcade	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:50:19.16+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
+522d2e34-f830-4c83-9f8a-4eab63bc3650	rejected	\N	\N	\N	\N	2026-10-21 06:54:07.272158+00	2026-11-24 08:18:43.614+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+2f2fe7c1-9144-4f52-a5d2-698766aef8d2	lifted	\N	\N	\N	\N	2026-10-21 06:57:25.520817+00	2026-11-24 08:24:42.517+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+661cf8c1-0864-4286-8349-6433c155d38c	lifted	\N	\N	\N	\N	2026-10-21 07:10:30.041879+00	2026-11-24 08:54:34.444+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 ff7dc1c1-20a2-4166-af8a-e0714d11365f	lifted	03 - Hourcade	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
 8a74721a-5118-4018-a751-5dcb1889c780	raised	03 - Hourcade	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	a546eff2-4298-406e-97cc-f6e3405202fd
 36ae550e-d7f9-478f-b525-9010927bd49c	lifted	04 - Etxe Berri	2026-08-17	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	391cf5f2-2e48-42fe-b000-880bd5194268
@@ -53190,15 +53268,12 @@ ff7dc1c1-20a2-4166-af8a-e0714d11365f	lifted	03 - Hourcade	\N	\N	\N	2026-10-06 14
 1a8aab7b-f381-42fd-b15d-7d9858f6b796	lifted	05 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	7c8a41ad-6508-411c-a98f-d4e0d69ef470
 281122b0-142b-43ac-8301-63a8e63358f6	lifted	05 - Cazanave	2026-09-03	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	7c8a41ad-6508-411c-a98f-d4e0d69ef470
 0cab5d73-11a9-40e4-a037-3ad4e924374b	lifted	05 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	7c8a41ad-6508-411c-a98f-d4e0d69ef470
-e0ba690f-f661-4ca0-8a0a-9720842c3507	raised	06 - Cazanave	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 00b0e656-dde2-425e-9198-f5a3f5ed51af	lifted	06 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 8d04be6d-01a6-48bf-bc92-9c1a53c9d70f	lifted	06 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 b002ca4a-670a-4bd8-a254-db25f05c457e	lifted	06 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 b9683a71-877e-437f-b980-8b73bcb505b3	lifted	06 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 8edabed7-242d-45e7-8861-673c22d82c7f	lifted	06 - Cazanave	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 5e1574d9-1c02-4e63-a9d7-a738eb352be8	lifted	06 - Cazanave	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
-c129bb88-1f51-4a48-8a29-0fe51865898c	raised	06 - Cazanave	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
-60facf46-b913-46e0-a77e-4d5f06db32a6	raised	06 - Cazanave	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 02fcd46d-0423-445b-9bb8-28077cf07b51	lifted	07 - Salette	2026-09-22	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 9efaed19-4ca5-4db7-956a-6815cddef30c	lifted	07 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 038cac05-0251-4855-af95-d7e84c82ccfd	lifted	07 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
@@ -53206,7 +53281,6 @@ c129bb88-1f51-4a48-8a29-0fe51865898c	raised	06 - Cazanave	2026-10-16	\N	\N	2026-
 55e50e05-7fdb-4d1f-abe9-7b5a2b771322	raised	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 bd90ded8-11d6-4e17-9ac3-8ce331fc84f3	lifted	07 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 88c13dcb-2d8c-4ada-8b5f-6f6fa2f4ade3	raised	07 - Salette	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
-ccdb94c7-a933-4eb9-82ba-c3b61dae7488	raised	07 - Salette	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 a1dc78ad-18b7-4887-9a2c-be4fb07d96cc	lifted	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:52:58.6+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 e6035a46-0339-4194-9fb2-7bedb0725ab4	lifted	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:53:48.961+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 b4af3723-38f1-441c-b020-ac432c6a5237	lifted	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:57:44.474+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
@@ -53248,12 +53322,14 @@ eaeaab1d-c169-4d66-b361-975325b930f5	lifted	07 - Salette	2026-10-02	\N	\N	2026-1
 2046aedf-9f9f-48e5-8897-6ab71e13c391	lifted	06 - Cazanave	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:17:15.656+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
 06a5b302-c0b5-40fd-9497-c6bf0c3cb8cb	lifted	07 - Salette	2026-09-25	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:31:12.019+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 fca3a7c7-b702-432b-bfa6-e26c2f97c2cd	lifted	07 - Salette	2026-09-25	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:31:26.423+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
+e0ba690f-f661-4ca0-8a0a-9720842c3507	lifted	06 - Cazanave	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:52:39.897+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
+60facf46-b913-46e0-a77e-4d5f06db32a6	lifted	06 - Cazanave	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:34:09.195+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
+c129bb88-1f51-4a48-8a29-0fe51865898c	lifted	06 - Cazanave	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:44:01.213+00	building_snag	136d53bd-c588-4fd0-b175-8c3118888b6a
+ccdb94c7-a933-4eb9-82ba-c3b61dae7488	lifted	07 - Salette	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:49:30.592+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 f7823b57-5b15-453b-be51-5b829879c727	raised	07 - Salette	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 29d9b307-07d7-46d8-ba8a-871ea6106a17	raised	07 - Salette	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
-a3143c0e-f94f-4ced-ab4f-4cfd56c302a4	raised	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 e467a2f2-368f-49db-95ca-5b0aab2b0984	lifted	07 - Salette	2026-09-22	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 880760cc-59b5-4dd7-9e84-432dbaa8ef02	raised	08 - Etxe Berri	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	09239331-8b19-474c-8eb8-eab9037c4fb8
-086fabec-3cf0-407c-a5f6-b2e128bbbc02	raised	09 - Erbinartegaray	2026-10-07	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
 dfca9434-048d-4469-b792-717d20c8b7e8	lifted	09 - Erbinartegaray	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
 f9f1b8cb-358c-40fe-bd83-f7fac9edda65	raised	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 eb5b3523-3beb-45f2-a667-96a4e70dd4a1	raised	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
@@ -53268,7 +53344,7 @@ d0162bc3-ae2b-4f3f-a512-d779c398896f	lifted	09 - Erbinartegaray	2026-10-02	\N	\N
 506419bb-e7e7-422d-80f4-9bb306c359bc	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:01:25.046+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 1897e6ab-78a4-452b-879e-752d115b2308	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:02:46.668+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 35d29a7e-f93f-417f-8e4a-65f3a3ec2b72	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:07:16.805+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-ee0c9e08-818d-47f9-9554-8a9300e50d60	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:56:12.113+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+44dd932d-6c1a-4b9b-910c-48263a7357bd	rejected	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:04:55.71+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 dec85192-2e6b-4fe9-b554-f3a24cda66ee	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-21 06:44:42.852+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 9878fd73-5256-476b-b58f-451f8cdcab6e	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:18:58.751+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 e0d1d0be-06bf-4d45-8de2-37f42563dd9f	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:19:22.026+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
@@ -53301,14 +53377,15 @@ f6c75936-3423-4ae1-bcb0-f4de59100351	lifted	08 - Etxe Berri	2026-10-16	\N	\N	202
 9d57e14b-d90f-435f-930a-7258eb79268e	lifted	09 - Erbinartegaray	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:18:17.278+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
 99a6183d-9382-4272-aff4-d7335ac97bc3	lifted	09 - Erbinartegaray	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:29:43.287+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
 749fc856-8f60-42b7-81f6-6c8aa867e515	lifted	07 - Salette	2026-09-25	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:31:20.679+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
-44dd932d-6c1a-4b9b-910c-48263a7357bd	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:56:03.904+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-8066de39-c034-40c5-a83e-fb08c3bff8d8	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 16:01:35.96+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+50be9b1d-a15a-48ae-a719-fd4488b67a17	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:09:05.71+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+086fabec-3cf0-407c-a5f6-b2e128bbbc02	lifted	09 - Erbinartegaray	2026-10-07	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 09:06:34.528+00	building_snag	ee5e26e5-89e4-47bb-b48e-79b4776d7bc0
 e1389a66-79d6-4c5a-b45d-5d373788786e	raised	08 - Etxe Berri	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-21 07:13:16.392+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-14bc6939-3b09-4548-8fcf-fb89d49492b0	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:55:09.92+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-f92c7601-52b3-41db-b88d-991e9fd4f2b5	declared_lifted	10 - Iturria	2026-09-23	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:55:47.233+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-50be9b1d-a15a-48ae-a719-fd4488b67a17	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:56:43.228+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+f92c7601-52b3-41db-b88d-991e9fd4f2b5	lifted	10 - Iturria	2026-09-23	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:03:34.569+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+ee0c9e08-818d-47f9-9554-8a9300e50d60	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:03:49.781+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+a3143c0e-f94f-4ced-ab4f-4cfd56c302a4	rejected	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:34:00.918+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 7c822a66-2e94-4d47-9c49-d2aa35cd2f7e	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:56:34.118+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-acbbddfa-7232-4a9e-8278-442abd9b2a4c	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+14bc6939-3b09-4548-8fcf-fb89d49492b0	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:58:10.922+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+8066de39-c034-40c5-a83e-fb08c3bff8d8	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:59:30.08+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 ed1115a8-78ad-4118-b208-2516feb6df79	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 0794cc55-c365-4232-b9dc-e0ed0ffd5d4c	lifted	10 - Iturria	2026-09-15	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 4edc4e40-57d7-4996-94dc-e9e8f87a4e50	lifted	10 - Iturria	2026-09-15	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
@@ -53327,7 +53404,6 @@ bfbf6c17-506d-48ac-8ef3-82e36b82c5b8	lifted	10 - Iturria	\N	\N	\N	2026-10-06 14:
 57420330-5472-4f50-a64f-04be8a349b3e	lifted	10 - Iturria	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 e4bd90c0-858e-4b4b-8bbc-d8918cbbd767	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 fe623401-7322-40b0-9842-96f7853b7b83	lifted	10 - Iturria	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-f4467c73-f626-42e7-82ef-ef655961ec6b	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 d27dc331-00bf-43a1-b0ce-3c78bab0889d	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 4b983782-9e4e-4cab-bb6f-2d3bdc089fdc	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 b2cef724-d67a-4d76-8e83-5564952e88fe	raised	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
@@ -53357,33 +53433,30 @@ e12c5184-eaeb-4e3b-b39c-72ef35632667	lifted	10 - Iturria	2026-10-02	\N	\N	2026-1
 913baac5-61ef-40c1-89fe-ea935ef4a1a6	lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:12:30.525+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 a448cd4e-1781-4aca-ae65-6a315ae40416	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:21:25.61+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 290fff63-ffa6-439b-bef2-837924e5eb98	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:30:24.783+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-ccdc5797-4dc0-4006-9fe1-32520729ec71	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:57:42.362+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+1bf70f04-fbbb-47f9-91e0-c344c4ca2be4	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:37:00.18+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 381ddc7b-49a4-4c29-b1cc-7a6a324ac1be	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:31:38.829+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 8cbee621-c94e-428d-be04-72ec44f920dc	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:33:29.481+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 654a897c-37aa-42d8-98f8-6cecccb063bc	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-21 06:07:14.412+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-d8875bf6-931c-4bb0-92fb-64e3d2ab5e54	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:53:59.683+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-1c5ae964-63b9-4e5f-9d35-d508b38090aa	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:54:21.883+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-7632a767-2d6e-4d9e-85cb-767d89508c95	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:54:39.918+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-5884975f-5575-4e12-aac2-f4f0fc0b307e	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:54:52.861+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-3ed9eefc-2abb-4014-a811-199c742eee1d	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:57:25.268+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-6a2b93fd-f9e3-41e3-87aa-4104eeb9a94c	declared_lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:59:30.483+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-55420eb7-0c5d-4f73-b89b-bf3acdd8dabe	declared_lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:59:44.454+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-90037b99-eaed-45b4-848f-82c976c3f5be	declared_lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 16:00:02.858+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-1bf70f04-fbbb-47f9-91e0-c344c4ca2be4	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 16:01:23.987+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+5884975f-5575-4e12-aac2-f4f0fc0b307e	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:06:26.598+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+7632a767-2d6e-4d9e-85cb-767d89508c95	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:09:37.649+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+3ed9eefc-2abb-4014-a811-199c742eee1d	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:12:02.868+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+1c5ae964-63b9-4e5f-9d35-d508b38090aa	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:06:45.343+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+ccdc5797-4dc0-4006-9fe1-32520729ec71	rejected	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:27:06.365+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+90037b99-eaed-45b4-848f-82c976c3f5be	lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:50:53.874+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+6a2b93fd-f9e3-41e3-87aa-4104eeb9a94c	lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:53:55.585+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+acbbddfa-7232-4a9e-8278-442abd9b2a4c	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:37:52.203+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+f4467c73-f626-42e7-82ef-ef655961ec6b	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:50:03.729+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+d8875bf6-931c-4bb0-92fb-64e3d2ab5e54	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:58:25.319+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+55420eb7-0c5d-4f73-b89b-bf3acdd8dabe	rejected	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:45:19.297+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 c1f99ebf-3dcf-43d1-a4e4-e08a4f94629e	lifted	10 - Iturria	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-ee39987c-71f9-4581-9181-61d3b924725e	raised	11 - Poyer	2026-10-12	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 4840ad20-c5b4-460f-a7f9-802186369144	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 9a0f7ba4-08c4-4404-bea0-5acce6f8e7d7	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 8e700c19-0ccc-45bd-b927-70e2550e437d	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 b7aa64ce-812a-4202-9f49-779e0ac941a9	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 119d851a-200b-4587-9379-473a1daa37bd	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 b34e1b28-8f10-446b-8643-f4eefc3c9b74	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-e4b05d92-7f9f-4775-9578-dafa1160783b	raised	11 - Poyer	2026-09-29	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 439f489a-207f-406f-8d85-40e3c3affc88	lifted	11 - Poyer	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 794e7186-beba-4685-ab7a-8829d7beb333	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-dc96342b-07a9-4bb4-9e76-9f80afb466ff	raised	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-eb2d68a0-8aa8-490b-9c62-440aec8b6040	raised	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-90895de3-ce5f-4ca8-8021-7224c3395a1d	raised	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 34765bea-0e20-4841-a2f4-72b5ec7934c8	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:51:18.116+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 85e31056-d7b7-4a28-941a-3e88e3bb6339	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:51:47.23+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 efde79c6-f53e-4e4b-9b48-c13a2efcc215	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:52:41.269+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
@@ -53428,22 +53501,20 @@ ef1d9ee7-eb9a-4899-a935-0105bcda12f3	lifted	11 - Poyer	2026-10-16	\N	\N	2026-10-
 f44f0d0e-bd39-412a-b2d6-4936f2bcc9e8	lifted	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:13:22.33+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 26d5ff94-3b9a-49f4-bdf0-74e2d184001c	lifted	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:16:55.277+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 8b22ff99-74d4-47e3-a8ee-f978230bb168	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:19:23.772+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-511c56a2-952f-4905-ab91-1bec5428c098	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:57:18.6+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+dc96342b-07a9-4bb4-9e76-9f80afb466ff	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:22:51.856+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 971ce921-ff66-4d22-bfe5-4c29cd75798d	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:30:00.937+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 88b7aa3f-ab48-447a-8905-9eb40344d9ac	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:30:12.635+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
 389845b2-7b64-4ed4-a97c-746736905a19	lifted	11 - Poyer	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:30:31.95+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
-2a4f9dbe-0356-44db-b7b8-832f0a9f2d83	declared_lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:59:08.884+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-ada22dd0-95d7-4bb0-be3a-3bc7d71f7098	raised	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-4f5cebfa-aa99-4aeb-942c-a608e62c9007	raised	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-4b87fb0a-e36c-4c23-b6fa-1298f8ed920e	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+ee39987c-71f9-4581-9181-61d3b924725e	lifted	11 - Poyer	2026-10-12	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 09:09:31.38+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+e4b05d92-7f9f-4775-9578-dafa1160783b	lifted	11 - Poyer	2026-09-29	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:38:00.862+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+90895de3-ce5f-4ca8-8021-7224c3395a1d	lifted	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:40:17.263+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+eb2d68a0-8aa8-490b-9c62-440aec8b6040	rejected	11 - Poyer	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:41:13.49+00	building_snag	6048c5e2-44f6-48aa-9905-205c50b77065
+2a4f9dbe-0356-44db-b7b8-832f0a9f2d83	lifted	10 - Iturria	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:48:00.809+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 8f554439-63cc-4a47-9e27-5ab95659ccfd	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 775d235b-b833-460f-a9cc-97fe17615197	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-87cc7b0b-e8b0-463d-bb99-61a93263a78c	raised	12 - Sarrat	2026-09-29	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 4a8d68f0-1340-4dc2-a1fc-e28ceeec1ec1	lifted	12 - Sarrat	2026-09-15	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 5de0eba7-71a5-4fa7-8c55-75418b723894	lifted	12 - Sarrat	2026-09-15	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 0f684016-956d-4cce-a859-a265e7543ff9	lifted	12 - Sarrat	2026-09-15	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-b34e4eb8-a19b-492b-8463-b9dedc6523aa	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-181ec19d-1d45-4e0a-8927-df2f6f614a16	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 12cb1e6e-ec1d-498b-846e-17efe8f0fe02	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 31cf8a24-8381-41cf-91c1-ddf858816d24	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 4350ca6e-11e3-41b2-a9eb-fca57ee06e6e	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
@@ -53467,11 +53538,6 @@ ae704550-2d53-4e2d-a251-bdcca5f36a5a	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:0
 5fc0f8ce-c307-46b8-bf6e-503b6e0530b9	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 4afd46c9-3a50-46a3-b32e-ad5ee6842c3d	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 cdd62352-ae48-48b3-9c45-1e9a5cbee947	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-81ba473e-5154-4416-906e-e6c6496d2b40	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-e0f56c26-834f-4472-b02a-8d55c59fad1a	raised	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-40b09e1f-8677-4e12-8c7c-ef1e167e9ab8	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-647dad2a-f641-4cf8-9776-920deffe0758	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-33feec66-14c3-4316-973c-89f4744ab5ce	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 fdb20461-01f8-49b2-82e6-118930c40e5a	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:56:18.314+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 b005498c-7e5d-4735-b434-38c86b42428f	lifted	12 - Sarrat	2026-09-22	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:56:37.551+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 a73e4ac6-45d9-4448-a548-0d8e6c59b688	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:15:18.97+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
@@ -53497,15 +53563,19 @@ f0758bcf-a11a-4e50-80d7-ad2383005d5b	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10
 68683564-cab3-4323-802a-24799c905958	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:17:43.516+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 b9a1eb30-b1fe-41a7-9bac-8b8d2353d0be	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:29:11.182+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 e2d559b3-7365-4361-9d64-856454fd3c7b	lifted	12 - Sarrat	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:29:49.058+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-f53431aa-0573-4ccb-ad60-81ac64ed14b9	raised	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-01da749b-96ee-49de-87d5-eb5305cdf2b9	raised	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-8b83abe2-117d-4273-b525-5b462a9bb4c6	raised	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+b34e4eb8-a19b-492b-8463-b9dedc6523aa	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 07:59:13.17+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+40b09e1f-8677-4e12-8c7c-ef1e167e9ab8	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:13:58.852+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+4b87fb0a-e36c-4c23-b6fa-1298f8ed920e	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:26:13.998+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+87cc7b0b-e8b0-463d-bb99-61a93263a78c	lifted	12 - Sarrat	2026-09-29	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:26:27.087+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+81ba473e-5154-4416-906e-e6c6496d2b40	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:31:35.477+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+33feec66-14c3-4316-973c-89f4744ab5ce	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:32:03.451+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+181ec19d-1d45-4e0a-8927-df2f6f614a16	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:35:07.487+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+e0f56c26-834f-4472-b02a-8d55c59fad1a	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:55:55.537+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+4f5cebfa-aa99-4aeb-942c-a608e62c9007	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 09:02:12.505+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+ada22dd0-95d7-4bb0-be3a-3bc7d71f7098	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 09:09:14.535+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 a6689b0b-313b-49eb-9784-328baf30323f	lifted	14 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	008ca91d-b274-40af-90a6-928be2ebc661
 b97106b0-edf3-42ab-84a0-5567facd758f	lifted	14 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	008ca91d-b274-40af-90a6-928be2ebc661
 5c901ac1-33fe-4650-86f7-1adfb61a4bdf	lifted	14 - Salette	\N	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	008ca91d-b274-40af-90a6-928be2ebc661
-2e4d088b-6b90-4200-8d56-e38f830fd230	raised	15 - Villanua	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
-2c0ab0f2-50a3-48dd-81e9-fdfb78cd969c	raised	15 - Villanua	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
-c2b78f0e-fb9b-496c-a609-2d9bfe461e49	raised	15 - Villanua	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-06 14:01:54.540225+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
 9a457c58-a2bc-415a-89a7-3316b988626a	lifted	07 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 08:50:44.23+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 469ff288-5cd1-473e-8de3-1f68489b5bed	lifted	14 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:20:17.216+00	building_snag	008ca91d-b274-40af-90a6-928be2ebc661
 5bbda087-3da6-4689-ac67-1ca685e4eae2	lifted	14 - Salette	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 09:21:21.673+00	building_snag	008ca91d-b274-40af-90a6-928be2ebc661
@@ -53523,12 +53593,18 @@ a1ac12d6-8e96-4b46-9c68-ba3dc6fae63f	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10
 c68ce75d-ef85-440b-9c02-72b3e3f5c958	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-10-20 10:09:50.579+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
 b757744d-3a15-4127-8521-b1a372fac978	raised	\N	\N	\N	\N	2026-10-21 06:37:03.122921+00	2026-10-21 06:37:03.122921+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 a3035466-f336-46c6-9a77-1daabd08e578	raised	\N	\N	\N	\N	2026-10-21 06:45:11.591032+00	2026-10-21 06:45:11.591032+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
-114aa4ea-240c-4eb9-963f-113f18f0425d	raised	\N	\N	\N	\N	2026-10-21 06:54:31.679904+00	2026-10-21 06:54:31.679904+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
-cf4508dc-a3c5-4fd6-8f27-f73e94a0df5a	raised	\N	\N	\N	\N	2026-10-21 06:57:50.494184+00	2026-10-21 06:57:50.494184+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
 2bafa59a-049c-402c-b657-046ed51a12bd	raised	\N	\N	\N	\N	2026-10-21 07:07:44.580472+00	2026-10-21 07:07:44.580472+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
-b55397f5-408c-4df2-b1f0-abb003a6cf29	declared_lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-06 15:56:51.094+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-26ebcb08-b5e7-472b-9afc-ce0347afb377	declared_lifted	\N	\N	\N	\N	2026-10-21 07:01:07.861669+00	2026-11-06 15:58:46.167+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
-507a7818-bca7-4e55-a1da-d1adb7844977	declared_lifted	\N	\N	\N	\N	2026-10-21 07:11:11.444176+00	2026-11-06 16:00:57.792+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+b55397f5-408c-4df2-b1f0-abb003a6cf29	lifted	10 - Iturria	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:11:25.007+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+114aa4ea-240c-4eb9-963f-113f18f0425d	lifted	\N	\N	\N	\N	2026-10-21 06:54:31.679904+00	2026-11-24 08:19:05.323+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
+2c0ab0f2-50a3-48dd-81e9-fdfb78cd969c	lifted	15 - Villanua	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:22:36.07+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
+cf4508dc-a3c5-4fd6-8f27-f73e94a0df5a	lifted	\N	\N	\N	\N	2026-10-21 06:57:50.494184+00	2026-11-24 08:25:18.926+00	building_snag	f378df0f-be20-4872-9b07-51db1dd29aa1
+8b83abe2-117d-4273-b525-5b462a9bb4c6	lifted	12 - Sarrat	2026-10-02	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:26:36.298+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+26ebcb08-b5e7-472b-9afc-ce0347afb377	lifted	\N	\N	\N	\N	2026-10-21 07:01:07.861669+00	2026-11-24 08:27:35.606+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
+c2b78f0e-fb9b-496c-a609-2d9bfe461e49	rejected	15 - Villanua	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:43:45.255+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
+01da749b-96ee-49de-87d5-eb5305cdf2b9	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:46:42.51+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+f53431aa-0573-4ccb-ad60-81ac64ed14b9	lifted	12 - Sarrat	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:48:40.725+00	building_snag	01c23c9f-6432-4da5-add2-bbe5005f55c4
+2e4d088b-6b90-4200-8d56-e38f830fd230	lifted	15 - Villanua	2026-10-16	\N	\N	2026-10-06 14:01:54.540225+00	2026-11-24 08:49:20.079+00	building_snag	c43403d0-2c8f-4af2-bd80-0f12c520935c
+507a7818-bca7-4e55-a1da-d1adb7844977	lifted	\N	\N	\N	\N	2026-10-21 07:11:11.444176+00	2026-11-24 08:53:16.451+00	building_snag	31d08cea-4272-4c9c-bafd-0426e802a081
 \.
 
 
@@ -54230,6 +54306,7 @@ df69729e-c879-44a7-8942-e6ae17b548d1	fichiers	photos/a4fd5dab-e86a-464c-96cd-fee
 933f3168-5fe5-4b22-addc-e3181909673e	fichiers	photos/95b2531a-7a55-4328-8b9e-da63990350fe/e995f196-d763-4d0c-832f-3033d45aef4e/4ed82e03-6b2d-4fef-acc0-07e2e862803d.webp	b3c623b3-1e2c-4058-b7c9-990fb76c5498	2026-08-27 14:13:44.144146+00	2026-08-27 14:13:44.144146+00	2026-08-27 14:13:44.144146+00	{"eTag": "\\"babc68a4a9b998e3fb941d81fe8327df\\"", "size": 9468, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-08-27T14:13:45.000Z", "contentLength": 9468, "httpStatusCode": 200}	bb00bf87-932a-40d0-af21-eb4b0ab6f40f	b3c623b3-1e2c-4058-b7c9-990fb76c5498	{}	\N	f	f
 7e9caeb6-ffd6-4300-9f2f-4b157972fe63	fichiers	photos/95b2531a-7a55-4328-8b9e-da63990350fe/a2bab096-7777-422e-8f37-9ff1817da12f/280ae1e8-6372-47b7-9f8a-84fafa319f0c.webp	b3c623b3-1e2c-4058-b7c9-990fb76c5498	2026-08-27 08:14:11.460513+00	2026-08-27 08:14:11.460513+00	2026-08-27 08:14:11.460513+00	{"eTag": "\\"93e8d31de3e75a1783d3fbe6aaa60c0d\\"", "size": 74068, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-08-27T08:14:12.000Z", "contentLength": 74068, "httpStatusCode": 200}	43b15bc5-c14b-46fe-9190-0919dd1887a9	b3c623b3-1e2c-4058-b7c9-990fb76c5498	{}	\N	f	f
 bb02210f-a72a-4d49-8c49-9917817c99da	fichiers	photos/e200f342-ab97-44e2-a32c-e8966a4b643c/fe414885-5f27-4efc-b1b2-c963afe5ed64/8f7200ce-7b59-4f8f-bf9d-bc48f03ecd8c.webp	fd72078b-f9c1-45fc-84f4-1def4d446d9a	2026-10-05 09:15:58.406127+00	2026-10-05 09:15:58.406127+00	2026-10-05 09:15:58.406127+00	{"eTag": "\\"8dd16ed9039958dae04228b6ac909b6c\\"", "size": 30486, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-10-05T09:15:59.000Z", "contentLength": 30486, "httpStatusCode": 200}	01af835e-98f3-4858-8ca6-0c1747646600	fd72078b-f9c1-45fc-84f4-1def4d446d9a	{}	\N	f	f
+be9d4ab7-3a4c-4f8b-9794-bf0580feee01	fichiers	Documents_PDF/941e6bda-4b0b-46de-842e-6a12821a3a15/DIAG/plans/ARTHEZ_plan_N_B.pdf	288a0244-feb4-426e-880f-72575fe3f18a	2026-11-25 17:08:27.352622+00	2026-11-25 17:08:27.352622+00	2026-11-25 17:08:27.352622+00	{"eTag": "\\"96519e8f72d17c23926349535ef4e81c\\"", "size": 102572, "mimetype": "application/pdf", "cacheControl": "max-age=3600", "lastModified": "2026-11-25T17:08:28.000Z", "contentLength": 102572, "httpStatusCode": 200}	1226b4bc-213b-42eb-8bf7-635aaf0f01c4	288a0244-feb4-426e-880f-72575fe3f18a	{}	\N	f	f
 38069f72-2919-4088-80a9-37debda354e3	fichiers	photos/a4fd5dab-e86a-464c-96cd-feed40333f7c/79974ddb-cf77-46f2-a73c-0f7fa9953a37/543f0ee0-849a-4ad6-a10d-a029834ebb6d.webp	73b325f5-7f19-4d81-8e8d-5205ccb901b0	2026-10-28 16:57:59.039389+00	2026-10-28 16:57:59.039389+00	2026-10-28 16:57:59.039389+00	{"eTag": "\\"6fd12841ba34f57a3cca8e5c7d37acc7\\"", "size": 212412, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-10-28T16:57:59.000Z", "contentLength": 212412, "httpStatusCode": 200}	710d3e61-dc01-421c-938c-13a116ef63d4	73b325f5-7f19-4d81-8e8d-5205ccb901b0	{}	\N	f	f
 2b820472-b7c6-4927-9c6b-b2ad92d057b5	fichiers	photos/b0d634bd-1e38-433d-9a88-1c22f19b606b/9e4bb03b-0035-40b9-834a-8af05bffc21c/04850221-6eec-49b7-94f0-6de56d72e14e.webp	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	2026-09-02 09:03:33.87366+00	2026-09-02 09:03:33.87366+00	2026-09-02 09:03:33.87366+00	{"eTag": "\\"80d6771f854c945115a56c9da6977ee2\\"", "size": 28990, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-09-02T09:03:34.000Z", "contentLength": 28990, "httpStatusCode": 200}	dbae546d-8dfb-4003-bfa6-c8825f87af9f	fabbc7fe-0ad0-44d3-8a6d-54dfc233ef1d	{}	\N	f	f
 2c6bcf13-9bf7-4159-9de8-33df82a1102f	fichiers	photos/95b2531a-7a55-4328-8b9e-da63990350fe/62566b91-81c1-4a04-80ea-bd57ad631cd5/4716aa80-9ff4-4a12-a61c-2889d9039d45.webp	b3c623b3-1e2c-4058-b7c9-990fb76c5498	2026-08-27 08:21:23.300235+00	2026-08-27 08:21:23.300235+00	2026-08-27 08:21:23.300235+00	{"eTag": "\\"4952c2f40a8d230f1cc550cb2c8bf6ca\\"", "size": 43538, "mimetype": "image/webp", "cacheControl": "max-age=3600", "lastModified": "2026-08-27T08:21:24.000Z", "contentLength": 43538, "httpStatusCode": 200}	79042bb6-04c5-4954-bab9-7b722785751c	b3c623b3-1e2c-4058-b7c9-990fb76c5498	{}	\N	f	f
@@ -55404,13 +55481,13 @@ COPY "storage"."vector_indexes" ("id", "name", "bucket_id", "data_type", "dimens
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 8625, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 8644, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict OOdDoU6izjeQ15jsKgx8v0h9PKxqedcGhgY43mDqzl7I11fMM7kaGkWSp2pkkn2
+-- \unrestrict EahzTH7h58nlQA4uMttlxVOZFMY4ufgxd7FgDMLRpL9lgJbIlJnCgBtZDrfTExo
 
 RESET ALL;
