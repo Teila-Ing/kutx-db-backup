@@ -141,6 +141,15 @@ COMMENT ON TYPE "public"."review_state" IS 'Review state of a document (overall)
 
 
 
+CREATE TYPE "public"."theme_scope" AS ENUM (
+    'site',
+    'building'
+);
+
+
+ALTER TYPE "public"."theme_scope" OWNER TO "postgres";
+
+
 CREATE TYPE "public"."zone_shape" AS ENUM (
     'poly'
 );
@@ -200,15 +209,14 @@ $$;
 ALTER FUNCTION "public"."claim_storage_purge"("p_limit" integer) OWNER TO "postgres";
 
 
-CREATE OR REPLACE FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_theme_name" "text", "p_short_id" "text" DEFAULT NULL::"text", "p_building_id" "uuid" DEFAULT NULL::"uuid", "p_plan_id" "uuid" DEFAULT NULL::"uuid", "p_pos_x" double precision DEFAULT NULL::double precision, "p_pos_y" double precision DEFAULT NULL::double precision, "p_phase_code" "text" DEFAULT NULL::"text", "p_author_id" "uuid" DEFAULT NULL::"uuid", "p_details" "jsonb" DEFAULT NULL::"jsonb", "p_created_at" timestamp with time zone DEFAULT NULL::timestamp with time zone, "p_status" "text" DEFAULT NULL::"text", "p_contractor" "text" DEFAULT NULL::"text", "p_due_date" "date" DEFAULT NULL::"date", "p_observed_at" timestamp with time zone DEFAULT NULL::timestamp with time zone, "p_lot_id" "uuid" DEFAULT NULL::"uuid", "p_phase_name" "text" DEFAULT NULL::"text") RETURNS TABLE("scope_number" integer)
+CREATE OR REPLACE FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_short_id" "text" DEFAULT NULL::"text", "p_building_id" "uuid" DEFAULT NULL::"uuid", "p_plan_id" "uuid" DEFAULT NULL::"uuid", "p_pos_x" double precision DEFAULT NULL::double precision, "p_pos_y" double precision DEFAULT NULL::double precision, "p_phase_code" "text" DEFAULT NULL::"text", "p_author_id" "uuid" DEFAULT NULL::"uuid", "p_details" "jsonb" DEFAULT NULL::"jsonb", "p_created_at" timestamp with time zone DEFAULT NULL::timestamp with time zone, "p_status" "text" DEFAULT NULL::"text", "p_contractor" "text" DEFAULT NULL::"text", "p_due_date" "date" DEFAULT NULL::"date", "p_observed_at" timestamp with time zone DEFAULT NULL::timestamp with time zone, "p_lot_id" "uuid" DEFAULT NULL::"uuid") RETURNS TABLE("scope_number" integer)
     LANGUAGE "plpgsql"
     SET "search_path" TO 'public'
     AS $$
 begin
   insert into public.v2_records (
     id, short_id, project_id, target_type, building_id, plan_id, pos_x, pos_y,
-    document_id, description, theme_name, phase_code, author_id, details,
-    created_at, observed_at
+    document_id, description, phase_code, author_id, details, created_at, observed_at
   ) values (
     p_id,
     -- Mirrors the short_id column's own default (generate_short_id('r')).
@@ -221,9 +229,7 @@ begin
     p_pos_y,
     null,
     p_description,
-    p_theme_name,
-    -- p_phase_name: the front of #380 sends the code under that name (a code is its phase's name).
-    coalesce(p_phase_code, p_phase_name),
+    p_phase_code,
     p_author_id,
     p_details,
     coalesce(p_created_at, now()),
@@ -238,7 +244,7 @@ end;
 $$;
 
 
-ALTER FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_theme_name" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid", "p_phase_name" "text") OWNER TO "postgres";
+ALTER FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."deactivate_account"("p_user_id" "uuid", "p_anonymised_email" "text") RETURNS "void"
@@ -462,6 +468,118 @@ $$;
 ALTER FUNCTION "public"."enqueue_unreferenced_storage_objects"("p_min_age" interval) OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."theme_name_key"("p_name" "text") RETURNS "text"
+    LANGUAGE "sql" IMMUTABLE STRICT PARALLEL SAFE
+    SET "search_path" TO ''
+    AS $$
+  select btrim(regexp_replace(
+    replace(replace(replace(replace(
+      translate(lower(normalize(p_name, NFC) collate "C"),
+        'àâäáãåçéèêëíìîïñóòôöõúùûüýÿÀÂÄÁÃÅÇÉÈÊËÍÌÎÏÑÓÒÔÖÕÚÙÛÜÝŸ',
+        'aaaaaaceeeeiiiinooooouuuuyyaaaaaaceeeeiiiinooooouuuuyy'),
+      'œ', 'oe'), 'Œ', 'oe'), 'æ', 'ae'), 'Æ', 'ae'),
+    '[^a-z0-9]+', ' ', 'g'));
+$$;
+
+
+ALTER FUNCTION "public"."theme_name_key"("p_name" "text") OWNER TO "postgres";
+
+
+COMMENT ON FUNCTION "public"."theme_name_key"("p_name" "text") IS 'Comparison key of a theme name: lower case, accents removed, punctuation and spaces folded into one space, trimmed. Twin of themeNameKey in shared-logic.';
+
+
+SET default_tablespace = '';
+
+SET default_table_access_method = "heap";
+
+
+CREATE TABLE IF NOT EXISTS "public"."project_themes" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "project_id" "uuid" NOT NULL,
+    "name" "text" NOT NULL,
+    "name_key" "text" GENERATED ALWAYS AS ("public"."theme_name_key"("name")) STORED,
+    "scopes" "public"."theme_scope"[] DEFAULT '{}'::"public"."theme_scope"[] NOT NULL,
+    "archived_at" timestamp with time zone,
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    "created_by" "uuid",
+    CONSTRAINT "project_themes_name_key_present" CHECK (("name_key" <> ''::"text")),
+    CONSTRAINT "project_themes_name_trimmed" CHECK (("name" = "btrim"("name")))
+);
+
+
+ALTER TABLE "public"."project_themes" OWNER TO "postgres";
+
+
+COMMENT ON TABLE "public"."project_themes" IS 'A project''s themes, one per comparison key. Records carry them through record_themes.';
+
+
+
+COMMENT ON COLUMN "public"."project_themes"."scopes" IS 'Tools the theme is offered in (a help for data entry, never a constraint): an empty list means everywhere.';
+
+
+
+COMMENT ON COLUMN "public"."project_themes"."archived_at" IS 'Set by a project_admin: no longer offered, kept on its records and in the reports. NULL when active.';
+
+
+
+CREATE OR REPLACE FUNCTION "public"."ensure_project_theme"("p_project_id" "uuid", "p_name" "text", "p_scopes" "public"."theme_scope"[] DEFAULT '{}'::"public"."theme_scope"[], "p_id" "uuid" DEFAULT NULL::"uuid") RETURNS "public"."project_themes"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO 'public'
+    AS $_$
+declare
+  -- Every leading and trailing white space (tabs, line feeds), not only spaces; stored precomposed.
+  v_name text := normalize(regexp_replace(p_name, '^\s+|\s+$', '', 'g'), NFC);
+  v_key text := public.theme_name_key(p_name);
+  v_theme public.project_themes;
+  v_id uuid := p_id;
+begin
+  if auth.uid() is not null
+     and public.get_my_platform_role() is distinct from 'kutx_super_admin'
+     and public.get_my_project_role(p_project_id) is null
+  then
+    raise exception 'Only a member of this project may add a theme to it' using errcode = '42501';
+  end if;
+  if v_key is null or v_key = '' then
+    raise exception 'Invalid theme name: "%"', p_name using errcode = '23514';
+  end if;
+
+  for attempt in 1..2 loop
+    select * into v_theme from public.project_themes
+    where project_id = p_project_id and name_key = v_key;
+    if found then
+      if v_theme.archived_at is not null then
+        update public.project_themes set archived_at = null
+        where id = v_theme.id
+        returning * into v_theme;
+      end if;
+      return v_theme;
+    end if;
+
+    -- p_id already taken (by a theme of another key, here or in another project): the name
+    -- decides, the theme is created under a new id.
+    if v_id is not null and exists (select 1 from public.project_themes where id = v_id) then
+      v_id := null;
+    end if;
+
+    -- A concurrent creation of the same key: loop once to return the row it made.
+    insert into public.project_themes (id, project_id, name, scopes)
+    values (coalesce(v_id, gen_random_uuid()), p_project_id, v_name,
+            public.normalize_theme_scopes(coalesce(p_scopes, '{}')::text[]))
+    on conflict (project_id, name_key) do nothing
+    returning * into v_theme;
+    if found then
+      return v_theme;
+    end if;
+  end loop;
+
+  raise exception 'Theme "%" could not be created in project %', v_name, p_project_id;
+end;
+$_$;
+
+
+ALTER FUNCTION "public"."ensure_project_theme"("p_project_id" "uuid", "p_name" "text", "p_scopes" "public"."theme_scope"[], "p_id" "uuid") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."forget_storage_purge"("p_paths" "text"[]) RETURNS "void"
     LANGUAGE "sql" SECURITY DEFINER
     SET "search_path" TO 'public'
@@ -624,6 +742,80 @@ $$;
 ALTER FUNCTION "public"."keep_in_project"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."merge_project_themes"("p_project_id" "uuid", "p_sources" "uuid"[], "p_target" "uuid", "p_name" "text" DEFAULT NULL::"text") RETURNS "public"."project_themes"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO 'public'
+    AS $$
+declare
+  v_target public.project_themes;
+  v_sources uuid[];
+  v_scopes public.theme_scope[];
+begin
+  if auth.uid() is not null
+     and public.get_my_platform_role() is distinct from 'kutx_super_admin'
+     and public.get_my_project_role(p_project_id) is distinct from 'project_admin'
+  then
+    raise exception 'Only a project_admin may merge themes' using errcode = '42501';
+  end if;
+
+  select * into v_target from public.project_themes
+  where id = p_target and project_id = p_project_id
+  for update;
+  if not found then
+    raise exception 'Theme % is not a theme of project %', p_target, p_project_id
+      using errcode = '23503';
+  end if;
+
+  select coalesce(array_agg(distinct s), '{}') into v_sources
+  from unnest(p_sources) as s
+  where s is distinct from p_target;
+  if exists (select 1 from unnest(v_sources) s
+             where not exists (select 1 from public.project_themes pt
+                               where pt.id = s and pt.project_id = p_project_id)) then
+    raise exception 'Every theme to merge must be a theme of project %', p_project_id
+      using errcode = '23503';
+  end if;
+
+  -- Everywhere absorbs the rest: if one of them is offered everywhere, the merged theme is too.
+  select case
+           when bool_or(cardinality(pt.scopes) = 0) then '{}'::public.theme_scope[]
+           else public.normalize_theme_scopes(array_agg(s.v::text))
+         end
+  into v_scopes
+  from public.project_themes pt
+  left join lateral unnest(pt.scopes) as s(v) on true
+  where pt.id = p_target or pt.id = any (v_sources);
+
+  perform set_config('kutx.themes_not_an_edit', 'on', true);
+
+  insert into public.record_themes (record_id, project_id, theme_id, created_at)
+  select rt.record_id, rt.project_id, p_target, min(rt.created_at)
+  from public.record_themes rt
+  where rt.project_id = p_project_id and rt.theme_id = any (v_sources)
+  group by rt.record_id, rt.project_id
+  on conflict (record_id, theme_id) do nothing;
+
+  delete from public.record_themes
+  where project_id = p_project_id and theme_id = any (v_sources);
+
+  delete from public.project_themes
+  where project_id = p_project_id and id = any (v_sources);
+
+  update public.project_themes
+  set scopes = v_scopes,
+      name = coalesce(nullif(btrim(p_name), ''), name)
+  where id = p_target
+  returning * into v_target;
+
+  perform set_config('kutx.themes_not_an_edit', 'off', true);
+  return v_target;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."merge_project_themes"("p_project_id" "uuid", "p_sources" "uuid"[], "p_target" "uuid", "p_name" "text") OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."next_record_scope_number"("p_project_id" "uuid", "p_scope_key" "text") RETURNS integer
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO 'public'
@@ -642,6 +834,22 @@ $$;
 
 
 ALTER FUNCTION "public"."next_record_scope_number"("p_project_id" "uuid", "p_scope_key" "text") OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."normalize_theme_scopes"("p_scopes" "text"[]) RETURNS "public"."theme_scope"[]
+    LANGUAGE "sql" STABLE PARALLEL SAFE
+    SET "search_path" TO ''
+    AS $$
+  select coalesce(array_agg(s order by s), '{}')
+  from (
+    select distinct v::public.theme_scope as s
+    from unnest(p_scopes) as v
+    where v = any (enum_range(null::public.theme_scope)::text[])
+  ) scopes;
+$$;
+
+
+ALTER FUNCTION "public"."normalize_theme_scopes"("p_scopes" "text"[]) OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."percent_decode"("p_text" "text") RETURNS "text"
@@ -906,6 +1114,28 @@ $$;
 ALTER FUNCTION "public"."reset_document_review_state"() OWNER TO "postgres";
 
 
+CREATE OR REPLACE FUNCTION "public"."reset_document_review_state_on_record_themes"() RETURNS "trigger"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO 'public'
+    AS $$
+begin
+  if coalesce(current_setting('kutx.themes_not_an_edit', true), '') = 'on' then
+    return null;
+  end if;
+  update public.doc_to_review
+  set review_state = 'to_review'
+  where id = (select r.document_id from public.v2_records r
+              where r.id = case when tg_op = 'DELETE' then old.record_id else new.record_id end)
+    and review_state is distinct from 'to_review'
+    and read_only = false;
+  return null;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."reset_document_review_state_on_record_themes"() OWNER TO "postgres";
+
+
 CREATE OR REPLACE FUNCTION "public"."rls_auto_enable"() RETURNS "event_trigger"
     LANGUAGE "plpgsql" SECURITY DEFINER
     SET "search_path" TO 'pg_catalog'
@@ -973,6 +1203,92 @@ $$;
 
 
 ALTER FUNCTION "public"."set_record_scope_number"() OWNER TO "postgres";
+
+
+CREATE OR REPLACE FUNCTION "public"."set_record_themes"("p_record_id" "uuid", "p_themes" "jsonb") RETURNS SETOF "public"."project_themes"
+    LANGUAGE "plpgsql" SECURITY DEFINER
+    SET "search_path" TO 'public'
+    AS $$
+declare
+  v_project_id uuid;
+  v_author_id uuid;
+  v_element jsonb;
+  v_id uuid;
+  v_theme public.project_themes;
+  v_ids uuid[] := '{}';
+  v_current uuid[];
+begin
+  -- The record's row lock serialises two calls on one record (two devices replaying, or an old
+  -- front's theme_name write racing this call): otherwise each would keep its own new themes.
+  select r.project_id, r.author_id into v_project_id, v_author_id
+  from public.v2_records r where r.id = p_record_id
+  for no key update;
+  if v_project_id is null
+     or (auth.uid() is not null
+         and public.get_my_platform_role() is distinct from 'kutx_super_admin'
+         and public.get_my_project_role(v_project_id) is null)
+  then
+    raise exception 'Record % not found', p_record_id using errcode = 'P0002';
+  end if;
+  if jsonb_typeof(coalesce(p_themes, '[]'::jsonb)) <> 'array' then
+    raise exception 'p_themes must be a JSON array' using errcode = '22023';
+  end if;
+
+  for v_element in select value from jsonb_array_elements(coalesce(p_themes, '[]'::jsonb)) loop
+    v_id := nullif(v_element ->> 'id', '')::uuid;
+    v_theme := null;
+    if v_id is not null then
+      select * into v_theme from public.project_themes
+      where id = v_id and project_id = v_project_id;
+    end if;
+    if v_theme.id is null then
+      if coalesce(public.theme_name_key(v_element ->> 'name'), '') = '' then
+        raise exception 'Theme % is not a theme of this project, and has no name to create it from', v_id
+          using errcode = '23503';
+      end if;
+      v_theme := public.ensure_project_theme(
+        v_project_id,
+        v_element ->> 'name',
+        public.normalize_theme_scopes(array(
+          select jsonb_array_elements_text(
+            case when jsonb_typeof(v_element -> 'scopes') = 'array' then v_element -> 'scopes'
+                 else '[]'::jsonb end))),
+        v_id);
+    end if;
+    v_ids := v_ids || v_theme.id;
+  end loop;
+
+  select coalesce(array_agg(distinct t order by t), '{}') into v_ids from unnest(v_ids) as t;
+  select coalesce(array_agg(theme_id order by theme_id), '{}') into v_current
+  from public.record_themes where record_id = p_record_id;
+
+  if v_current is distinct from v_ids then
+    if auth.uid() is not null
+       and public.get_my_platform_role() is distinct from 'kutx_super_admin'
+       and public.get_my_project_role(v_project_id) is distinct from 'project_admin'
+       and v_author_id is distinct from auth.uid()
+    then
+      raise exception 'Only the author of this record or a project_admin may change its themes'
+        using errcode = '42501';
+    end if;
+
+    delete from public.record_themes
+    where record_id = p_record_id and theme_id <> all (v_ids);
+    insert into public.record_themes (record_id, project_id, theme_id)
+    select p_record_id, v_project_id, t from unnest(v_ids) as t
+    on conflict (record_id, theme_id) do nothing;
+  end if;
+
+  return query
+    select pt.* from public.project_themes pt
+    join public.record_themes rt on rt.theme_id = pt.id
+    where rt.record_id = p_record_id
+    order by pt.name, pt.id;
+end;
+$$;
+
+
+ALTER FUNCTION "public"."set_record_themes"("p_record_id" "uuid", "p_themes" "jsonb") OWNER TO "postgres";
 
 
 CREATE OR REPLACE FUNCTION "public"."set_updated_by"() RETURNS "trigger"
@@ -1084,10 +1400,6 @@ $$;
 
 
 ALTER FUNCTION "public"."unreferenced_storage_objects"("p_min_age" interval) OWNER TO "postgres";
-
-SET default_tablespace = '';
-
-SET default_table_access_method = "heap";
 
 
 CREATE TABLE IF NOT EXISTS "migration_staging"."batiments" (
@@ -1850,6 +2162,21 @@ COMMENT ON COLUMN "public"."record_field_config"."default_value" IS 'Value prefi
 
 
 
+CREATE TABLE IF NOT EXISTS "public"."record_themes" (
+    "record_id" "uuid" NOT NULL,
+    "project_id" "uuid" NOT NULL,
+    "theme_id" "uuid" NOT NULL,
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL
+);
+
+
+ALTER TABLE "public"."record_themes" OWNER TO "postgres";
+
+
+COMMENT ON TABLE "public"."record_themes" IS 'Themes of a record: zero, one or several of its project''s themes (project_themes).';
+
+
+
 CREATE TABLE IF NOT EXISTS "public"."sites" (
     "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
     "name" "text" NOT NULL,
@@ -1892,6 +2219,28 @@ COMMENT ON TABLE "public"."storage_purge_queue" IS 'Paths of bucket fichiers lef
 
 
 
+CREATE TABLE IF NOT EXISTS "public"."theme_templates" (
+    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
+    "name" "text" NOT NULL,
+    "name_key" "text" GENERATED ALWAYS AS ("public"."theme_name_key"("name")) STORED,
+    "scopes" "public"."theme_scope"[] DEFAULT '{}'::"public"."theme_scope"[] NOT NULL,
+    "created_at" timestamp with time zone DEFAULT "now"() NOT NULL,
+    CONSTRAINT "theme_templates_name_key_present" CHECK (("name_key" <> ''::"text")),
+    CONSTRAINT "theme_templates_name_trimmed" CHECK (("name" = "btrim"("name")))
+);
+
+
+ALTER TABLE "public"."theme_templates" OWNER TO "postgres";
+
+
+COMMENT ON TABLE "public"."theme_templates" IS 'KutX theme templates, copied into a project (project_themes) with no link back. Written by super admins.';
+
+
+
+COMMENT ON COLUMN "public"."theme_templates"."scopes" IS 'Where a copy is offered by default: an empty list means everywhere.';
+
+
+
 CREATE TABLE IF NOT EXISTS "public"."v2_comments" (
     "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
     "record_id" "uuid" NOT NULL,
@@ -1916,16 +2265,6 @@ CREATE TABLE IF NOT EXISTS "public"."v2_photos" (
 
 
 ALTER TABLE "public"."v2_photos" OWNER TO "postgres";
-
-
-CREATE TABLE IF NOT EXISTS "public"."v2_project_themes" (
-    "project_id" "uuid" NOT NULL,
-    "theme_id" "uuid" NOT NULL,
-    "target" "text" NOT NULL
-);
-
-
-ALTER TABLE "public"."v2_project_themes" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."v2_record_scope_counters" (
@@ -1995,7 +2334,6 @@ CREATE TABLE IF NOT EXISTS "public"."v2_records" (
     "pos_y" double precision,
     "impact" integer,
     "description" "text" NOT NULL,
-    "theme_name" "text" NOT NULL,
     "created_at" timestamp with time zone DEFAULT "now"(),
     "updated_at" timestamp with time zone DEFAULT "now"(),
     "document_id" "uuid",
@@ -2022,17 +2360,6 @@ COMMENT ON COLUMN "public"."v2_records"."observed_at" IS 'When the point was obs
 
 COMMENT ON COLUMN "public"."v2_records"."phase_code" IS 'Phase the record was captured in: one of its project''s phases (project_phases.phase_code), NULL if unknown.';
 
-
-
-CREATE TABLE IF NOT EXISTS "public"."v2_themes" (
-    "id" "uuid" DEFAULT "gen_random_uuid"() NOT NULL,
-    "name" "text" NOT NULL,
-    "applicable_to" "text" NOT NULL,
-    "project_id" "uuid"
-);
-
-
-ALTER TABLE "public"."v2_themes" OWNER TO "postgres";
 
 
 CREATE TABLE IF NOT EXISTS "public"."zones_plan" (
@@ -2090,11 +2417,6 @@ ALTER TABLE ONLY "public"."buildings"
 
 ALTER TABLE ONLY "public"."buildings"
     ADD CONSTRAINT "buildings_pkey" PRIMARY KEY ("id");
-
-
-
-ALTER TABLE "public"."v2_project_themes"
-    ADD CONSTRAINT "check_target_values" CHECK (("target" = ANY (ARRAY['site'::"text", 'building'::"text", 'document'::"text"]))) NOT VALID;
 
 
 
@@ -2183,6 +2505,21 @@ ALTER TABLE ONLY "public"."project_phases"
 
 
 
+ALTER TABLE ONLY "public"."project_themes"
+    ADD CONSTRAINT "project_themes_pkey" PRIMARY KEY ("id");
+
+
+
+ALTER TABLE ONLY "public"."project_themes"
+    ADD CONSTRAINT "project_themes_project_id_id_key" UNIQUE ("project_id", "id");
+
+
+
+ALTER TABLE ONLY "public"."project_themes"
+    ADD CONSTRAINT "project_themes_project_id_name_key_key" UNIQUE ("project_id", "name_key");
+
+
+
 ALTER TABLE ONLY "public"."projects"
     ADD CONSTRAINT "projects_pkey" PRIMARY KEY ("id");
 
@@ -2203,6 +2540,11 @@ ALTER TABLE ONLY "public"."record_field_config"
 
 
 
+ALTER TABLE ONLY "public"."record_themes"
+    ADD CONSTRAINT "record_themes_pkey" PRIMARY KEY ("record_id", "theme_id");
+
+
+
 ALTER TABLE ONLY "public"."sites"
     ADD CONSTRAINT "sites_id_project_id_key" UNIQUE ("id", "project_id");
 
@@ -2215,6 +2557,16 @@ ALTER TABLE ONLY "public"."sites"
 
 ALTER TABLE ONLY "public"."storage_purge_queue"
     ADD CONSTRAINT "storage_purge_queue_pkey" PRIMARY KEY ("path");
+
+
+
+ALTER TABLE ONLY "public"."theme_templates"
+    ADD CONSTRAINT "theme_templates_name_key_key" UNIQUE ("name_key");
+
+
+
+ALTER TABLE ONLY "public"."theme_templates"
+    ADD CONSTRAINT "theme_templates_pkey" PRIMARY KEY ("id");
 
 
 
@@ -2238,11 +2590,6 @@ ALTER TABLE ONLY "public"."v2_photos"
 
 
 
-ALTER TABLE ONLY "public"."v2_project_themes"
-    ADD CONSTRAINT "v2_project_themes_pkey" PRIMARY KEY ("project_id", "theme_id", "target");
-
-
-
 ALTER TABLE ONLY "public"."v2_record_scope_counters"
     ADD CONSTRAINT "v2_record_scope_counters_pkey" PRIMARY KEY ("project_id", "scope_key");
 
@@ -2259,6 +2606,11 @@ ALTER TABLE ONLY "public"."v2_record_users"
 
 
 ALTER TABLE ONLY "public"."v2_records"
+    ADD CONSTRAINT "v2_records_id_project_id_key" UNIQUE ("id", "project_id");
+
+
+
+ALTER TABLE ONLY "public"."v2_records"
     ADD CONSTRAINT "v2_records_id_target_type_key" UNIQUE ("id", "target_type");
 
 
@@ -2270,16 +2622,6 @@ ALTER TABLE ONLY "public"."v2_records"
 
 ALTER TABLE ONLY "public"."v2_records"
     ADD CONSTRAINT "v2_records_short_id_key" UNIQUE ("short_id");
-
-
-
-ALTER TABLE "public"."v2_themes"
-    ADD CONSTRAINT "v2_themes_applicable_to_check" CHECK (("applicable_to" = ANY (ARRAY['site'::"text", 'building'::"text", 'document'::"text"]))) NOT VALID;
-
-
-
-ALTER TABLE ONLY "public"."v2_themes"
-    ADD CONSTRAINT "v2_themes_pkey" PRIMARY KEY ("id");
 
 
 
@@ -2320,6 +2662,10 @@ CREATE INDEX "project_phases_project_id_idx" ON "public"."project_phases" USING 
 
 
 
+CREATE INDEX "record_themes_project_id_theme_id_idx" ON "public"."record_themes" USING "btree" ("project_id", "theme_id");
+
+
+
 CREATE INDEX "v2_record_snags_lot_id_idx" ON "public"."v2_record_snags" USING "btree" ("lot_id");
 
 
@@ -2353,6 +2699,10 @@ CREATE OR REPLACE TRIGGER "enforce_owner_buildings" BEFORE INSERT OR UPDATE ON "
 
 
 CREATE OR REPLACE TRIGGER "enforce_owner_doc_to_review" BEFORE INSERT OR UPDATE ON "public"."doc_to_review" FOR EACH ROW EXECUTE FUNCTION "public"."enforce_owner_column"('uploaded_by');
+
+
+
+CREATE OR REPLACE TRIGGER "enforce_owner_project_themes" BEFORE INSERT ON "public"."project_themes" FOR EACH ROW EXECUTE FUNCTION "public"."enforce_owner_column"('created_by');
 
 
 
@@ -2437,6 +2787,10 @@ CREATE OR REPLACE TRIGGER "require_accepted_member" BEFORE INSERT ON "public"."d
 
 
 CREATE OR REPLACE TRIGGER "require_accepted_member" BEFORE INSERT OR UPDATE OF "user_id" ON "public"."v2_record_users" FOR EACH ROW EXECUTE FUNCTION "public"."require_accepted_member"();
+
+
+
+CREATE OR REPLACE TRIGGER "reset_document_review_state" AFTER INSERT OR DELETE ON "public"."record_themes" FOR EACH ROW EXECUTE FUNCTION "public"."reset_document_review_state_on_record_themes"();
 
 
 
@@ -2586,6 +2940,16 @@ ALTER TABLE ONLY "public"."project_phases"
 
 
 
+ALTER TABLE ONLY "public"."project_themes"
+    ADD CONSTRAINT "project_themes_created_by_fkey" FOREIGN KEY ("created_by") REFERENCES "auth"."users"("id") ON DELETE SET NULL;
+
+
+
+ALTER TABLE ONLY "public"."project_themes"
+    ADD CONSTRAINT "project_themes_project_id_fkey" FOREIGN KEY ("project_id") REFERENCES "public"."projects"("id") ON DELETE CASCADE;
+
+
+
 ALTER TABLE ONLY "public"."projects"
     ADD CONSTRAINT "projects_created_by_fkey" FOREIGN KEY ("created_by") REFERENCES "auth"."users"("id") ON UPDATE CASCADE ON DELETE SET NULL;
 
@@ -2603,6 +2967,16 @@ ALTER TABLE ONLY "public"."projects"
 
 ALTER TABLE ONLY "public"."record_field_config"
     ADD CONSTRAINT "record_field_config_project_id_fkey" FOREIGN KEY ("project_id") REFERENCES "public"."projects"("id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."record_themes"
+    ADD CONSTRAINT "record_themes_record_in_project_fkey" FOREIGN KEY ("record_id", "project_id") REFERENCES "public"."v2_records"("id", "project_id") ON DELETE CASCADE;
+
+
+
+ALTER TABLE ONLY "public"."record_themes"
+    ADD CONSTRAINT "record_themes_theme_in_project_fkey" FOREIGN KEY ("project_id", "theme_id") REFERENCES "public"."project_themes"("project_id", "id");
 
 
 
@@ -2628,16 +3002,6 @@ ALTER TABLE ONLY "public"."v2_photos"
 
 ALTER TABLE ONLY "public"."v2_photos"
     ADD CONSTRAINT "v2_photos_record_id_fkey" FOREIGN KEY ("record_id") REFERENCES "public"."v2_records"("id") ON DELETE CASCADE;
-
-
-
-ALTER TABLE ONLY "public"."v2_project_themes"
-    ADD CONSTRAINT "v2_project_themes_project_id_fkey" FOREIGN KEY ("project_id") REFERENCES "public"."projects"("id") ON DELETE CASCADE;
-
-
-
-ALTER TABLE ONLY "public"."v2_project_themes"
-    ADD CONSTRAINT "v2_project_themes_theme_id_fkey" FOREIGN KEY ("theme_id") REFERENCES "public"."v2_themes"("id") ON DELETE CASCADE;
 
 
 
@@ -2708,11 +3072,6 @@ ALTER TABLE ONLY "public"."v2_records"
 
 ALTER TABLE ONLY "public"."v2_records"
     ADD CONSTRAINT "v2_records_site_in_project_fkey" FOREIGN KEY ("site_id", "project_id") REFERENCES "public"."sites"("id", "project_id") ON DELETE CASCADE DEFERRABLE;
-
-
-
-ALTER TABLE ONLY "public"."v2_themes"
-    ADD CONSTRAINT "v2_themes_project_id_fkey" FOREIGN KEY ("project_id") REFERENCES "public"."projects"("id") ON DELETE CASCADE;
 
 
 
@@ -2944,19 +3303,19 @@ CREATE POLICY "Project phases - Update by project_admin or kutx_super_admin" ON 
 
 
 
-CREATE POLICY "Project themes - Create by project members or kutx_super_admin" ON "public"."v2_project_themes" FOR INSERT TO "authenticated" WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_project_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
+CREATE POLICY "Project themes - Create by project members or kutx_super_admin" ON "public"."project_themes" FOR INSERT TO "authenticated" WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text") OR (("archived_at" IS NULL) AND (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
 
 
 
-CREATE POLICY "Project themes - Delete by project members or kutx_super_admin" ON "public"."v2_project_themes" FOR DELETE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_project_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
+CREATE POLICY "Project themes - Delete by project_admin or kutx_super_admin" ON "public"."project_themes" FOR DELETE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text")));
 
 
 
-CREATE POLICY "Project themes - Read by project members or kutx_super_admin" ON "public"."v2_project_themes" FOR SELECT TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_project_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
+CREATE POLICY "Project themes - Read by project members or kutx_super_admin" ON "public"."project_themes" FOR SELECT TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
 
 
 
-CREATE POLICY "Project themes - Update by project members or kutx_super_admin" ON "public"."v2_project_themes" FOR UPDATE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_project_themes"."project_id") AS "get_my_project_role") IS NOT NULL))) WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_project_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
+CREATE POLICY "Project themes - Update by project_admin or kutx_super_admin" ON "public"."project_themes" FOR UPDATE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text"))) WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("project_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text")));
 
 
 
@@ -2973,6 +3332,22 @@ CREATE POLICY "Projects - Read my projects or kutx_super_admin" ON "public"."pro
 
 
 CREATE POLICY "Projects - Update by project_admin or kutx_super_admin" ON "public"."projects" FOR UPDATE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("projects"."id") AS "get_my_project_role") = 'project_admin'::"text"))) WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("projects"."id") AS "get_my_project_role") = 'project_admin'::"text")));
+
+
+
+CREATE POLICY "Record themes - Create by record owner or project_admin" ON "public"."record_themes" FOR INSERT TO "authenticated" WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("record_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text") OR ((( SELECT "v2_records"."author_id"
+   FROM "public"."v2_records"
+  WHERE ("v2_records"."id" = "record_themes"."record_id")) = ( SELECT "auth"."uid"() AS "uid")) AND (( SELECT "public"."get_my_project_role"("record_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
+
+
+
+CREATE POLICY "Record themes - Delete by record owner or project_admin" ON "public"."record_themes" FOR DELETE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("record_themes"."project_id") AS "get_my_project_role") = 'project_admin'::"text") OR ((( SELECT "v2_records"."author_id"
+   FROM "public"."v2_records"
+  WHERE ("v2_records"."id" = "record_themes"."record_id")) = ( SELECT "auth"."uid"() AS "uid")) AND (( SELECT "public"."get_my_project_role"("record_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
+
+
+
+CREATE POLICY "Record themes - Read by project members or kutx_super_admin" ON "public"."record_themes" FOR SELECT TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("record_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
 
 
 
@@ -3078,19 +3453,19 @@ CREATE POLICY "Snags - Update by project members or kutx_super_admin" ON "public
 
 
 
-CREATE POLICY "Themes - Create in a project by its members, in the catalogue b" ON "public"."v2_themes" FOR INSERT TO "authenticated" WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (("project_id" IS NOT NULL) AND (( SELECT "public"."get_my_project_role"("v2_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
+CREATE POLICY "Theme templates - Create by kutx_super_admin" ON "public"."theme_templates" FOR INSERT TO "authenticated" WITH CHECK ((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text"));
 
 
 
-CREATE POLICY "Themes - Delete in a project by its members, in the catalogue b" ON "public"."v2_themes" FOR DELETE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (("project_id" IS NOT NULL) AND (( SELECT "public"."get_my_project_role"("v2_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
+CREATE POLICY "Theme templates - Delete by kutx_super_admin" ON "public"."theme_templates" FOR DELETE TO "authenticated" USING ((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text"));
 
 
 
-CREATE POLICY "Themes - Read the catalogue, or a project's themes by its membe" ON "public"."v2_themes" FOR SELECT TO "authenticated" USING ((("project_id" IS NULL) OR (( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (( SELECT "public"."get_my_project_role"("v2_themes"."project_id") AS "get_my_project_role") IS NOT NULL)));
+CREATE POLICY "Theme templates - Read by every signed-in user" ON "public"."theme_templates" FOR SELECT TO "authenticated" USING ((( SELECT "auth"."uid"() AS "uid") IS NOT NULL));
 
 
 
-CREATE POLICY "Themes - Update in a project by its members, in the catalogue b" ON "public"."v2_themes" FOR UPDATE TO "authenticated" USING (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (("project_id" IS NOT NULL) AND (( SELECT "public"."get_my_project_role"("v2_themes"."project_id") AS "get_my_project_role") IS NOT NULL)))) WITH CHECK (((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text") OR (("project_id" IS NOT NULL) AND (( SELECT "public"."get_my_project_role"("v2_themes"."project_id") AS "get_my_project_role") IS NOT NULL))));
+CREATE POLICY "Theme templates - Update by kutx_super_admin" ON "public"."theme_templates" FOR UPDATE TO "authenticated" USING ((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text")) WITH CHECK ((( SELECT "public"."get_my_platform_role"() AS "get_my_platform_role") = 'kutx_super_admin'::"text"));
 
 
 
@@ -3180,10 +3555,16 @@ ALTER TABLE "public"."project_members" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "public"."project_phases" ENABLE ROW LEVEL SECURITY;
 
 
+ALTER TABLE "public"."project_themes" ENABLE ROW LEVEL SECURITY;
+
+
 ALTER TABLE "public"."projects" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."record_field_config" ENABLE ROW LEVEL SECURITY;
+
+
+ALTER TABLE "public"."record_themes" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."sites" ENABLE ROW LEVEL SECURITY;
@@ -3192,13 +3573,13 @@ ALTER TABLE "public"."sites" ENABLE ROW LEVEL SECURITY;
 ALTER TABLE "public"."storage_purge_queue" ENABLE ROW LEVEL SECURITY;
 
 
+ALTER TABLE "public"."theme_templates" ENABLE ROW LEVEL SECURITY;
+
+
 ALTER TABLE "public"."v2_comments" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."v2_photos" ENABLE ROW LEVEL SECURITY;
-
-
-ALTER TABLE "public"."v2_project_themes" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."v2_record_scope_counters" ENABLE ROW LEVEL SECURITY;
@@ -3211,9 +3592,6 @@ ALTER TABLE "public"."v2_record_users" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."v2_records" ENABLE ROW LEVEL SECURITY;
-
-
-ALTER TABLE "public"."v2_themes" ENABLE ROW LEVEL SECURITY;
 
 
 ALTER TABLE "public"."zones_plan" ENABLE ROW LEVEL SECURITY;
@@ -3442,9 +3820,9 @@ GRANT ALL ON FUNCTION "public"."claim_storage_purge"("p_limit" integer) TO "serv
 
 
 
-REVOKE ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_theme_name" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid", "p_phase_name" "text") FROM PUBLIC;
-GRANT ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_theme_name" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid", "p_phase_name" "text") TO "service_role";
-GRANT ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_theme_name" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid", "p_phase_name" "text") TO "authenticated";
+REVOKE ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid") TO "service_role";
+GRANT ALL ON FUNCTION "public"."create_record_with_snag"("p_id" "uuid", "p_project_id" "uuid", "p_description" "text", "p_short_id" "text", "p_building_id" "uuid", "p_plan_id" "uuid", "p_pos_x" double precision, "p_pos_y" double precision, "p_phase_code" "text", "p_author_id" "uuid", "p_details" "jsonb", "p_created_at" timestamp with time zone, "p_status" "text", "p_contractor" "text", "p_due_date" "date", "p_observed_at" timestamp with time zone, "p_lot_id" "uuid") TO "authenticated";
 
 
 
@@ -3489,6 +3867,35 @@ GRANT ALL ON FUNCTION "public"."enqueue_unreferenced_storage_objects"("p_min_age
 
 
 
+REVOKE ALL ON FUNCTION "public"."theme_name_key"("p_name" "text") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."theme_name_key"("p_name" "text") TO "service_role";
+GRANT ALL ON FUNCTION "public"."theme_name_key"("p_name" "text") TO "authenticated";
+
+
+
+GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."project_themes" TO "service_role";
+GRANT SELECT,INSERT,DELETE ON TABLE "public"."project_themes" TO "authenticated";
+
+
+
+GRANT UPDATE("name") ON TABLE "public"."project_themes" TO "authenticated";
+
+
+
+GRANT UPDATE("scopes") ON TABLE "public"."project_themes" TO "authenticated";
+
+
+
+GRANT UPDATE("archived_at") ON TABLE "public"."project_themes" TO "authenticated";
+
+
+
+REVOKE ALL ON FUNCTION "public"."ensure_project_theme"("p_project_id" "uuid", "p_name" "text", "p_scopes" "public"."theme_scope"[], "p_id" "uuid") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."ensure_project_theme"("p_project_id" "uuid", "p_name" "text", "p_scopes" "public"."theme_scope"[], "p_id" "uuid") TO "service_role";
+GRANT ALL ON FUNCTION "public"."ensure_project_theme"("p_project_id" "uuid", "p_name" "text", "p_scopes" "public"."theme_scope"[], "p_id" "uuid") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."forget_storage_purge"("p_paths" "text"[]) FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."forget_storage_purge"("p_paths" "text"[]) TO "service_role";
 
@@ -3527,8 +3934,19 @@ GRANT ALL ON FUNCTION "public"."keep_in_project"() TO "service_role";
 
 
 
+REVOKE ALL ON FUNCTION "public"."merge_project_themes"("p_project_id" "uuid", "p_sources" "uuid"[], "p_target" "uuid", "p_name" "text") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."merge_project_themes"("p_project_id" "uuid", "p_sources" "uuid"[], "p_target" "uuid", "p_name" "text") TO "service_role";
+GRANT ALL ON FUNCTION "public"."merge_project_themes"("p_project_id" "uuid", "p_sources" "uuid"[], "p_target" "uuid", "p_name" "text") TO "authenticated";
+
+
+
 REVOKE ALL ON FUNCTION "public"."next_record_scope_number"("p_project_id" "uuid", "p_scope_key" "text") FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."next_record_scope_number"("p_project_id" "uuid", "p_scope_key" "text") TO "service_role";
+
+
+
+REVOKE ALL ON FUNCTION "public"."normalize_theme_scopes"("p_scopes" "text"[]) FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."normalize_theme_scopes"("p_scopes" "text"[]) TO "service_role";
 
 
 
@@ -3584,6 +4002,11 @@ GRANT ALL ON FUNCTION "public"."reset_document_review_state"() TO "service_role"
 
 
 
+REVOKE ALL ON FUNCTION "public"."reset_document_review_state_on_record_themes"() FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."reset_document_review_state_on_record_themes"() TO "service_role";
+
+
+
 REVOKE ALL ON FUNCTION "public"."rls_auto_enable"() FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."rls_auto_enable"() TO "service_role";
 
@@ -3596,6 +4019,12 @@ GRANT ALL ON FUNCTION "public"."set_project_phase_code"() TO "service_role";
 
 REVOKE ALL ON FUNCTION "public"."set_record_scope_number"() FROM PUBLIC;
 GRANT ALL ON FUNCTION "public"."set_record_scope_number"() TO "service_role";
+
+
+
+REVOKE ALL ON FUNCTION "public"."set_record_themes"("p_record_id" "uuid", "p_themes" "jsonb") FROM PUBLIC;
+GRANT ALL ON FUNCTION "public"."set_record_themes"("p_record_id" "uuid", "p_themes" "jsonb") TO "service_role";
+GRANT ALL ON FUNCTION "public"."set_record_themes"("p_record_id" "uuid", "p_themes" "jsonb") TO "authenticated";
 
 
 
@@ -3735,12 +4164,30 @@ GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public".
 
 
 
+GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."record_themes" TO "service_role";
+GRANT SELECT,INSERT,DELETE ON TABLE "public"."record_themes" TO "authenticated";
+
+
+
 GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."sites" TO "authenticated";
 GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."sites" TO "service_role";
 
 
 
 GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."storage_purge_queue" TO "service_role";
+
+
+
+GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."theme_templates" TO "service_role";
+GRANT SELECT,INSERT,DELETE ON TABLE "public"."theme_templates" TO "authenticated";
+
+
+
+GRANT UPDATE("name") ON TABLE "public"."theme_templates" TO "authenticated";
+
+
+
+GRANT UPDATE("scopes") ON TABLE "public"."theme_templates" TO "authenticated";
 
 
 
@@ -3751,11 +4198,6 @@ GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public".
 
 GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."v2_photos" TO "authenticated";
 GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."v2_photos" TO "service_role";
-
-
-
-GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."v2_project_themes" TO "authenticated";
-GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."v2_project_themes" TO "service_role";
 
 
 
@@ -3775,11 +4217,6 @@ GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public".
 
 GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."v2_records" TO "authenticated";
 GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."v2_records" TO "service_role";
-
-
-
-GRANT SELECT,INSERT,DELETE,UPDATE ON TABLE "public"."v2_themes" TO "authenticated";
-GRANT SELECT,INSERT,REFERENCES,DELETE,TRIGGER,TRUNCATE,UPDATE ON TABLE "public"."v2_themes" TO "service_role";
 
 
 
